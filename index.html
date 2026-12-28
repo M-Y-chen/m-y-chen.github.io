@@ -1,0 +1,1201 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://*.supabase.co; manifest-src 'self'">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#09090b">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="robots" content="index, follow">
+
+  <title data-i18n="meta.title">LearnHarness 非官方二创版 — 本地优先的 AI 学习工具</title>
+  <meta name="description" content="本地优先的 AI 学习工具：自适应教学、题卡、知识图谱与语音输入，自带模型 API Key，支持 Windows 与 Android。基于 LearnHarness 的非官方 AGPL-3.0 二创版。" data-i18n-content="meta.description">
+  <link rel="canonical" href="https://m-y-chen.github.io/">
+  <link rel="alternate" hreflang="zh-CN" href="https://m-y-chen.github.io/">
+  <link rel="alternate" hreflang="en" href="https://m-y-chen.github.io/?lang=en">
+  <link rel="alternate" hreflang="x-default" href="https://m-y-chen.github.io/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LearnHarness 非官方二创版" data-i18n-content="meta.siteName">
+  <meta property="og:title" content="LearnHarness 非官方二创版 — 本地优先的 AI 学习工具" data-i18n-content="meta.ogTitle">
+  <meta property="og:description" content="本地优先的 AI 学习工具：自适应教学、题卡、知识图谱与语音输入，自带模型 API Key，支持 Windows 与 Android。非官方、不受上游背书的 AGPL-3.0 二创版。" data-i18n-content="meta.ogDescription">
+  <meta property="og:url" content="https://m-y-chen.github.io/">
+  <meta property="og:image" content="https://m-y-chen.github.io/assets/img/og-cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="LearnHarness 非官方二创版：一步一步，把知识真正学会。" data-i18n-content="meta.ogImageAlt">
+  <meta property="og:locale" content="zh_CN" data-i18n-content="meta.ogLocale">
+  <meta property="og:locale:alternate" content="en_US" data-i18n-content="meta.ogLocaleAlt">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="LearnHarness 非官方二创版 — 本地优先的 AI 学习工具" data-i18n-content="meta.twitterTitle">
+  <meta name="twitter:description" content="本地优先的 AI 学习工具：自适应教学、题卡、知识图谱与语音输入，自带模型 API Key，支持 Windows 与 Android。非官方、不受上游背书的 AGPL-3.0 二创版。" data-i18n-content="meta.twitterDescription">
+  <meta name="twitter:image" content="https://m-y-chen.github.io/assets/img/og-cover.jpg">
+  <meta name="twitter:image:alt" content="LearnHarness 非官方二创版：一步一步，把知识真正学会。" data-i18n-content="meta.ogImageAlt">
+
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/icon-32.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="preload" as="image" href="assets/img/screenshots/desktop-home.png" fetchpriority="high">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main" data-i18n="a11y.skip">跳到主要内容</a>
+
+  <!-- Local SVG sprite: no external icon fonts or CDNs. -->
+  <svg class="svg-sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-arrow-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v15m0 0 6-6m-6 6-6-6"/></symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V5m0 0 6 6m-6-6-6 6"/></symbol>
+    <symbol id="i-arrow-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15m0 0-6-6m6 6-6 6"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-9 9M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4"/></symbol>
+    <symbol id="i-windows" viewBox="0 0 24 24" fill="currentColor"><rect x="3" y="3" width="8.2" height="8.2" rx="1.4"/><rect x="12.8" y="3" width="8.2" height="8.2" rx="1.4"/><rect x="3" y="12.8" width="8.2" height="8.2" rx="1.4"/><rect x="12.8" y="12.8" width="8.2" height="8.2" rx="1.4"/></symbol>
+    <symbol id="i-android" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 11a6 6 0 0 1 12 0v6a2.5 2.5 0 0 1-2.5 2.5h-7A2.5 2.5 0 0 1 6 17v-6Z"/><path d="M8.5 11h7M9.2 11 7.2 7.2M14.8 11l2-3.8"/><circle cx="9.6" cy="14.6" r=".9" fill="currentColor" stroke="none"/><circle cx="14.4" cy="14.6" r=".9" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.43-2.69 5.4-5.25 5.69.41.35.78 1.05.78 2.12 0 1.53-.01 2.76-.01 3.14 0 .31.21.67.8.56A10.52 10.52 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></symbol>
+    <symbol id="i-route" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="18" r="2"/><circle cx="19" cy="6" r="2"/><path d="M7 18h4.5a3.5 3.5 0 0 0 3.5-3.5v-5A3.5 3.5 0 0 1 18.5 6"/></symbol>
+    <symbol id="i-cards" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.6"/><path d="M7 9.5h5M7 13.5h3.5"/><path d="m14.5 15.2 1.8 1.8 3.2-3.7"/></symbol>
+    <symbol id="i-key" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="16" r="4"/><path d="m11 13 9-9M17 7l3 3M14 10l2.5 2.5"/></symbol>
+    <symbol id="i-wave" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 10v4M8 7v10M12 4v16M16 8v8M20 10v4"/></symbol>
+    <symbol id="i-cloud" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18.5a4.5 4.5 0 0 1-.7-8.95A5.8 5.8 0 0 1 17.5 9a4.8 4.8 0 0 1 .7 9.5H7Z"/><path d="m9.5 14 2 2 3.5-3.7"/></symbol>
+    <symbol id="i-devices" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="13" height="10" rx="2"/><path d="M6 19h6M9 15v4"/><rect x="16" y="9" width="5.5" height="10" rx="1.6"/><path d="M18.2 16.8h.9"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 6v5.2c0 4.3 2.9 7.6 7 9 4.1-1.4 7-4.7 7-9V6l-7-3Z"/><path d="m9 12 2.2 2.2L15 10.2"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="10.5" width="14" height="10" rx="2.4"/><path d="M8.2 10.5V8a3.8 3.8 0 0 1 7.6 0v2.5M12 14.4v2.4"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M6 15H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v1"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3Z"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5V15m0 0 4.5-4.5M12 15l-4.5-4.5M4.5 20h15"/></symbol>
+    <symbol id="i-box" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m4 7.5 8-4.3 8 4.3v9L12 20.8l-8-4.3v-9Z"/><path d="m4 7.5 8 4.3 8-4.3M12 11.8v9M8.2 5.4l8 4.3"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5"/><circle cx="12" cy="7.7" r="1" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5 21.2 19.5H2.8L12 3.5Z"/><path d="M12 9.5v4.5"/><circle cx="12" cy="16.8" r=".9" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.5 2.1 5.9 5.9 2.1-5.9 2.1L12 18.5l-2.1-5.9L4 10.5l5.9-2.1L12 2.5Z"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12S6 5.8 12 5.8 21.5 12 21.5 12 18 18.2 12 18.2 2.5 12 2.5 12Z"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="i-eye-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3l18 18M10.6 6.1c.5-.1.9-.2 1.4-.2 6 0 9.5 6.1 9.5 6.1a17.5 17.5 0 0 1-2.7 3.4M6.5 6.9A17.6 17.6 0 0 0 2.5 12s3.5 6.2 9.5 6.2c1.3 0 2.5-.3 3.6-.7M9.9 9.9a3 3 0 0 0 4.2 4.2"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4.5 20a7.5 7.5 0 0 1 15 0"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 7 8.5 6 8.5-6"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h8l4 4v14H6V3Z"/><path d="M14 3v4h4M9 12h6M9 16h6"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m8 8-4 4 4 4m8-8 4 4-4 4M14 5l-4 14"/></symbol>
+    <symbol id="i-terminal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="m7 9 3 3-3 3M13 15h4"/></symbol>
+    <symbol id="i-issue" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.4L3.5 20.5l1.7-5A8.4 8.4 0 1 1 21 11.5Z"/><path d="M8.5 11.5h.01M12 11.5h.01M15.5 11.5h.01"/></symbol>
+    <symbol id="i-chevron-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m15 5-7 7 7 7"/></symbol>
+    <symbol id="i-chevron-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-logout" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 4H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h4M15 8l4 4-4 4M19 12H9"/></symbol>
+  </svg>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="LearnHarness 非官方二创版 — 回到顶部" data-i18n-attr="aria-label:nav.brandHome">
+        <img class="brand-mark" src="assets/img/learnharness-mark.svg" width="38" height="38" alt="" aria-hidden="true">
+        <span class="brand-word">LearnHarness</span>
+        <span class="brand-badge"><span class="badge-full" data-i18n="brand.badge">非官方二创版</span><span class="badge-short" data-i18n="brand.badgeShort">非官方</span></span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="主导航" data-i18n-attr="aria-label:nav.primary">
+        <a href="#features" data-i18n="nav.features">功能</a>
+        <a href="#screenshots" data-i18n="nav.screens">界面</a>
+        <a href="#download" data-i18n="nav.download">下载</a>
+        <a href="#account" data-i18n="nav.account">账号</a>
+        <a href="#opensource" data-i18n="nav.opensource">开源</a>
+        <a href="#faq" data-i18n="nav.faq">常见问题</a>
+        <a class="nav-ext" href="https://github.com/M-Y-chen/learnharness" target="_blank" rel="noopener noreferrer">
+          <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-github"/></svg>
+          <span>GitHub</span>
+          <span class="sr-only" data-i18n="a11y.newTab">（在新标签页打开）</span>
+        </a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="语言" data-i18n-attr="aria-label:nav.langLabel">
+          <button type="button" class="lang-btn" data-lang="zh" lang="zh-CN" aria-pressed="true">中文</button>
+          <button type="button" class="lang-btn" data-lang="en" lang="en" aria-pressed="false">EN</button>
+        </div>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="菜单" data-i18n-attr="aria-label:nav.menuLabel">
+          <svg class="icon icon-menu" aria-hidden="true" focusable="false"><use href="#i-menu"/></svg>
+          <svg class="icon icon-close" aria-hidden="true" focusable="false"><use href="#i-close"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <nav class="mobile-nav" aria-label="移动端导航" data-i18n-attr="aria-label:nav.mobile">
+        <a href="#features" data-i18n="nav.features">功能</a>
+        <a href="#screenshots" data-i18n="nav.screens">界面</a>
+        <a href="#download" data-i18n="nav.download">下载</a>
+        <a href="#account" data-i18n="nav.account">账号</a>
+        <a href="#opensource" data-i18n="nav.opensource">开源</a>
+        <a href="#faq" data-i18n="nav.faq">常见问题</a>
+        <a href="https://github.com/M-Y-chen/learnharness" target="_blank" rel="noopener noreferrer">
+          <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-github"/></svg>
+          <span>GitHub</span>
+          <svg class="icon icon-end" aria-hidden="true" focusable="false"><use href="#i-external"/></svg>
+          <span class="sr-only" data-i18n="a11y.newTab">（在新标签页打开）</span>
+        </a>
+      </nav>
+      <a class="btn btn-primary btn-block mobile-cta" href="#download">
+        <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+        <span data-i18n="nav.mobileCta">查看下载</span>
+      </a>
+      <div class="mobile-menu-foot">
+        <span class="mobile-lang-label" data-i18n="nav.langLabel">语言</span>
+        <div class="lang-switch" role="group" aria-label="语言" data-i18n-attr="aria-label:nav.langLabel">
+          <button type="button" class="lang-btn" data-lang="zh" lang="zh-CN" aria-pressed="true">中文</button>
+          <button type="button" class="lang-btn" data-lang="en" lang="en" aria-pressed="false">EN</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <!-- ============================== HERO ============================== -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-bg" aria-hidden="true">
+        <svg viewBox="0 0 1440 780" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+          <g fill="none" stroke="currentColor" stroke-width="1">
+            <path d="M1060 96 1128 68 1188 104 1250 76 1306 120" opacity=".55"/>
+            <path d="M1128 68 1156 142 1236 156 1290 176 1306 120" opacity=".4"/>
+            <path d="M1188 104 1156 142 1206 214 1290 246 1352 206" opacity=".45"/>
+            <path d="M1250 76 1290 176 1352 206 1398 142" opacity=".35"/>
+            <path d="M1206 214 1262 286 1352 286 1398 342" opacity=".35"/>
+            <path d="M1156 142 1084 190 1104 268 1206 214" opacity=".35"/>
+            <path d="M1084 190 1016 154 968 208 1038 264 1104 268" opacity=".4"/>
+            <path d="M1038 264 990 332 1066 376 1124 330 1104 268" opacity=".35"/>
+            <path d="M1262 286 1248 360 1318 404 1398 342" opacity=".3"/>
+            <path d="M990 332 928 402 1002 458 1066 376" opacity=".3"/>
+            <path d="M312 596 358 572 392 600 436 580 462 612 420 644 372 626 342 640Z" opacity=".35"/>
+            <path d="M392 600 420 644M436 580 462 612M342 640 372 626" opacity=".35"/>
+          </g>
+          <g fill="currentColor">
+            <circle cx="1128" cy="68" r="2.4"/><circle cx="1188" cy="104" r="2"/><circle cx="1250" cy="76" r="2.6"/>
+            <circle cx="1306" cy="120" r="2"/><circle cx="1156" cy="142" r="2.2"/><circle cx="1236" cy="156" r="1.8"/>
+            <circle cx="1290" cy="176" r="2.2"/><circle cx="1206" cy="214" r="2.6"/><circle cx="1352" cy="206" r="2"/>
+            <circle cx="1290" cy="246" r="1.8"/><circle cx="1398" cy="142" r="1.8"/><circle cx="1262" cy="286" r="2.2"/>
+            <circle cx="1352" cy="286" r="1.8"/><circle cx="1084" cy="190" r="2"/><circle cx="1016" cy="154" r="1.8"/>
+            <circle cx="968" cy="208" r="2.2"/><circle cx="1038" cy="264" r="2.4"/><circle cx="1104" cy="268" r="2"/>
+            <circle cx="1060" cy="96" r="2"/><circle cx="990" cy="332" r="2"/><circle cx="1066" cy="376" r="2.2"/>
+            <circle cx="1124" cy="330" r="1.8"/><circle cx="1248" cy="360" r="1.8"/><circle cx="1318" cy="404" r="2"/>
+            <circle cx="1398" cy="342" r="1.8"/><circle cx="928" cy="402" r="1.8"/><circle cx="1002" cy="458" r="2"/>
+            <circle cx="358" cy="572" r="2"/><circle cx="392" cy="600" r="2.4"/><circle cx="436" cy="580" r="1.8"/>
+            <circle cx="462" cy="612" r="1.8"/><circle cx="420" cy="644" r="2"/><circle cx="372" cy="626" r="1.8"/>
+          </g>
+          <g fill="#fbbf24">
+            <circle cx="1128" cy="68" r="2.8"/><circle cx="1206" cy="214" r="2.8"/><circle cx="1038" cy="264" r="2.6"/>
+            <circle cx="1066" cy="376" r="2.4"/><circle cx="392" cy="600" r="2.6"/><circle cx="420" cy="644" r="2.2"/>
+          </g>
+        </svg>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="hero-brandline">
+            <img src="assets/img/learnharness-mark.svg" width="46" height="46" alt="" aria-hidden="true" class="hero-brand-mark">
+            <span class="hero-brand-name">LearnHarness</span>
+            <span class="badge badge-amber"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-spark"/></svg><span data-i18n="brand.badge">非官方二创版</span></span>
+          </div>
+
+          <h1 class="hero-title" id="hero-title" data-i18n-html="hero.title">一步一步，<br>把知识真正学会。</h1>
+
+          <p class="hero-lede" data-i18n="hero.lede">一个本地优先的 AI 学习工具。先摸底、再规划，分步讲解、题卡检验，把学过的知识连成图谱。自带模型 API Key，学习记录留在本机。</p>
+
+          <div class="hero-ctas">
+            <a class="btn btn-primary btn-lg" href="https://github.com/M-Y-chen/learnharness/releases/download/v0.9.3-unofficial.1/LearnHarness-unofficial-0.9.3-x64-setup.exe" target="_blank" rel="noopener noreferrer">
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-windows"/></svg>
+              <span data-i18n="hero.ctaWin">下载 Windows</span>
+              <svg class="icon icon-end" aria-hidden="true" focusable="false"><use href="#i-arrow-down"/></svg>
+              <span class="sr-only" data-i18n="a11y.newTab">（在新标签页打开）</span>
+            </a>
+            <a class="btn btn-secondary btn-lg" href="https://github.com/M-Y-chen/learnharness-android/releases/download/v1.1.0/LearnHarness-unofficial-1.1.0-release.apk" target="_blank" rel="noopener noreferrer">
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-android"/></svg>
+              <span data-i18n="hero.ctaAndroid">下载 Android</span>
+              <span class="sr-only" data-i18n="a11y.newTab">（在新标签页打开）</span>
+            </a>
+            <a class="btn btn-ghost btn-lg" href="https://github.com/M-Y-chen/learnharness" target="_blank" rel="noopener noreferrer">
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-github"/></svg>
+              <span>GitHub</span>
+              <svg class="icon icon-end" aria-hidden="true" focusable="false"><use href="#i-external"/></svg>
+              <span class="sr-only" data-i18n="a11y.newTab">（在新标签页打开）</span>
+            </a>
+          </div>
+
+          <p class="hero-meta">
+            <span class="hero-meta-item"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-windows"/></svg>Windows 10/11 x64</span>
+            <span class="hero-meta-item"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-android"/></svg>Android 8.0+</span>
+            <span class="hero-meta-item"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-code"/></svg>AGPL-3.0</span>
+          </p>
+          <p class="hero-versions">
+            <span data-i18n="hero.versions">当前版本：Windows 0.9.3-unofficial.1 · Android 1.1.0</span>
+            <span class="hero-versions-sep" aria-hidden="true">·</span>
+            <a href="#download" data-i18n="hero.allDownloads">查看全部下载与校验值</a>
+          </p>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-stage">
+            <figure class="hero-main">
+              <img src="assets/img/screenshots/desktop-home.png" width="1802" height="1030" alt="LearnHarness 非官方二创版桌面端首页：知识图谱" data-i18n-attr="alt:hero.visualAlt" fetchpriority="high" decoding="async">
+              <figcaption class="hero-caption">
+                <span class="caption-dot" aria-hidden="true"></span>
+                <span data-i18n="hero.visualCaption">桌面端首页 · 知识图谱（演示数据）</span>
+              </figcaption>
+            </figure>
+            <figure class="hero-phone" aria-hidden="true">
+              <img src="assets/img/screenshots/android-home.png" width="1080" height="2400" alt="" loading="lazy" decoding="async">
+            </figure>
+            <span class="hero-stamp"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-spark"/></svg><span data-i18n="hero.stamp">非官方发布</span></span>
+            <div class="hero-float">
+              <span class="hero-float-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-lock"/></svg></span>
+              <span class="hero-float-text"><strong data-i18n="hero.floatTitle">本地优先</strong><small data-i18n="hero.floatDesc">学习记录默认留在本机</small></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== DISCLAIMER ============================== -->
+    <section class="disclaimer-wrap" aria-labelledby="disclaimer-title">
+      <div class="container">
+        <div class="disclaimer">
+          <span class="disclaimer-icon" aria-hidden="true"><svg class="icon" focusable="false"><use href="#i-shield"/></svg></span>
+          <div class="disclaimer-copy">
+            <h2 class="disclaimer-title" id="disclaimer-title"><span class="title-kicker" data-i18n="disclaimer.title">非官方二创版声明</span><span class="title-kicker-en" data-i18n="disclaimer.kicker">基于上游 · AGPL-3.0</span></h2>
+            <p data-i18n-html="disclaimer.body"><strong>LearnHarness 非官方二创版</strong> 是基于 <a href="https://github.com/amosblomqvist/learnharness" target="_blank" rel="noopener noreferrer">Amos Blomqvist 的 LearnHarness</a>（AGPL-3.0）的独立衍生作品：<strong>非官方</strong>，与上游项目没有隶属关系，也未获得其背书。上游的 LearnHarness 名称、螺旋图标与官方发布归其作者所有；本作不是官方版，官方发布请以 <a href="https://github.com/amosblomqvist/learnharness" target="_blank" rel="noopener noreferrer">上游仓库</a> 为准。</p>
+          </div>
+          <a class="disclaimer-link" href="https://github.com/amosblomqvist/learnharness" target="_blank" rel="noopener noreferrer">
+            <span data-i18n="disclaimer.link">查看上游项目</span>
+            <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-external"/></svg>
+            <span class="sr-only" data-i18n="a11y.newTab">（在新标签页打开）</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== FACTS ============================== -->
+    <section class="facts-wrap" aria-label="项目概览" data-i18n-attr="aria-label:facts.label">
+      <div class="container">
+        <div class="facts">
+          <div class="fact">
+            <span class="fact-value">13</span>
+            <span class="fact-label" data-i18n="facts.screens">张界面实拍</span>
+          </div>
+          <div class="fact">
+            <span class="fact-value">2</span>
+            <span class="fact-label" data-i18n="facts.platforms">个平台 · Windows + Android</span>
+          </div>
+          <div class="fact">
+            <span class="fact-value">0</span>
+            <span class="fact-label" data-i18n="facts.trackers">个追踪或分析脚本</span>
+          </div>
+          <div class="fact">
+            <span class="fact-value fact-value--word">AGPL-3.0</span>
+            <span class="fact-label" data-i18n="facts.license">开源许可</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== FEATURES ============================== -->
+    <section class="section" id="features" aria-labelledby="features-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow" data-i18n="features.eyebrow">功能一览</p>
+          <h2 id="features-title" data-i18n="features.title">把学习，做成一个完整的工作流。</h2>
+          <p class="lede" data-i18n="features.lede">从「我想学会这个」到「我真的理解了」，每一步都有对应的工具；所有 AI 能力都由你选择的模型驱动。</p>
+        </header>
+
+        <div class="feature-grid">
+          <article class="feature-card">
+            <span class="feature-num" aria-hidden="true">01</span>
+            <span class="feature-icon" aria-hidden="true"><svg class="icon" focusable="false"><use href="#i-route"/></svg></span>
+            <h3 data-i18n="feature1.title">自适应教学</h3>
+            <p data-i18n="feature1.desc">先摸底定位理解边界，再生成学习计划、分步讲解、随时追问；每讲完一步，用题卡确认你是否真的理解，再决定下一步。</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-num" aria-hidden="true">02</span>
+            <span class="feature-icon" aria-hidden="true"><svg class="icon" focusable="false"><use href="#i-cards"/></svg></span>
+            <h3 data-i18n="feature2.title">题卡、要点与知识图谱</h3>
+            <p data-i18n="feature2.desc">单选、多选、简答三种题型，提交后才有判分、解析与点评；学过的要点沉淀为知识图谱与笔记库，可搜索、可勾选用于练习。</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-num" aria-hidden="true">03</span>
+            <span class="feature-icon" aria-hidden="true"><svg class="icon" focusable="false"><use href="#i-key"/></svg></span>
+            <h3 data-i18n="feature3.title">自带模型，也支持插件</h3>
+            <p data-i18n="feature3.desc">DeepSeek、OpenAI、通义千问、Kimi、智谱 GLM、硅基流动与自定义 OpenAI 兼容端点。内置核心插件（闪卡、编程题、画板、富代码块、随堂笔记等），也可使用本地与社区插件。</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-num" aria-hidden="true">04</span>
+            <span class="feature-icon" aria-hidden="true"><svg class="icon" focusable="false"><use href="#i-wave"/></svg></span>
+            <h3 data-i18n="feature4.title">语音输入，本地优先</h3>
+            <p data-i18n="feature4.desc">Windows 版默认使用本地 SenseVoice + Silero VAD，音频不离开本机；也可选 DeepSeek 云端 ASR 或其它转写服务。Android 版提供可选的 DeepSeek 云端语音输入，未配置时仍可用系统输入法语音。</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-num" aria-hidden="true">05</span>
+            <span class="feature-icon" aria-hidden="true"><svg class="icon" focusable="false"><use href="#i-cloud"/></svg></span>
+            <h3 data-i18n="feature5.title">可选账号与云同步</h3>
+            <p data-i18n="feature5.desc">用一个账号连接网页与 App。登录后可在同平台换机恢复学习记录、跨端只读查看云端会话；API Key 用独立同步口令做端到端加密后上传，云端只留密文。学习数据默认留在本机。</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-num" aria-hidden="true">06</span>
+            <span class="feature-icon" aria-hidden="true"><svg class="icon" focusable="false"><use href="#i-devices"/></svg></span>
+            <h3 data-i18n="feature6.title">Windows + Android</h3>
+            <p data-i18n="feature6.desc">Windows 10/11 x64 安装包与便携版，Android 8.0+ 独立 App。两端界面各自原生，同一账号可互通；macOS 与 Linux 目前需自行构建。</p>
+          </article>
+        </div>
+
+        <div class="pillars">
+          <article class="pillar">
+            <span class="pillar-icon" aria-hidden="true"><svg class="icon" focusable="false"><use href="#i-key"/></svg></span>
+            <div>
+              <h3 data-i18n="pillar1.title">你的 Key，你的数据</h3>
+              <p data-i18n="pillar1.desc">API Key、会话与知识图谱默认只存在本机；模型请求只发往你配置的服务商。</p>
+            </div>
+          </article>
+          <article class="pillar">
+            <span class="pillar-icon" aria-hidden="true"><svg class="icon" focusable="false"><use href="#i-info"/></svg></span>
+            <div>
+              <h3 data-i18n="pillar2.title">本地优先 ≠ 离线处理</h3>
+              <p data-i18n="pillar2.desc">本地语音在下载模型后于本机运行；模型请求、联网研究、云端语音与自定义转写仍会访问外部服务。</p>
+            </div>
+          </article>
+          <article class="pillar">
+            <span class="pillar-icon" aria-hidden="true"><svg class="icon" focusable="false"><use href="#i-code"/></svg></span>
+            <div>
+              <h3 data-i18n="pillar3.title">开源可审查</h3>
+              <p data-i18n="pillar3.desc">系统提示词可见、可编辑，应用以 AGPL-3.0 开源；本页面同样无分析、无追踪、无第三方脚本。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== SCREENSHOTS ============================== -->
+    <section class="section section-alt" id="screenshots" aria-labelledby="screens-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow" data-i18n="screens.eyebrow">界面预览</p>
+          <h2 id="screens-title" data-i18n="screens.title">真实界面，不是概念图。</h2>
+          <p class="lede" data-i18n="screens.lede">桌面端深色工作台与 Android 端原生界面实拍，来自本二创版的测试构建。</p>
+        </header>
+
+        <div class="shot-toolbar">
+          <div class="shot-tabs" role="tablist" aria-label="截图分组" data-i18n-attr="aria-label:screens.tabsLabel">
+            <button type="button" class="shot-tab" id="tab-desktop" role="tab" aria-selected="true" aria-controls="panel-desktop" tabindex="0">
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-windows"/></svg>
+              <span data-i18n="screens.tabDesktop">Windows 桌面</span>
+              <span class="tab-count">5</span>
+            </button>
+            <button type="button" class="shot-tab" id="tab-android" role="tab" aria-selected="false" aria-controls="panel-android" tabindex="-1">
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-android"/></svg>
+              <span data-i18n="screens.tabAndroid">Android</span>
+              <span class="tab-count">8</span>
+            </button>
+          </div>
+          <p class="shot-note">
+            <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-info"/></svg>
+            <span data-i18n="screens.note">截图使用一次性测试账号与演示数据；Android 截图中的真实邮箱已裁切，保险库内为演示用假 Key。</span>
+          </p>
+        </div>
+
+        <!-- Screenshots: swap files in assets/img/screenshots/ and update the alt/title/desc
+             strings in assets/js/i18n.js (keys: shot.*) if the UI changes. -->
+        <div class="shot-panel shot-panel--desktop" id="panel-desktop" role="tabpanel" aria-labelledby="tab-desktop" tabindex="0">
+          <button type="button" class="shot-card shot-card--desktop" data-shot="desktopHome" data-group="desktop">
+            <span class="shot-frame">
+              <img src="assets/img/screenshots/desktop-home.png" width="1802" height="1030" alt="桌面端首页：知识图谱" data-i18n-attr="alt:shot.desktopHome.alt" loading="lazy" decoding="async">
+              <span class="shot-zoom" aria-hidden="true"><svg class="icon" focusable="false"><use href="#i-external"/></svg></span>
+            </span>
+            <span class="shot-meta">
+              <span class="shot-title" data-i18n="shot.desktopHome.title">首页 · 知识图谱</span>
+              <span class="shot-desc" data-i18n="shot.desktopHome.desc">输入想学的主题，从最近会话继续；学过的要点在背景里连成图谱。</span>
+            </span>
+            <span class="sr-only" data-i18n="screens.zoom">放大查看截图</span>
+          </button>
+          <button type="button" class="shot-card shot-card--desktop" data-shot="desktopChat" data-group="desktop">
+            <span class="shot-frame">
+              <img src="assets/img/screenshots/desktop-chat.png" width="1802" height="1030" alt="桌面端教学会话：Markdown、LaTeX 与代码块" data-i18n-attr="alt:shot.desktopChat.alt" loading="lazy" decoding="async">
+              <span class="shot-zoom" aria-hidden="true"><svg class="icon" focusable="false"><use href="#i-external"/></svg></span>
+            </span>
+            <span class="shot-meta">
+              <span class="shot-title" data-i18n="shot.desktopChat.title">教学会话</span>
+              <span class="shot-desc" data-i18n="shot.desktopChat.desc">在对话里学习：Markdown、LaTeX 与代码块都有原生排版，可随时追问。</span>
+            </span>
+            <span class="sr-only" data-i18n="screens.zoom">放大查看截图</span>
+          </button>
+          <button type="button" class="shot-card shot-card--desktop" data-shot="desktopVoice" data-group="desktop">
+            <span class="shot-frame">
+              <img src="assets/img/screenshots/desktop-settings-voice.png" width="1802" height="1030" alt="桌面端语音输入设置：本地 SenseVoice + Silero VAD 与可选的 DeepSeek 云端识别" data-i18n-attr="alt:shot.desktopVoice.alt" loading="lazy" decoding="async">
+              <span class="shot-zoom" aria-hidden="true"><svg class="icon" focusable="false"><use href="#i-external"/></svg></span>
+            </span>
+            <span class="shot-meta">
+              <span class="shot-title" data-i18n="shot.desktopVoice.title">语音输入设置</span>
+              <span class="shot-desc" data-i18n="shot.desktopVoice.desc">默认本地 SenseVoice + Silero VAD，自动分段；DeepSeek 云端识别是可选项。</span>
+            </span>
+            <span class="sr-only" data-i18n="screens.zoom">放大查看截图</span>
+          </button>
+          <button type="button" class="shot-card shot-card--desktop" data-shot="desktopCloudList" data-group="desktop">
+            <span class="shot-frame">
+              <img src="assets/img/screenshots/desktop-cloud-list.png" width="1802" height="1030" alt="桌面端云端会话列表：来自电脑与手机的只读会话" data-i18n-attr="alt:shot.desktopCloudList.alt" loading="lazy" decoding="async">
+              <span class="shot-zoom" aria-hidden="true"><svg class="icon" focusable="false"><use href="#i-external"/></svg></span>
+            </span>
+            <span class="shot-meta">
+              <span class="shot-title" data-i18n="shot.desktopCloudList.title">云端会话列表</span>
+              <span class="shot-desc" data-i18n="shot.desktopCloudList.desc">登录后，在桌面端查看来自电脑与手机的云端会话（只读）。</span>
+            </span>
+            <span class="sr-only" data-i18n="screens.zoom">放大查看截图</span>
+          </button>
+          <button type="button" class="shot-card shot-card--desktop" data-shot="desktopCloudReader" data-group="desktop">
+            <span class="shot-frame">
+              <img src="assets/img/screenshots/desktop-cloud-reader.png" width="1802" height="1030" alt="桌面端云端会话只读详情：来自 Android 的题卡作答与解析" data-i18n-attr="alt:shot.desktopCloudReader.alt" loading="lazy" decoding="async">
+              <span class="shot-zoom" aria-hidden="true"><svg class="icon" focusable="false"><use href="#i-external"/></svg></span>
+            </span>
+            <span class="shot-meta">
+              <span class="shot-title" data-i18n="shot.desktopCloudReader.title">云端会话详情（只读）</span>
+              <span class="shot-desc" data-i18n="shot.desktopCloudReader.desc">查看从 Android 端同步上来的题卡作答与解析，不提供输入框。</span>
+            </span>
+            <span class="sr-only" data-i18n="screens.zoom">放大查看截图</span>
+          </button>
+        </div>
+
+        <div class="shot-panel shot-panel--android" id="panel-android" role="tabpanel" aria-labelledby="tab-android" tabindex="0" hidden>
+          <button type="button" class="shot-card shot-card--android" data-shot="androidHome" data-group="android">
+            <span class="shot-frame">
+              <img src="assets/img/screenshots/android-home.png" width="1080" height="2400" alt="Android 端学习首页" data-i18n-attr="alt:shot.androidHome.alt" loading="lazy" decoding="async">
+              <span class="shot-zoom" aria-hidden="true"><svg class="icon" focusable="false"><use href="#i-external"/></svg></span>
+            </span>
+            <span class="shot-meta">
+              <span class="shot-title" data-i18n="shot.androidHome.title">学习首页</span>
+              <span class="shot-desc" data-i18n="shot.androidHome.desc">输入学习目标，选择教学或练习，或继续最近会话。</span>
+            </span>
+            <span class="sr-only" data-i18n="screens.zoom">放大查看截图</span>
+          </button>
+          <button type="button" class="shot-card shot-card--android" data-shot="androidQuestion" data-group="android">
+            <span class="shot-frame">
+              <img src="assets/img/screenshots/android-question-result.png" width="1080" height="2400" alt="Android 端题卡作答：判分、解析与 AI 点评" data-i18n-attr="alt:shot.androidQuestion.alt" loading="lazy" decoding="async">
+              <span class="shot-zoom" aria-hidden="true"><svg class="icon" focusable="false"><use href="#i-external"/></svg></span>
+            </span>
+            <span class="shot-meta">
+              <span class="shot-title" data-i18n="shot.androidQuestion.title">题卡作答与反馈</span>
+              <span class="shot-desc" data-i18n="shot.androidQuestion.desc">提交后看到判分、解析与 AI 点评；学习计划与知识要点提示就地保存。</span>
+            </span>
+            <span class="sr-only" data-i18n="screens.zoom">放大查看截图</span>
+          </button>
+          <button type="button" class="shot-card shot-card--android" data-shot="androidNotes" data-group="android">
+            <span class="shot-frame">
+              <img src="assets/img/screenshots/android-notes-library.png" width="1080" height="2400" alt="Android 端知识要点库：按来源会话分组，可搜索与勾选练习" data-i18n-attr="alt:shot.androidNotes.alt" loading="lazy" decoding="async">
+              <span class="shot-zoom" aria-hidden="true"><svg class="icon" focusable="false"><use href="#i-external"/></svg></span>
+            </span>
+            <span class="shot-meta">
+              <span class="shot-title" data-i18n="shot.androidNotes.title">知识要点库</span>
+              <span class="shot-desc" data-i18n="shot.androidNotes.desc">要点按来源会话分组，可搜索、删除，或勾选后直接开始练习。</span>
+            </span>
+            <span class="sr-only" data-i18n="screens.zoom">放大查看截图</span>
+          </button>
+          <button type="button" class="shot-card shot-card--android" data-shot="androidSettings" data-group="android">
+            <span class="shot-frame">
+              <img src="assets/img/screenshots/android-settings.png" width="1080" height="2400" alt="Android 端设置页：DeepSeek 云端语音识别、账号与同步入口和关于" data-i18n-attr="alt:shot.androidSettings.alt" loading="lazy" decoding="async">
+              <span class="shot-zoom" aria-hidden="true"><svg class="icon" focusable="false"><use href="#i-external"/></svg></span>
+            </span>
+            <span class="shot-meta">
+              <span class="shot-title" data-i18n="shot.androidSettings.title">设置</span>
+              <span class="shot-desc" data-i18n="shot.androidSettings.desc">配置模型服务与可选的 DeepSeek 语音 Key，进入账号与同步，查看关于。</span>
+            </span>
+            <span class="sr-only" data-i18n="screens.zoom">放大查看截图</span>
+          </button>
+          <button type="button" class="shot-card shot-card--android" data-shot="androidAccount" data-group="android">
+            <span class="shot-frame">
+              <img src="assets/img/screenshots/android-account-sync.png" width="1080" height="1860" alt="Android 端账号与同步：同步摘要、云端会话入口与同步口令保险库" data-i18n-attr="alt:shot.androidAccount.alt" loading="lazy" decoding="async">
+              <span class="shot-zoom" aria-hidden="true"><svg class="icon" focusable="false"><use href="#i-external"/></svg></span>
+            </span>
+            <span class="shot-meta">
+              <span class="shot-title" data-i18n="shot.androidAccount.title">账号与同步</span>
+              <span class="shot-desc" data-i18n="shot.androidAccount.desc">查看同步摘要、进入云端会话，或管理同步口令与 API Key 保险库。</span>
+            </span>
+            <span class="sr-only" data-i18n="screens.zoom">放大查看截图</span>
+          </button>
+          <button type="button" class="shot-card shot-card--android" data-shot="androidCloudList" data-group="android">
+            <span class="shot-frame">
+              <img src="assets/img/screenshots/android-cloud-conversations.png" width="1080" height="2400" alt="Android 端云端会话列表：来自手机与电脑的只读会话" data-i18n-attr="alt:shot.androidCloudList.alt" loading="lazy" decoding="async">
+              <span class="shot-zoom" aria-hidden="true"><svg class="icon" focusable="false"><use href="#i-external"/></svg></span>
+            </span>
+            <span class="shot-meta">
+              <span class="shot-title" data-i18n="shot.androidCloudList.title">云端会话（只读）</span>
+              <span class="shot-desc" data-i18n="shot.androidCloudList.desc">来自手机与电脑的会话汇总在这里，只读查看，不会修改原会话。</span>
+            </span>
+            <span class="sr-only" data-i18n="screens.zoom">放大查看截图</span>
+          </button>
+          <button type="button" class="shot-card shot-card--android" data-shot="androidCloudReader" data-group="android">
+            <span class="shot-frame">
+              <img src="assets/img/screenshots/android-cloud-readonly.png" width="1080" height="2400" alt="Android 端云端会话只读详情：电脑来源会话的 Markdown 与公式渲染" data-i18n-attr="alt:shot.androidCloudReader.alt" loading="lazy" decoding="async">
+              <span class="shot-zoom" aria-hidden="true"><svg class="icon" focusable="false"><use href="#i-external"/></svg></span>
+            </span>
+            <span class="shot-meta">
+              <span class="shot-title" data-i18n="shot.androidCloudReader.title">云端会话详情的只读视图</span>
+              <span class="shot-desc" data-i18n="shot.androidCloudReader.desc">在 Android 上阅读桌面端会话的 Markdown 与公式，页面没有输入框。</span>
+            </span>
+            <span class="sr-only" data-i18n="screens.zoom">放大查看截图</span>
+          </button>
+          <button type="button" class="shot-card shot-card--android" data-shot="androidVault" data-group="android">
+            <span class="shot-frame">
+              <img src="assets/img/screenshots/android-vault-unlocked.png" width="1080" height="1270" alt="Android 端 API Key 保险库已解锁：云端保存密文，图中 Key 为演示数据" data-i18n-attr="alt:shot.androidVault.alt" loading="lazy" decoding="async">
+              <span class="shot-zoom" aria-hidden="true"><svg class="icon" focusable="false"><use href="#i-external"/></svg></span>
+            </span>
+            <span class="shot-meta">
+              <span class="shot-title" data-i18n="shot.androidVault.title">API Key 保险库（已解锁）</span>
+              <span class="shot-desc" data-i18n="shot.androidVault.desc">用独立同步口令在本机解密；云端只保存 AES-256-GCM 密文，图中 Key 为演示数据。</span>
+            </span>
+            <span class="sr-only" data-i18n="screens.zoom">放大查看截图</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== DOWNLOADS ============================== -->
+    <section class="section section-download" id="download" aria-labelledby="download-title">
+      <div class="container">
+        <header class="section-head section-head--split">
+          <div>
+            <p class="eyebrow" data-i18n="download.eyebrow">下载</p>
+            <h2 id="download-title" data-i18n="download.title">选择你的平台，开始学习。</h2>
+            <p class="lede" data-i18n="download.lede">直接从 GitHub Releases 下载。每个文件都附有大小与 SHA-256，安装前可自行校验。</p>
+          </div>
+          <p class="version-chip"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-box"/></svg><span data-i18n="download.versionLine">Windows v0.9.3-unofficial.1 · Android v1.1.0</span></p>
+        </header>
+
+        <!-- Keep versions, sizes, SHA-256 values, copy-button data and GitHub links in sync
+             with assets/js/i18n.js (size labels / notes), README.md and the release pages. -->
+        <div class="download-grid">
+          <article class="download-card download-card--featured" aria-labelledby="dl-installer-title">
+            <div class="dl-head">
+              <span class="os-icon" aria-hidden="true"><svg class="icon" focusable="false"><use href="#i-windows"/></svg></span>
+              <span class="dl-platform"><span data-i18n="download.winPlatform">Windows</span><span class="dl-badge" data-i18n="download.recommended">推荐</span></span>
+            </div>
+            <h3 id="dl-installer-title" data-i18n="download.installer.title">Windows 安装包</h3>
+            <p class="dl-desc" data-i18n="download.installer.desc">标准安装，创建开始菜单与桌面快捷方式，适合大多数用户。</p>
+            <code class="dl-file">LearnHarness-unofficial-0.9.3-x64-setup.exe</code>
+            <dl class="dl-meta">
+              <div><dt data-i18n="download.version">版本</dt><dd>0.9.3-unofficial.1</dd></div>
+              <div><dt data-i18n="download.size">大小</dt><dd data-i18n="download.installer.size">约 173.92 MB · 182,372,158 字节</dd></div>
+              <div><dt data-i18n="download.req">系统要求</dt><dd data-i18n="download.installer.req">Windows 10 / 11 · x64</dd></div>
+            </dl>
+            <div class="dl-actions">
+              <a class="btn btn-download btn-block" href="https://github.com/M-Y-chen/learnharness/releases/download/v0.9.3-unofficial.1/LearnHarness-unofficial-0.9.3-x64-setup.exe" target="_blank" rel="noopener noreferrer">
+                <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+                <span data-i18n="download.installer.cta">下载 Windows 安装包</span>
+                <span class="sr-only" data-i18n="a11y.newTab">（在新标签页打开）</span>
+              </a>
+              <a class="dl-release" href="https://github.com/M-Y-chen/learnharness/releases/tag/v0.9.3-unofficial.1" target="_blank" rel="noopener noreferrer">
+                <span data-i18n="download.viewRelease">查看 Release</span>
+                <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-external"/></svg>
+                <span class="sr-only" data-i18n="a11y.newTab">（在新标签页打开）</span>
+              </a>
+            </div>
+            <details class="checksum">
+              <summary><span class="checksum-label" data-i18n="download.shaSummary">SHA-256 校验值</span></summary>
+              <div class="checksum-body">
+                <code class="hash" id="sha-installer">8F47DE3DBB8124DDB94519208012789FEF8B9E1C1F5ADF4FEB26DB47EC171A33</code>
+                <button type="button" class="copy-btn" data-copy="8F47DE3DBB8124DDB94519208012789FEF8B9E1C1F5ADF4FEB26DB47EC171A33"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-copy"/></svg><span class="copy-label" data-i18n="download.copy">复制</span></button>
+                <p class="hash-hint" data-i18n="download.shaHint">下载后请核对；Windows 可在终端运行 certutil -hashfile 文件名 SHA256。</p>
+              </div>
+            </details>
+          </article>
+
+          <article class="download-card" aria-labelledby="dl-portable-title">
+            <div class="dl-head">
+              <span class="os-icon os-icon--muted" aria-hidden="true"><svg class="icon" focusable="false"><use href="#i-box"/></svg></span>
+              <span class="dl-platform"><span data-i18n="download.winPlatform">Windows</span></span>
+            </div>
+            <h3 id="dl-portable-title" data-i18n="download.portable.title">Windows 便携版</h3>
+            <p class="dl-desc" data-i18n="download.portable.desc">解压即用，无需安装；适合放在 U 盘或随身携带，功能与安装包相同。</p>
+            <code class="dl-file">LearnHarness-unofficial-0.9.3-win-x64-portable.zip</code>
+            <dl class="dl-meta">
+              <div><dt data-i18n="download.version">版本</dt><dd>0.9.3-unofficial.1</dd></div>
+              <div><dt data-i18n="download.size">大小</dt><dd data-i18n="download.portable.size">约 228.40 MB · 239,499,556 字节</dd></div>
+              <div><dt data-i18n="download.req">系统要求</dt><dd data-i18n="download.portable.req">Windows 10 / 11 · x64</dd></div>
+            </dl>
+            <div class="dl-actions">
+              <a class="btn btn-download btn-block" href="https://github.com/M-Y-chen/learnharness/releases/download/v0.9.3-unofficial.1/LearnHarness-unofficial-0.9.3-win-x64-portable.zip" target="_blank" rel="noopener noreferrer">
+                <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+                <span data-i18n="download.portable.cta">下载 Windows 便携版</span>
+                <span class="sr-only" data-i18n="a11y.newTab">（在新标签页打开）</span>
+              </a>
+              <a class="dl-release" href="https://github.com/M-Y-chen/learnharness/releases/tag/v0.9.3-unofficial.1" target="_blank" rel="noopener noreferrer">
+                <span data-i18n="download.viewRelease">查看 Release</span>
+                <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-external"/></svg>
+                <span class="sr-only" data-i18n="a11y.newTab">（在新标签页打开）</span>
+              </a>
+            </div>
+            <details class="checksum">
+              <summary><span class="checksum-label" data-i18n="download.shaSummary">SHA-256 校验值</span></summary>
+              <div class="checksum-body">
+                <code class="hash" id="sha-portable">B3E0CF5CC2948330CE6B68938DFE36270FFA696F40785505FB75095B81AFAC81</code>
+                <button type="button" class="copy-btn" data-copy="B3E0CF5CC2948330CE6B68938DFE36270FFA696F40785505FB75095B81AFAC81"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-copy"/></svg><span class="copy-label" data-i18n="download.copy">复制</span></button>
+                <p class="hash-hint" data-i18n="download.shaHint">下载后请核对；Windows 可在终端运行 certutil -hashfile 文件名 SHA256。</p>
+              </div>
+            </details>
+          </article>
+
+          <article class="download-card" aria-labelledby="dl-android-title">
+            <div class="dl-head">
+              <span class="os-icon os-icon--muted" aria-hidden="true"><svg class="icon" focusable="false"><use href="#i-android"/></svg></span>
+              <span class="dl-platform"><span data-i18n="download.androidPlatform">Android</span></span>
+            </div>
+            <h3 id="dl-android-title" data-i18n="download.android.title">Android APK</h3>
+            <p class="dl-desc" data-i18n="download.android.desc">Android 8.0+ 独立 App，原生题卡、知识要点库与可选的云端语音输入。</p>
+            <code class="dl-file">LearnHarness-unofficial-1.1.0-release.apk</code>
+            <dl class="dl-meta">
+              <div><dt data-i18n="download.version">版本</dt><dd>1.1.0</dd></div>
+              <div><dt data-i18n="download.size">大小</dt><dd data-i18n="download.android.size">约 8.90 MB · 9,337,761 字节</dd></div>
+              <div><dt data-i18n="download.req">系统要求</dt><dd data-i18n="download.android.req">Android 8.0+（minSdk 26）</dd></div>
+            </dl>
+            <div class="dl-actions">
+              <a class="btn btn-download btn-block" href="https://github.com/M-Y-chen/learnharness-android/releases/download/v1.1.0/LearnHarness-unofficial-1.1.0-release.apk" target="_blank" rel="noopener noreferrer">
+                <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+                <span data-i18n="download.android.cta">下载 Android APK</span>
+                <span class="sr-only" data-i18n="a11y.newTab">（在新标签页打开）</span>
+              </a>
+              <a class="dl-release" href="https://github.com/M-Y-chen/learnharness-android/releases/tag/v1.1.0" target="_blank" rel="noopener noreferrer">
+                <span data-i18n="download.viewRelease">查看 Release</span>
+                <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-external"/></svg>
+                <span class="sr-only" data-i18n="a11y.newTab">（在新标签页打开）</span>
+              </a>
+            </div>
+            <details class="checksum">
+              <summary><span class="checksum-label" data-i18n="download.shaSummary">SHA-256 校验值</span></summary>
+              <div class="checksum-body">
+                <code class="hash" id="sha-android">9CA0D6B5953FE0374A79C877634DA1285719B3E3149B9DCCFE877704B1254369</code>
+                <button type="button" class="copy-btn" data-copy="9CA0D6B5953FE0374A79C877634DA1285719B3E3149B9DCCFE877704B1254369"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-copy"/></svg><span class="copy-label" data-i18n="download.copy">复制</span></button>
+                <p class="hash-hint" data-i18n="download.shaHint">下载后请核对；Windows 可在终端运行 certutil -hashfile 文件名 SHA256。</p>
+              </div>
+            </details>
+          </article>
+        </div>
+
+        <div class="install-notes">
+          <h3 class="install-notes-title"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-info"/></svg><span data-i18n="download.notesTitle">安装前请知悉</span></h3>
+          <ul class="note-grid">
+            <li class="note">
+              <span class="note-icon" aria-hidden="true"><svg class="icon" focusable="false"><use href="#i-alert"/></svg></span>
+              <div><strong data-i18n="download.noteWin.title">Windows 构建未签名</strong><p data-i18n="download.noteWin.body">首次运行可能出现「未知发布者」或 SmartScreen 提示。请先核对 SHA-256，再选择「更多信息 → 仍要运行」。</p></div>
+            </li>
+            <li class="note">
+              <span class="note-icon" aria-hidden="true"><svg class="icon" focusable="false"><use href="#i-android"/></svg></span>
+              <div><strong data-i18n="download.noteAndroid.title">Android 需要允许未知来源</strong><p data-i18n="download.noteAndroid.body">从浏览器安装 APK 时，需要为浏览器或文件管理器开启「安装未知来源应用」；请只安装本页链接提供的文件。</p></div>
+            </li>
+            <li class="note">
+              <span class="note-icon" aria-hidden="true"><svg class="icon" focusable="false"><use href="#i-alert"/></svg></span>
+              <div><strong data-i18n="download.noteOld.title">旧版数据不会自动迁移</strong><p data-i18n="download.noteOld.body">Android v1.0.0 与更早的桌面中文版使用不同的应用标识或数据目录；升级前请备份并保留旧版。Windows 安装包与便携版功能相同，任选其一即可。</p></div>
+            </li>
+            <li class="note">
+              <span class="note-icon" aria-hidden="true"><svg class="icon" focusable="false"><use href="#i-terminal"/></svg></span>
+              <div><strong data-i18n="download.noteVerify.title">校验文件</strong><p data-i18n-html="download.noteVerify.body">Windows：<code>certutil -hashfile 文件名 SHA256</code>；Linux：<code>sha256sum 文件名</code>；macOS：<code>shasum -a 256 文件名</code>。与上方 SHA-256 逐字比对即可。</p></div>
+            </li>
+          </ul>
+          <p class="download-footnote"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-info"/></svg><span data-i18n="download.releaseNote">下载来自 GitHub Releases，点击后将在新标签页打开。</span></p>
+        </div>
+        <p class="sr-only" id="copy-status" role="status" aria-live="polite" aria-atomic="true"></p>
+      </div>
+    </section>
+
+    <!-- ============================== ACCOUNT ============================== -->
+    <section class="section section-account" id="account" aria-labelledby="account-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow" data-i18n="account.eyebrow">账号</p>
+          <h2 id="account-title" data-i18n="account.title">一个账号，连接网页与 App。</h2>
+          <p class="lede" data-i18n="account.lede">在这里注册或登录，再到 Windows 或 Android App 用同一邮箱和密码登录。账号与 App 互通；网页只负责账号入口，不收集你的 API Key、同步口令或本机学习数据。</p>
+        </header>
+
+        <div class="account-grid">
+          <div class="account-info">
+            <ul class="trust-list">
+              <li>
+                <span class="trust-icon" aria-hidden="true"><svg class="icon" focusable="false"><use href="#i-user"/></svg></span>
+                <div>
+                  <h3 data-i18n="account.point1.title">账号与 App 互通</h3>
+                  <p data-i18n="account.point1.desc">与 App 共用同一个 Supabase Auth 项目；同一邮箱和密码在网页与 App 通用。</p>
+                </div>
+              </li>
+              <li>
+                <span class="trust-icon" aria-hidden="true"><svg class="icon" focusable="false"><use href="#i-lock"/></svg></span>
+                <div>
+                  <h3 data-i18n="account.point2.title">密码只交给 Supabase Auth</h3>
+                  <p data-i18n="account.point2.desc">本网站不保存密码；登录成功后，浏览器只保留会话令牌。退出登录时会清除本地会话。</p>
+                </div>
+              </li>
+              <li>
+                <span class="trust-icon" aria-hidden="true"><svg class="icon" focusable="false"><use href="#i-key"/></svg></span>
+                <div>
+                  <h3 data-i18n="account.point3.title">云同步与保险库在 App 内设置</h3>
+                  <p data-i18n="account.point3.desc">同步口令、API Key 保险库与云同步开关只存在于 App 中；网页不读取、不发送、不保存它们。</p>
+                </div>
+              </li>
+              <li>
+                <span class="trust-icon" aria-hidden="true"><svg class="icon" focusable="false"><use href="#i-shield"/></svg></span>
+                <div>
+                  <h3 data-i18n="account.point4.title">账号数据由发布者的 Supabase 项目保存</h3>
+                  <p data-i18n="account.point4.desc">邮箱、昵称等账号资料受行级安全（RLS）保护；面向自己与少数朋友，不承诺 SLA。找回密码或删除账号，请联系项目管理员。</p>
+                </div>
+              </li>
+            </ul>
+
+            <div class="account-note">
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-info"/></svg>
+              <p data-i18n="account.note">网页只负责账号入口。注册或登录不会自动上传本机学习数据；云同步、同步口令与 API Key 保险库都在 App 内设置。</p>
+            </div>
+          </div>
+
+          <div class="auth-wrap">
+            <div class="auth-card" id="auth-card">
+              <div class="auth-loading" id="auth-loading">
+                <span class="spinner spinner--lg" aria-hidden="true"></span>
+                <p data-i18n="auth.loading">正在检查登录状态…</p>
+              </div>
+              <noscript>
+                <p class="noscript-note">账号功能需要 JavaScript。请启用后刷新页面；你仍可下载 Windows 与 Android 版本。<br>Account features need JavaScript. Enable it and reload; downloads still work without it.</p>
+              </noscript>
+
+              <div class="auth-view" id="auth-view" hidden>
+                <div class="auth-tabs" role="tablist" aria-label="账号操作" data-i18n-attr="aria-label:auth.tabsLabel">
+                  <button type="button" class="auth-tab" id="auth-tab-login" role="tab" aria-selected="true" aria-controls="auth-panel-login" tabindex="0"><span data-i18n="auth.tabLogin">登录</span></button>
+                  <button type="button" class="auth-tab" id="auth-tab-signup" role="tab" aria-selected="false" aria-controls="auth-panel-signup" tabindex="-1"><span data-i18n="auth.tabSignup">注册</span></button>
+                </div>
+
+                <div class="auth-alert" id="auth-alert" role="alert" hidden></div>
+                <div class="auth-notice" id="auth-notice" role="status" aria-live="polite" hidden></div>
+
+                <div class="auth-panel" id="auth-panel-login" role="tabpanel" aria-labelledby="auth-tab-login" tabindex="0">
+                  <div class="auth-head">
+                    <h3 id="auth-login-title" data-i18n="auth.login.title">欢迎回来</h3>
+                    <p data-i18n="auth.login.subtitle">登录后，账号与 App 互通。</p>
+                  </div>
+                  <form class="auth-form" id="login-form" novalidate>
+                    <div class="field" data-field="login-email">
+                      <label for="login-email" data-i18n="auth.email">邮箱</label>
+                      <input id="login-email" name="email" type="email" inputmode="email" autocomplete="email" autocapitalize="none" spellcheck="false" maxlength="254" placeholder="name@example.com" required aria-required="true" aria-describedby="login-email-error" data-i18n-attr="placeholder:auth.emailPlaceholder">
+                      <p class="field-error" id="login-email-error"></p>
+                    </div>
+                    <div class="field" data-field="login-password">
+                      <label for="login-password" data-i18n="auth.password">密码</label>
+                      <div class="password-wrap">
+                        <input id="login-password" name="password" type="password" autocomplete="current-password" placeholder="请输入密码" required aria-required="true" aria-describedby="login-password-error" data-i18n-attr="placeholder:auth.passwordPlaceholderLogin">
+                        <button type="button" class="pw-toggle" data-pw-toggle="login-password" aria-label="显示密码" aria-pressed="false" data-i18n-attr="aria-label:auth.showPassword">
+                          <svg class="icon icon-eye" aria-hidden="true" focusable="false"><use href="#i-eye"/></svg>
+                          <svg class="icon icon-eye-off" aria-hidden="true" focusable="false"><use href="#i-eye-off"/></svg>
+                        </button>
+                      </div>
+                      <p class="field-error" id="login-password-error"></p>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block auth-submit" id="login-submit">
+                      <span class="spinner" aria-hidden="true"></span>
+                      <span class="btn-text" data-i18n="auth.login.submit">登录</span>
+                    </button>
+                  </form>
+                  <p class="auth-help" data-i18n-html="auth.login.forgot">忘记密码？本期暂不支持自助找回，请联系<a href="https://github.com/M-Y-chen/learnharness/issues" target="_blank" rel="noopener noreferrer">项目管理员</a>。</p>
+                </div>
+
+                <div class="auth-panel" id="auth-panel-signup" role="tabpanel" aria-labelledby="auth-tab-signup" tabindex="0" hidden>
+                  <div class="auth-head">
+                    <h3 id="auth-signup-title" data-i18n="auth.signup.title">创建账号</h3>
+                    <p data-i18n="auth.signup.subtitle">注册后自动登录；同一账号可在 App 中使用。</p>
+                  </div>
+                  <form class="auth-form" id="signup-form" novalidate>
+                    <div class="field" data-field="signup-nickname">
+                      <label for="signup-nickname" data-i18n="auth.nickname">昵称</label>
+                      <input id="signup-nickname" name="nickname" type="text" autocomplete="nickname" maxlength="60" placeholder="1–60 个字符，显示在账号卡片上" required aria-required="true" aria-describedby="signup-nickname-error" data-i18n-attr="placeholder:auth.nicknamePlaceholder">
+                      <p class="field-error" id="signup-nickname-error"></p>
+                    </div>
+                    <div class="field" data-field="signup-email">
+                      <label for="signup-email" data-i18n="auth.email">邮箱</label>
+                      <input id="signup-email" name="email" type="email" inputmode="email" autocomplete="email" autocapitalize="none" spellcheck="false" maxlength="254" placeholder="name@example.com" required aria-required="true" aria-describedby="signup-email-error" data-i18n-attr="placeholder:auth.emailPlaceholder">
+                      <p class="field-error" id="signup-email-error"></p>
+                    </div>
+                    <div class="field" data-field="signup-password">
+                      <label for="signup-password" data-i18n="auth.password">密码</label>
+                      <div class="password-wrap">
+                        <input id="signup-password" name="password" type="password" autocomplete="new-password" placeholder="至少 6 位" required aria-required="true" aria-describedby="signup-password-error" data-i18n-attr="placeholder:auth.passwordPlaceholderSignup">
+                        <button type="button" class="pw-toggle" data-pw-toggle="signup-password" aria-label="显示密码" aria-pressed="false" data-i18n-attr="aria-label:auth.showPassword">
+                          <svg class="icon icon-eye" aria-hidden="true" focusable="false"><use href="#i-eye"/></svg>
+                          <svg class="icon icon-eye-off" aria-hidden="true" focusable="false"><use href="#i-eye-off"/></svg>
+                        </button>
+                      </div>
+                      <p class="field-error" id="signup-password-error"></p>
+                    </div>
+                    <div class="field" data-field="signup-confirm">
+                      <label for="signup-confirm" data-i18n="auth.confirm">确认密码</label>
+                      <div class="password-wrap">
+                        <input id="signup-confirm" name="confirm" type="password" autocomplete="new-password" placeholder="再次输入密码" required aria-required="true" aria-describedby="signup-confirm-error" data-i18n-attr="placeholder:auth.confirmPlaceholder">
+                        <button type="button" class="pw-toggle" data-pw-toggle="signup-confirm" aria-label="显示密码" aria-pressed="false" data-i18n-attr="aria-label:auth.showPassword">
+                          <svg class="icon icon-eye" aria-hidden="true" focusable="false"><use href="#i-eye"/></svg>
+                          <svg class="icon icon-eye-off" aria-hidden="true" focusable="false"><use href="#i-eye-off"/></svg>
+                        </button>
+                      </div>
+                      <p class="field-error" id="signup-confirm-error"></p>
+                    </div>
+                    <div class="hp-field" aria-hidden="true">
+                      <label for="signup-website">Leave this field empty</label>
+                      <input id="signup-website" name="website" type="text" tabindex="-1" autocomplete="off">
+                    </div>
+                    <div class="field field--consent" data-field="signup-consent">
+                      <label class="consent-label" for="signup-consent">
+                        <input id="signup-consent" name="consent" type="checkbox" aria-describedby="signup-consent-error">
+                        <span data-i18n-html="auth.consent">我已阅读并同意<a href="#privacy">《隐私与数据说明》</a>与<a href="#terms">《使用条款》</a>。</span>
+                      </label>
+                      <p class="field-error" id="signup-consent-error"></p>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block auth-submit" id="signup-submit">
+                      <span class="spinner" aria-hidden="true"></span>
+                      <span class="btn-text" data-i18n="auth.signup.submit">注册并登录</span>
+                    </button>
+                  </form>
+                  <p class="auth-help" data-i18n="auth.signup.help">注册不会上传你的本机学习数据。云同步与 API Key 保险库请在 App 内设置。</p>
+                </div>
+
+                <p class="auth-trustline"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-lock"/></svg><span data-i18n="auth.trustline">密码只发送给 Supabase Auth，本网站不保存。</span></p>
+              </div>
+
+              <div class="auth-user" id="auth-user" hidden>
+                <div class="auth-user-top">
+                  <span class="avatar" id="auth-avatar" aria-hidden="true">L</span>
+                  <div class="auth-user-id">
+                    <span class="auth-user-label" data-i18n="auth.user.label">当前账号</span>
+                    <h3 id="auth-user-name" tabindex="-1">—</h3>
+                    <p id="auth-user-email">—</p>
+                  </div>
+                </div>
+                <p class="auth-user-status"><span class="status-dot" aria-hidden="true"></span><span data-i18n="auth.user.loggedIn">已登录 · 与 App 账号互通</span></p>
+                <div class="auth-user-notice" id="auth-user-notice" role="status" aria-live="polite" hidden></div>
+                <ul class="auth-user-list">
+                  <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-cloud"/></svg><span data-i18n="auth.user.note1">云同步、同步口令与 API Key 保险库请在 App 内设置。</span></li>
+                  <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-shield"/></svg><span data-i18n="auth.user.note2">网页登录不会上传本机学习数据。</span></li>
+                </ul>
+                <button type="button" class="btn btn-secondary btn-block auth-logout" id="logout-btn">
+                  <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-logout"/></svg>
+                  <span class="spinner" aria-hidden="true"></span>
+                  <span class="btn-text" data-i18n="auth.user.logout">退出登录</span>
+                </button>
+                <p class="auth-help" data-i18n-html="auth.user.help">需要找回密码或删除账号？请联系<a href="https://github.com/M-Y-chen/learnharness/issues" target="_blank" rel="noopener noreferrer">项目管理员</a>。</p>
+              </div>
+            </div>
+            <p class="auth-footnote"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-shield"/></svg><span data-i18n="auth.footnote">本网站不收集 API Key、同步口令或手机号；无分析、无追踪脚本。</span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== OPEN SOURCE ============================== -->
+    <section class="section section-alt section-oss" id="opensource" aria-labelledby="oss-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow" data-i18n="oss.eyebrow">开源</p>
+          <h2 id="oss-title" data-i18n="oss.title">代码在 GitHub，署名在上游。</h2>
+          <p class="lede" data-i18n="oss.lede">桌面端与 Android 端均以 AGPL-3.0 发布。本二创版基于 Amos Blomqvist 的 LearnHarness，是独立的非官方衍生作品，与上游没有隶属关系，也未获其背书。</p>
+        </header>
+
+        <div class="repo-grid">
+          <article class="repo-card">
+            <div class="repo-top">
+              <span class="repo-icon" aria-hidden="true"><svg class="icon" focusable="false"><use href="#i-windows"/></svg></span>
+              <span class="repo-kind" data-i18n="oss.repoDesktop.kind">桌面端</span>
+            </div>
+            <h3 class="repo-name">M-Y-chen/learnharness</h3>
+            <p class="repo-desc" data-i18n="oss.repoDesktop.desc">Windows 桌面应用的源码、文档与 Releases；本页 Windows 安装包与便携版即来自此仓库。</p>
+            <div class="repo-links">
+              <a class="repo-link" href="https://github.com/M-Y-chen/learnharness" target="_blank" rel="noopener noreferrer">
+                <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-github"/></svg>
+                <span data-i18n="oss.viewRepo">浏览仓库</span>
+                <svg class="icon icon-end" aria-hidden="true" focusable="false"><use href="#i-external"/></svg>
+                <span class="sr-only" data-i18n="a11y.newTab">（在新标签页打开）</span>
+              </a>
+              <a class="repo-link" href="https://github.com/M-Y-chen/learnharness/releases" target="_blank" rel="noopener noreferrer">
+                <span data-i18n="oss.releases">Releases</span>
+                <svg class="icon icon-end" aria-hidden="true" focusable="false"><use href="#i-external"/></svg>
+                <span class="sr-only" data-i18n="a11y.newTab">（在新标签页打开）</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="repo-card">
+            <div class="repo-top">
+              <span class="repo-icon" aria-hidden="true"><svg class="icon" focusable="false"><use href="#i-android"/></svg></span>
+              <span class="repo-kind" data-i18n="oss.repoAndroid.kind">Android 端</span>
+            </div>
+            <h3 class="repo-name">M-Y-chen/learnharness-android</h3>
+            <p class="repo-desc" data-i18n="oss.repoAndroid.desc">独立 Android 客户端的源码、文档与 Releases；本页 APK 即来自此仓库。</p>
+            <div class="repo-links">
+              <a class="repo-link" href="https://github.com/M-Y-chen/learnharness-android" target="_blank" rel="noopener noreferrer">
+                <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-github"/></svg>
+                <span data-i18n="oss.viewRepo">浏览仓库</span>
+                <svg class="icon icon-end" aria-hidden="true" focusable="false"><use href="#i-external"/></svg>
+                <span class="sr-only" data-i18n="a11y.newTab">（在新标签页打开）</span>
+              </a>
+              <a class="repo-link" href="https://github.com/M-Y-chen/learnharness-android/releases" target="_blank" rel="noopener noreferrer">
+                <span data-i18n="oss.releases">Releases</span>
+                <svg class="icon icon-end" aria-hidden="true" focusable="false"><use href="#i-external"/></svg>
+                <span class="sr-only" data-i18n="a11y.newTab">（在新标签页打开）</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="repo-card repo-card--upstream">
+            <div class="repo-top">
+              <span class="repo-icon" aria-hidden="true"><svg class="icon" focusable="false"><use href="#i-github"/></svg></span>
+              <span class="repo-kind" data-i18n="oss.repoUpstream.kind">上游项目</span>
+              <span class="dl-badge repo-badge" data-i18n="oss.repoUpstream.badge">官方发布以这里为准</span>
+            </div>
+            <h3 class="repo-name">amosblomqvist/learnharness</h3>
+            <p class="repo-desc" data-i18n="oss.repoUpstream.desc">Amos Blomqvist 的原始 LearnHarness 项目（AGPL-3.0）。官方版本、官方下载与官方公告请以这里为准。</p>
+            <div class="repo-links">
+              <a class="repo-link" href="https://github.com/amosblomqvist/learnharness" target="_blank" rel="noopener noreferrer">
+                <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-github"/></svg>
+                <span data-i18n="oss.viewUpstream">查看上游仓库</span>
+                <svg class="icon icon-end" aria-hidden="true" focusable="false"><use href="#i-external"/></svg>
+                <span class="sr-only" data-i18n="a11y.newTab">（在新标签页打开）</span>
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <div class="oss-row">
+          <article class="license-card">
+            <div class="license-head">
+              <span class="license-badge">AGPL-3.0</span>
+              <h3 data-i18n="oss.licenseTitle">开源许可与署名</h3>
+            </div>
+            <p data-i18n-html="oss.licenseBody">桌面端与 Android 端均以 <strong>GNU AGPL-3.0</strong> 发布。本二创版的修改与新增内容同样遵循 AGPL-3.0；分发修改版本时须履行相应义务（包括向网络用户提供对应源代码）。上游版权与第三方许可声明继续有效；上游的 LearnHarness 名称、螺旋图标与官方发布归其作者所有。</p>
+            <div class="license-actions">
+              <a class="btn btn-small btn-secondary" href="LICENSE" target="_blank" rel="noopener noreferrer">
+                <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-file"/></svg>
+                <span data-i18n="oss.readLicense">阅读许可证</span>
+                <span class="sr-only" data-i18n="a11y.newTab">（在新标签页打开）</span>
+              </a>
+              <a class="btn btn-small btn-ghost" href="https://github.com/amosblomqvist/learnharness" target="_blank" rel="noopener noreferrer">
+                <span data-i18n="oss.upstreamRepo">上游仓库</span>
+                <svg class="icon icon-end" aria-hidden="true" focusable="false"><use href="#i-external"/></svg>
+                <span class="sr-only" data-i18n="a11y.newTab">（在新标签页打开）</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="docs-card">
+            <h3 data-i18n="oss.docsTitle">文档与发布</h3>
+            <ul class="doc-links">
+              <li><a href="https://github.com/M-Y-chen/learnharness#readme" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-file"/></svg><span data-i18n="oss.docDesktopReadme">桌面端 README</span><svg class="icon icon-end" aria-hidden="true" focusable="false"><use href="#i-external"/></svg><span class="sr-only" data-i18n="a11y.newTab">（在新标签页打开）</span></a></li>
+              <li><a href="https://github.com/M-Y-chen/learnharness-android#readme" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-file"/></svg><span data-i18n="oss.docAndroidReadme">Android README</span><svg class="icon icon-end" aria-hidden="true" focusable="false"><use href="#i-external"/></svg><span class="sr-only" data-i18n="a11y.newTab">（在新标签页打开）</span></a></li>
+              <li><a href="https://github.com/M-Y-chen/learnharness/tree/main/docs" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-file"/></svg><span data-i18n="oss.docDesktopDocs">桌面端文档目录</span><svg class="icon icon-end" aria-hidden="true" focusable="false"><use href="#i-external"/></svg><span class="sr-only" data-i18n="a11y.newTab">（在新标签页打开）</span></a></li>
+              <li><a href="https://github.com/M-Y-chen/learnharness-android/tree/main/docs" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-file"/></svg><span data-i18n="oss.docAndroidDocs">Android 文档目录</span><svg class="icon icon-end" aria-hidden="true" focusable="false"><use href="#i-external"/></svg><span class="sr-only" data-i18n="a11y.newTab">（在新标签页打开）</span></a></li>
+              <li><a href="https://github.com/M-Y-chen/learnharness/releases/tag/v0.9.3-unofficial.1" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-box"/></svg><span data-i18n="oss.docDesktopRelease">桌面端 v0.9.3-unofficial.1 Release</span><svg class="icon icon-end" aria-hidden="true" focusable="false"><use href="#i-external"/></svg><span class="sr-only" data-i18n="a11y.newTab">（在新标签页打开）</span></a></li>
+              <li><a href="https://github.com/M-Y-chen/learnharness-android/releases/tag/v1.1.0" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-box"/></svg><span data-i18n="oss.docAndroidRelease">Android v1.1.0 Release</span><svg class="icon icon-end" aria-hidden="true" focusable="false"><use href="#i-external"/></svg><span class="sr-only" data-i18n="a11y.newTab">（在新标签页打开）</span></a></li>
+              <li><a href="https://github.com/M-Y-chen/learnharness/issues" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-issue"/></svg><span data-i18n="oss.issues">问题反馈（Issues）</span><svg class="icon icon-end" aria-hidden="true" focusable="false"><use href="#i-external"/></svg><span class="sr-only" data-i18n="a11y.newTab">（在新标签页打开）</span></a></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== FAQ ============================== -->
+    <section class="section section-faq" id="faq" aria-labelledby="faq-title">
+      <div class="container">
+        <div class="faq-wrap">
+          <header class="section-head">
+            <p class="eyebrow" data-i18n="faq.eyebrow">常见问题</p>
+            <h2 id="faq-title" data-i18n="faq.title">你可能想知道的事。</h2>
+            <p class="lede" data-i18n="faq.lede">关于官方身份、Qingxue 技术标识、账号与同步口令、平台、许可和已知限制。</p>
+          </header>
+
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary><span class="faq-q" data-i18n="faq.q1.q">这是官方版吗？</span><span class="faq-icon" aria-hidden="true"></span></summary>
+              <div class="faq-a" data-i18n-html="faq.q1.a"><p>不是。<strong>LearnHarness 非官方二创版</strong>是基于 Amos Blomqvist 的开源项目 <a href="https://github.com/amosblomqvist/learnharness" target="_blank" rel="noopener noreferrer">LearnHarness</a>（AGPL-3.0）的独立衍生作品，非官方，与上游项目没有隶属关系，也未获得其背书。上游的 LearnHarness 名称、螺旋图标与官方发布归其作者所有；本二创版是在上游名称与图标上叠加「非官方」角标，并不代表官方。桌面端沿用独立应用身份，可与官方 LearnHarness 同时安装；Android 端是独立的社区客户端，不是上游官方 App。官方发布请以<a href="https://github.com/amosblomqvist/learnharness" target="_blank" rel="noopener noreferrer">上游仓库</a>为准。</p></div>
+            </details>
+            <details class="faq-item">
+              <summary><span class="faq-q" data-i18n="faq.q2.q">为什么还会有 Qingxue / 轻学 字样？</span><span class="faq-icon" aria-hidden="true"></span></summary>
+              <div class="faq-a" data-i18n-html="faq.q2.a"><p>它们是保留的技术标识，不是产品显示名。为保留现有数据、安装/升级路径，并与官方 LearnHarness 独立共存，桌面端继续使用 appId <code>com.mychen.qingxue</code>、package name <code>qingxue</code>、可执行文件 <code>Qingxue.exe</code>、数据目录 <code>%APPDATA%\Qingxue</code> 与安装目录 <code>%LOCALAPPDATA%\Programs\qingxue</code>；Android 端沿用 applicationId <code>com.mychen.qingxue</code> 与原有的本机存储键。界面、快捷方式、安装器与发布标题已经统一显示为「LearnHarness 非官方二创版」。更早以「轻学 / Qingxue」命名的测试发布已撤下，本二创版不以它作为产品名。</p></div>
+            </details>
+            <details class="faq-item">
+              <summary><span class="faq-q" data-i18n="faq.q3.q">账号和同步口令有什么区别？</span><span class="faq-icon" aria-hidden="true"></span></summary>
+              <div class="faq-a" data-i18n-html="faq.q3.a"><p><strong>账号</strong>用于证明「你是谁」：邮箱 + 密码，由 Supabase Auth 管理，在本网站与 App 通用，用来登录和（在 App 内选择）云同步。<strong>同步口令</strong>用于加密「你的 API Key」：只在 App 内单独设置（至少 8 位，与登录密码不同），在本机派生密钥后以 AES-256-GCM 加密，云端只保存密文；它不会上传，也不能用来登录。忘记同步口令只能重设，旧密文无法恢复；本网站不收集、不设置、不保存同步口令或 API Key。</p></div>
+            </details>
+            <details class="faq-item">
+              <summary><span class="faq-q" data-i18n="faq.q4.q">支持哪些系统？我的数据在哪里？</span><span class="faq-icon" aria-hidden="true"></span></summary>
+              <div class="faq-a" data-i18n-html="faq.q4.a"><p>当前提供 <strong>Windows 10/11 x64</strong>（安装包与便携版）和 <strong>Android 8.0+</strong>（minSdk 26）。macOS 与 Linux 未提供构建，需要自行从源码构建。学习会话、设置、知识图谱与 API Key 默认保存在本机；不登录时全部功能照常可用。登录并在 App 内启用云同步后，会话、非敏感设置、知识图谱文本快照等会同步到发布者的 Supabase 项目（RLS 保护）；跨端会话只读。API Key 只在启用保险库后以密文上云。创建网页账号不会自动上传你的本机学习数据。本地优先不等于离线：模型请求会发往你配置的服务商，联网研究、云端语音与自定义转写也会访问外部服务。</p></div>
+            </details>
+            <details class="faq-item">
+              <summary><span class="faq-q" data-i18n="faq.q5.q">免费吗？开源吗？</span><span class="faq-icon" aria-hidden="true"></span></summary>
+              <div class="faq-a" data-i18n-html="faq.q5.a"><p>下载与使用本二创版本身不收费，没有订阅，也没有加价；你只需承担自己选择的模型服务、CLI 或云端语音等第三方费用。桌面端与 Android 端均以 <strong>GNU AGPL-3.0</strong> 发布，源码在上方仓库中；系统提示词可见、可编辑。分发修改版本时须遵守 AGPL-3.0，包括向网络用户提供对应源代码等义务。</p></div>
+            </details>
+            <details class="faq-item">
+              <summary><span class="faq-q" data-i18n="faq.q6.q">有哪些已知限制？</span><span class="faq-icon" aria-hidden="true"></span></summary>
+              <div class="faq-a" data-i18n-html="faq.q6.a"><p>Windows 构建未签名，可能出现 SmartScreen 提示；macOS / Linux 未提供构建。Android 版当前不内置本地语音模型；真实 DeepSeek 云端 ASR 与真机录音尚未在真实环境验证（有模拟器与自动化测试覆盖）。账号目前没有邮箱验证、自助找回密码、修改密码或注销/删除；跨端云同步只提供只读会话。旧版 Android v1.0.0 与更早的桌面中文版数据不会自动迁移。发布者的 Supabase 后端面向自己与少数朋友，不承诺 SLA、容量或长期保留，请勿存放敏感或必须长期保存的资料。社区插件内容归各自作者，使用前请自行判断。</p></div>
+            </details>
+            <details class="faq-item">
+              <summary><span class="faq-q" data-i18n="faq.q7.q">截图里的账号和数据是真的吗？</span><span class="faq-icon" aria-hidden="true"></span></summary>
+              <div class="faq-a" data-i18n-html="faq.q7.a"><p>截图来自本二创版的测试构建，使用一次性测试账号、seed 的学习会话与演示数据；保险库中展示的是假 API Key。Android 截图中的真实账号邮箱已在裁切时隐去。网站上的账号功能连接真实的 Supabase 项目（注册与登录会真实创建账号）；网页测试账号只用于验收，不会写入页面或仓库。</p></div>
+            </details>
+            <details class="faq-item">
+              <summary><span class="faq-q" data-i18n="faq.q8.q">这个网站收集哪些数据？如何删除账号？</span><span class="faq-icon" aria-hidden="true"></span></summary>
+              <div class="faq-a" data-i18n-html="faq.q8.a"><p>本网站没有分析、广告、追踪脚本或第三方资源。注册时，昵称、邮箱与密码会发送到发布者的 Supabase 项目：密码仅用于 Supabase Auth 鉴权，本站不保存；昵称与邮箱保存在 <code>profiles</code> 表中，供登录后显示。浏览器 <code>localStorage</code> 仅保存会话令牌与语言偏好；不收集 API Key、同步口令、手机号或本机学习数据。账号数据受 Supabase RLS 保护；如需找回密码、修改邮箱或删除账号，请通过<a href="https://github.com/M-Y-chen/learnharness/issues" target="_blank" rel="noopener noreferrer">桌面仓库 Issues</a> 联系项目管理员。请勿在公开 Issue 中发送密码、令牌或 API Key。</p></div>
+            </details>
+            <details class="faq-item">
+              <summary><span class="faq-q" data-i18n="faq.q9.q">下载后如何校验文件？</span><span class="faq-icon" aria-hidden="true"></span></summary>
+              <div class="faq-a" data-i18n-html="faq.q9.a"><p>每个下载卡片都提供完整 SHA-256 和复制按钮。Windows 可在 PowerShell / 命令提示符运行 <code>certutil -hashfile 文件名 SHA256</code>；Linux 使用 <code>sha256sum 文件名</code>，macOS 使用 <code>shasum -a 256 文件名</code>。将输出与页面上的值逐字比对（不区分大小写）。Windows 构建未签名，校验后如遇 SmartScreen，可选择「更多信息 → 仍要运行」；Android 安装 APK 需允许安装未知来源应用。</p></div>
+            </details>
+            <details class="faq-item">
+              <summary><span class="faq-q" data-i18n="faq.q10.q">网页账号能在 App 里直接用吗？会同步学习数据吗？</span><span class="faq-icon" aria-hidden="true"></span></summary>
+              <div class="faq-a" data-i18n-html="faq.q10.a"><p>可以。网页与 App 使用同一个 Supabase 项目，用同一邮箱和密码即可登录。但网页注册/登录不会自动同步或上传本机学习数据：云同步需要在 App 内登录后开启；跨端会话只读；同步口令与 API Key 保险库也需要在 App 内单独设置。</p></div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== PRIVACY & TERMS ============================== -->
+    <section class="section section-alt section-privacy" id="privacy" aria-labelledby="privacy-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow" data-i18n="privacy.eyebrow">隐私与条款</p>
+          <h2 id="privacy-title" data-i18n="privacy.title">简单说：只处理账号需要的数据。</h2>
+          <p class="lede" data-i18n="privacy.lede">没有分析、没有广告、没有追踪脚本。下面说明账号功能会用到的数据，以及使用本站的规则。</p>
+        </header>
+
+        <div class="privacy-grid">
+          <article class="policy-card" id="privacy-notice" aria-labelledby="privacy-notice-title">
+            <div class="policy-head">
+              <span class="policy-icon" aria-hidden="true"><svg class="icon" focusable="false"><use href="#i-shield"/></svg></span>
+              <h3 id="privacy-notice-title" data-i18n="privacy.noticeTitle">隐私与数据说明</h3>
+            </div>
+            <ul class="policy-list">
+              <li data-i18n-html="privacy.p1"><strong>账号数据。</strong>注册时，昵称、邮箱与密码会发送到发布者的 Supabase 项目。密码仅用于 Supabase Auth 校验，本网站不保存；昵称与邮箱保存在 <code>profiles</code> 表，用于登录后显示。登录会话由 Supabase Auth 签发。</li>
+              <li data-i18n-html="privacy.p2"><strong>浏览器本地存储。</strong><code>localStorage</code> 仅保存登录会话令牌与语言偏好。退出登录或会话失效后会清除令牌；本站不保存密码、不使用 Cookie、不做分析或追踪。</li>
+              <li data-i18n-html="privacy.p3"><strong>我们不收集。</strong>API Key、同步口令、手机号、学习记录均不在本网站收集。网页注册或登录不会自动上传你的本机学习数据；云同步、API Key 保险库与同步口令只在 App 内设置。</li>
+              <li data-i18n-html="privacy.p4"><strong>你的选择。</strong>可随时退出登录或清除浏览器站点数据。找回密码、修改邮箱或删除账号等请求，请通过<a href="https://github.com/M-Y-chen/learnharness/issues" target="_blank" rel="noopener noreferrer">桌面仓库 Issues</a> 联系项目管理员（请勿在公开 Issue 中发送密码、令牌或 API Key）。账号数据由发布者的 Supabase 项目保存并受 RLS 保护；本项目面向维护者与少数朋友，不承诺 SLA 或长期保留。</li>
+              <li data-i18n-html="privacy.p5"><strong>测试与演示。</strong>页面截图使用一次性测试账号、seed 的会话与演示数据；保险库中为假 Key，Android 截图中的真实邮箱已裁切。网站不包含任何真实用户凭据或测试账号密码。</li>
+            </ul>
+          </article>
+
+          <article class="policy-card" id="terms" aria-labelledby="terms-title">
+            <div class="policy-head">
+              <span class="policy-icon" aria-hidden="true"><svg class="icon" focusable="false"><use href="#i-file"/></svg></span>
+              <h3 id="terms-title" data-i18n="privacy.termsTitle">使用条款</h3>
+            </div>
+            <ul class="policy-list">
+              <li data-i18n-html="privacy.t1"><strong>性质。</strong>本站是 LearnHarness 非官方二创版的非官方网站，与上游 LearnHarness 项目及 Amos Blomqvist 没有隶属关系，也未获其背书。上游名称、螺旋图标与官方发布归其作者所有。</li>
+              <li data-i18n-html="privacy.t2"><strong>按现状提供。</strong>网站与账号后端面向维护者与少数朋友，按「现状」提供，不承诺可用性、容量或数据长期保留。请自行备份重要学习数据，勿存放敏感或必须长期保存的资料。</li>
+              <li data-i18n-html="privacy.t3"><strong>合理使用。</strong>请使用自己的邮箱注册，不要冒用他人身份、批量注册、滥用接口或尝试未授权访问；使用 App 与模型服务时，也请遵守相应服务商的条款。</li>
+              <li data-i18n-html="privacy.t4"><strong>开源许可。</strong>桌面端与 Android 端以 GNU AGPL-3.0 发布；分发修改版本时须遵守 AGPL-3.0 的相应义务。本网站用于介绍本二创版；上游名称、螺旋图标及截图中的第三方组件归其各自权利人所有。</li>
+              <li data-i18n-html="privacy.t5"><strong>变更与联系。</strong>账号规则、下载版本与这些说明可能随项目更新，重大变化会更新本页。问题与请求请通过<a href="https://github.com/M-Y-chen/learnharness/issues" target="_blank" rel="noopener noreferrer">桌面仓库 Issues</a> 联系项目管理员。</li>
+            </ul>
+          </article>
+        </div>
+        <p class="policy-updated"><span data-i18n="privacy.updated">最后更新：2026-12-28</span><span aria-hidden="true"> · </span><a href="#faq" data-i18n="privacy.faqLink">查看常见问题</a></p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================== FOOTER ============================== -->
+  <footer class="site-footer" id="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="#top" aria-label="LearnHarness 非官方二创版 — 回到顶部" data-i18n-attr="aria-label:nav.brandHome">
+            <img class="brand-mark" src="assets/img/learnharness-mark.svg" width="38" height="38" alt="" aria-hidden="true">
+            <span class="brand-word">LearnHarness</span>
+            <span class="brand-badge"><span data-i18n="brand.badge">非官方二创版</span></span>
+          </a>
+          <p class="footer-tagline" data-i18n="footer.tagline">本地优先的 AI 学习工具。基于 LearnHarness 的非官方二创版。</p>
+          <p class="footer-privacy-inline"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-shield"/></svg><span data-i18n="footer.privacyInline">无分析 · 无追踪 · 无广告</span></p>
+        </div>
+
+        <nav class="footer-col" aria-labelledby="footer-nav-title">
+          <h3 id="footer-nav-title" data-i18n="footer.explore">页面</h3>
+          <ul>
+            <li><a href="#features" data-i18n="nav.features">功能</a></li>
+            <li><a href="#screenshots" data-i18n="nav.screens">界面</a></li>
+            <li><a href="#download" data-i18n="nav.download">下载</a></li>
+            <li><a href="#account" data-i18n="nav.account">账号</a></li>
+            <li><a href="#faq" data-i18n="nav.faq">常见问题</a></li>
+          </ul>
+        </nav>
+
+        <nav class="footer-col" aria-labelledby="footer-project-title">
+          <h3 id="footer-project-title" data-i18n="footer.project">项目</h3>
+          <ul>
+            <li><a href="https://github.com/M-Y-chen/learnharness" target="_blank" rel="noopener noreferrer"><span data-i18n="footer.repoDesktop">桌面端 GitHub</span><svg class="icon icon-end" aria-hidden="true" focusable="false"><use href="#i-external"/></svg><span class="sr-only" data-i18n="a11y.newTab">（在新标签页打开）</span></a></li>
+            <li><a href="https://github.com/M-Y-chen/learnharness-android" target="_blank" rel="noopener noreferrer"><span data-i18n="footer.repoAndroid">Android GitHub</span><svg class="icon icon-end" aria-hidden="true" focusable="false"><use href="#i-external"/></svg><span class="sr-only" data-i18n="a11y.newTab">（在新标签页打开）</span></a></li>
+            <li><a href="https://github.com/amosblomqvist/learnharness" target="_blank" rel="noopener noreferrer"><span data-i18n="footer.repoUpstream">上游 LearnHarness</span><svg class="icon icon-end" aria-hidden="true" focusable="false"><use href="#i-external"/></svg><span class="sr-only" data-i18n="a11y.newTab">（在新标签页打开）</span></a></li>
+            <li><a href="https://github.com/M-Y-chen/learnharness/releases/tag/v0.9.3-unofficial.1" target="_blank" rel="noopener noreferrer"><span data-i18n="footer.releaseDesktop">桌面端 Release</span><svg class="icon icon-end" aria-hidden="true" focusable="false"><use href="#i-external"/></svg><span class="sr-only" data-i18n="a11y.newTab">（在新标签页打开）</span></a></li>
+            <li><a href="https://github.com/M-Y-chen/learnharness-android/releases/tag/v1.1.0" target="_blank" rel="noopener noreferrer"><span data-i18n="footer.releaseAndroid">Android Release</span><svg class="icon icon-end" aria-hidden="true" focusable="false"><use href="#i-external"/></svg><span class="sr-only" data-i18n="a11y.newTab">（在新标签页打开）</span></a></li>
+          </ul>
+        </nav>
+
+        <nav class="footer-col" aria-labelledby="footer-about-title">
+          <h3 id="footer-about-title" data-i18n="footer.about">说明</h3>
+          <ul>
+            <li><a href="#privacy" data-i18n="footer.privacyNotice">隐私与数据说明</a></li>
+            <li><a href="#terms" data-i18n="footer.terms">使用条款</a></li>
+            <li><a href="LICENSE" target="_blank" rel="noopener noreferrer"><span data-i18n="footer.license">AGPL-3.0 许可证</span><svg class="icon icon-end" aria-hidden="true" focusable="false"><use href="#i-external"/></svg><span class="sr-only" data-i18n="a11y.newTab">（在新标签页打开）</span></a></li>
+            <li><a href="https://github.com/M-Y-chen/learnharness/issues" target="_blank" rel="noopener noreferrer"><span data-i18n="footer.feedback">问题反馈</span><svg class="icon icon-end" aria-hidden="true" focusable="false"><use href="#i-external"/></svg><span class="sr-only" data-i18n="a11y.newTab">（在新标签页打开）</span></a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="footer-disclaimer">
+        <p data-i18n-html="footer.disclaimer"><strong>LearnHarness 非官方二创版</strong> 是基于 Amos Blomqvist 的 LearnHarness（AGPL-3.0）的独立衍生作品，非官方，与上游项目无隶属关系，也未获其背书。上游 LearnHarness 名称、螺旋图标与官方发布归其作者所有。官方发布请以<a href="https://github.com/amosblomqvist/learnharness" target="_blank" rel="noopener noreferrer">上游仓库</a>为准。</p>
+        <p data-i18n="footer.privacyLong">本网站不使用 Cookie、分析或追踪脚本；账号功能仅在需要时连接发布者的 Supabase 项目。</p>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-legal">
+          <p class="footer-copy" data-i18n="footer.copyright">© 2026 LearnHarness 非官方二创版 contributors</p>
+          <p class="footer-upstream" data-i18n-html="footer.upstream">Based on <a href="https://github.com/amosblomqvist/learnharness" target="_blank" rel="noopener noreferrer">LearnHarness</a> © Amos Blomqvist · AGPL-3.0</p>
+        </div>
+        <div class="footer-actions">
+          <div class="lang-switch lang-switch--footer" role="group" aria-label="语言" data-i18n-attr="aria-label:nav.langLabel">
+            <button type="button" class="lang-btn" data-lang="zh" lang="zh-CN" aria-pressed="true">中文</button>
+            <button type="button" class="lang-btn" data-lang="en" lang="en" aria-pressed="false">EN</button>
+          </div>
+          <a class="back-top" href="#top"><span data-i18n="footer.backTop">回到顶部</span><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow-up"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================== LIGHTBOX ============================== -->
+  <dialog class="lightbox" id="lightbox" aria-labelledby="lightbox-title" aria-describedby="lightbox-desc">
+    <div class="lightbox-inner">
+      <div class="lightbox-bar">
+        <span class="lightbox-group" id="lightbox-group">Windows 桌面</span>
+        <span class="lightbox-counter" id="lightbox-counter">1 / 5</span>
+        <button type="button" class="icon-btn lightbox-close" id="lightbox-close" aria-label="关闭" data-i18n-attr="aria-label:lightbox.close" autofocus>
+          <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-close"/></svg>
+        </button>
+      </div>
+      <div class="lightbox-media">
+        <img id="lightbox-img" src="assets/img/screenshots/desktop-home.png" alt="" decoding="async">
+      </div>
+      <div class="lightbox-foot">
+        <div class="lightbox-text">
+          <strong id="lightbox-title"></strong>
+          <p id="lightbox-desc"></p>
+        </div>
+        <div class="lightbox-actions">
+          <button type="button" class="icon-btn" id="lightbox-prev" aria-label="上一张" data-i18n-attr="aria-label:lightbox.prev">
+            <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-chevron-left"/></svg>
+          </button>
+          <button type="button" class="icon-btn" id="lightbox-next" aria-label="下一张" data-i18n-attr="aria-label:lightbox.next">
+            <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-chevron-right"/></svg>
+          </button>
+          <a class="btn btn-small btn-secondary" id="lightbox-original" href="#" target="_blank" rel="noopener noreferrer">
+            <span data-i18n="lightbox.openOriginal">打开原图</span>
+            <svg class="icon icon-end" aria-hidden="true" focusable="false"><use href="#i-external"/></svg>
+            <span class="sr-only" data-i18n="a11y.newTab">（在新标签页打开）</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="assets/js/config.js" defer></script>
+  <script src="assets/js/i18n.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+  <script src="assets/js/auth.js" defer></script>
+</body>
+</html>
