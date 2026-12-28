@@ -1036,7 +1036,7 @@
             </details>
             <details class="faq-item">
               <summary><span class="faq-q" data-i18n="faq.q9.q">下载后如何校验文件？</span><span class="faq-icon" aria-hidden="true"></span></summary>
-              <div class="faq-a" data-i18n-html="faq.q9.a"><p>每个下载卡片都提供完整 SHA-256 和复制按钮。Windows 可在 PowerShell / 命令提示符运行 <code>certutil -hashfile 文件名 SHA256</code>；Linux 使用 <code>sha256sum 文件名</code>，macOS 使用 <code>shasum -a 256 文件名</code>。将输出与页面上的值逐字比对（不区分大小写）。Windows 构建未签名，校验后如遇 SmartScreen，可选择「更多信息 → 仍要运行」；Android 安装 APK 需允许安装未知来源应用。</p></div>
+              <div class="faq-a" data-i18n-html="faq.q9.a"><p>每个下载卡片都提供完整 SHA-256 和复制按钮。Windows 可在 PowerShell / 命令提示符运行 <code>certutil -hashfile 文件名 SHA256</code>；Linux 使用 <code>sha256sum 文件名</code>，macOS 使用 <code>shasum -a 256 文件名</code>。将输出与页面上的值逐字比对（不区分大小写）。Windows 构建未签名，校验后如遇 SmartScreen，可选择「更多信息 → 仍要运行」；Android 安装 APK 需允许安装未知来源应用。</p><p>如果安装时报 <code>Installer integrity check has failed</code>，几乎都是文件在下载或拷贝过程中损坏/不完整：请先核对 SHA-256，再重新下载（或直接在本站/GitHub Release 下载到本机磁盘）；不要使用改名或不完整的旧包。每个 Release 还附有 <code>SHA256SUMS.txt</code> 可供批量校验。</p></div>
             </details>
             <details class="faq-item">
               <summary><span class="faq-q" data-i18n="faq.q10.q">网页账号能在 App 里直接用吗？会同步学习数据吗？</span><span class="faq-icon" aria-hidden="true"></span></summary>
