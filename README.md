@@ -301,12 +301,12 @@ window.LH_SITE_CONFIG = Object.freeze({
 
 ## 维护清单（发布前）
 
-- [ ] 站点文件已放入 `M-Y-chen/m-y-chen.github.io` 根目录，未带入任何测试凭据/内部文件；`.nojekyll` 存在。
-- [ ] 页面三组 SHA、大小、版本、文件名与最新 GitHub Release 一致；外链与资产直链可访问。
-- [ ] 在 `https://m-y-chen.github.io/` 上复测注册/登录/刷新/退出（使用一次性测试账号，测后在 Supabase 清理）。
-- [ ] 中英两种语言、1440 桌面与 390 手机、404 页面、`?lang=en` 均正常；控制台无错误。
-- [ ] 如有版本/截图/文案更新，已同步更新 `i18n.js`、README 表格、`sitemap.xml` 和 OG 图（如需要）。
-- [ ] 如更换 Supabase 项目：`config.js` 仅有两项公开值，且已确认 CORS/Confirm email/profiles RLS/触发器；未写入任何 privilege key。
-- [ ] 清理验收测试账号（`web-test-account.json` 中的账号）并保留清理记录。
+- [x] 站点文件已推送至 `M-Y-chen/m-y-chen.github.io` `main`（2026-12-28；GitHub Pages 已启用：branch `main`、`/` root、legacy build、HTTPS enforced），未带入任何测试凭据/内部文件；`.nojekyll` 存在。
+- [x] 页面三组 SHA、大小、版本、文件名与最新 GitHub Release 一致；15/15 外链通过；三个资产直链 Range 校验字节数一致。
+- [x] 生产域名验证（2026-12-28，lead）：`https://m-y-chen.github.io/` 真实浏览器 **32/32** 项通过——中文默认/EN 切换/`?lang=en`、三个下载直链、三仓库与上游链接、移动端 390 无横向溢出、自定义 404、控制台/资源零错误；账号 C 登录（profiles 昵称/邮箱）→ 刷新保持 → 退出；用本地真实注册的一次性账号 `Qx Web e62c` 在线上登录成功并显示 profiles 昵称 → 退出。真实注册请求在本地 `http://127.0.0.1:4173` 对同一项目执行（200、自动登录、profiles 昵称/邮箱、退出/重登/刷新保持）；为避免产生额外垃圾账号，未在生产域名再次 POST /auth/v1/signup（登录/退出/refresh/profiles 已在线上验证，同一 CORS 与 Supabase 端点）。证据：`F:\Study\qingxue-work\site-review\live\live-verify.json`。
+- [x] 中英两种语言、1440 桌面与 390 手机（另测 320）、404 页面、`?lang=en` 均正常；生产与本地控制台/资源零错误（本地 UI 253/253、auth 70/70）。
+- [x] 当前版本/截图/文案/OG 图已与 2026-12-28 发布同步；后续更新按本清单执行。
+- [x] 当前 Supabase 配置仅含 Project URL + publishable key（`config.js` 两项公开值）；CORS/Confirm email（关闭）/profiles RLS/触发器已由真实注册与线上登录验证；未写入任何 privilege key。
+- [ ] 清理验收测试账号：`qx-web-e62c5d55@example.com`（昵称 `Qx Web e62c`，见仓库外 `web-test-account.json`，未入库），以及既有 `qx-e2e-*` / `qx-ui-*` / `qx-cross-*` 测试账号；需项目管理员在 Supabase Dashboard → Authentication → Users 手动删除（无 service_role），完成后可勾选。
 
-最后更新：2026-12-28
+最后更新：2026-12-28（已上线并完成生产验证）
