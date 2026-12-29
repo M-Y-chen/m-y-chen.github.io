@@ -258,9 +258,10 @@ window.LH_SITE_CONFIG = Object.freeze({
 
 - **本次变更**：默认免费体验上线——功能一览新增「默认免费体验，无需 Key」卡片，功能卡由 7 张增至 **8 张**；Android 首页截图换为 1.3.0 全新安装实拍（顶部免费体验提示）；下载区更新为 Windows v0.11.0-unofficial.1 与 Android v1.3.0（新大小/SHA-256/直链）；新增安装说明「免费体验（默认，发布者代理）」；FAQ 新增第 11 问（免费体验是什么、限额、隐私与无需登录/Key）；Hero、meta、特性、FAQ q4/q5/q6、隐私说明（p6 免费体验数据边界）、使用条款（t6）、页脚/OSS Release 链接同步；保留「已有自己的 Key/订阅/自定义端点不会被切换」与「云端会话只读」等既有口径。
 - **本地自动化**（`site-review/accept-ui-v011.mjs`，静态服务 `127.0.0.1:4173`，Chrome 无头，真实浏览器）：**277 项检查全部通过（0 fail）**。覆盖中英双语 i18n、8 张功能卡、18 张截图与懒加载、Tab 计数（Desktop 6 / Android 12）、5 条安装说明、11 条 FAQ、下载文件名/字节数/SHA-256/复制按钮、三个 Release 直链与发布链接、Lightbox（当前组 1/12、1/6，键盘 ← → / Home / End / Esc、焦点回收、原图链接）、CSP、无横向溢出、移动端 390×844、隐私/条款、404、减少动画等；新增免费体验专项检查（中英 feature/hero/meta/FAQ/隐私/安装说明/截图标题/Android 首页加载）。证据：`site-review-v011/ui-acceptance.json` 与截图。
-- **Release 资产核对**：待发布后核对（Windows setup/zip 与 Android APK 的 GitHub Release API 字节数、SHA-256、下载直链 HTTP 状态）。
-- **外链巡检**：待发布后运行 `site-review/_check-links.mjs` 并记录（需三个 Release 资产已上传）。
-- **线上复验**：待发布后运行 `live-verify` 并记录。
+- **Release 资产核对**：GitHub Release API 与页面一致——Windows `v0.11.0-unofficial.1`：`LearnHarness-unofficial-0.11.0-x64-setup.exe`（183,424,712 字节；SHA-256 `582C4DD1E40FAE35738AB438AB2D0E5BFDCC7B93354B71576211450399518950`，GitHub digest 一致）、`LearnHarness-unofficial-0.11.0-win-x64-portable.zip`（239,968,606 字节；`14D27A49B05FA85B95BD9B46398CA76F8CE23F2601F3B37D9D1059D0E07FE472`）、`SHA256SUMS.txt`（229 字节）；Android `v1.3.0`：`LearnHarness-unofficial-1.3.0-release.apk`（9,583,512 字节；`460C1B6E6EBE324C23CD52F046CBB4D4E1B0D8C2A6F79743B2C9F32886AC3F99`）、`SHA256SUMS.txt`（108 字节）。全部 `state=uploaded`，大小/SHA-256 与页面、README、发布说明一致。
+- **外链巡检**：页面全部 16 个外链（仓库、README、docs、Releases、三个资产直链、上游仓库、Issue、free-tier 文档）最终 **16/16 通过**（三个 Release 资产 GET Range 0-0 返回 206，`Content-Range` 总字节数 183,424,712 / 239,968,606 / 9,583,512 与页面一致）；证据 `site-review-v011/link-check.json`。检查中 GitHub 对 `docs/free-tier.md` 页面短暂返回 429，重试后 200。
+- **线上复验（2026-12-29，发布后）**：`https://m-y-chen.github.io/` 实测 **31/31 检查通过**（`site-review/live-verify-v011.mjs`）：当前版本 `Windows 0.11.0-unofficial.1 · Android 1.3.0`、8 张功能卡（01「默认免费体验，无需 Key」）、11 条 FAQ（第 11 问免费体验）、5 条安装说明（含免费体验默认/发布者代理）、下载区文件名/大小/SHA-256 与 `SHA256SUMS.txt` 一致、Android 首页新截图（免费体验提示）加载正常、中/English 双语文案（hero/meta/feature/FAQ/隐私/条款）、移动端 390×844 无横向溢出、404 正常、控制台 0 error、无失败请求/4xx/5xx；三个资产直链 Range 请求返回 206 且总字节数正确（183,424,712 / 239,968,606 / 9,583,512）。截图与 JSON 证据在 `site-review-v011/live/`。
+- **发布提交**：站点页面提交 `99122d172fa991fb27022f3dc8bd52c24bdb00d4`（线上复验所用；本 README 验收记录的后续提交不改变页面内容）；发布说明与资产见 GitHub Releases `v0.11.0-unofficial.1` / `v1.3.0`。
 - **未在本次浏览器验收中覆盖**：登录/注册真实账号流程（未改账号脚本/表单）、第三方字体/外部 CDN（站点无）、真实邮件与删除账号接口（站点无）。
 
 ### 历史验收记录（2026-12-29，v0.10.0-unofficial.1 / v1.2.0）
