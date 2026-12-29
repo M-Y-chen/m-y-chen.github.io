@@ -4,8 +4,8 @@
 
 > **非官方声明**：**LearnHarness 非官方二创版** 是基于 [Amos Blomqvist 的 LearnHarness](https://github.com/amosblomqvist/learnharness)（AGPL-3.0）的独立衍生作品：**非官方**，与上游项目没有隶属关系，也未获得其背书。上游的 LearnHarness 名称、螺旋图标与官方发布归其作者所有；本作不是官方版，官方发布请以上游仓库为准。此前以「轻学 / Qingxue」命名的测试发布已撤下，本二创版不以它作为产品名；页面与 FAQ 仅解释为兼容而保留的技术标识。
 
-- 桌面端仓库：<https://github.com/M-Y-chen/learnharness>（Windows v0.10.0-unofficial.1）
-- Android 仓库：<https://github.com/M-Y-chen/learnharness-android>（Android v1.2.0）
+- 桌面端仓库：<https://github.com/M-Y-chen/learnharness>（Windows v0.11.0-unofficial.1）
+- Android 仓库：<https://github.com/M-Y-chen/learnharness-android>（Android v1.3.0）
 - 上游仓库：<https://github.com/amosblomqvist/learnharness>
 - 许可：GNU AGPL-3.0（见 [LICENSE](LICENSE)）
 
@@ -18,26 +18,26 @@
 | 首屏 Hero | 品牌「LearnHarness + 非官方二创版」、双语 tagline/简介、Windows/Android/GitHub CTA、桌面 + Android 实拍主图 |
 | 非官方声明 | 上游署名、AGPL-3.0、无隶属关系/未获背书；显眼但友好 |
 | 项目事实条 | 18 张界面实拍、2 个平台、0 个追踪/分析脚本、AGPL-3.0 |
-| 功能一览 | 自适应教学；题卡/要点/知识图谱；出题设置与 FSRS-6 复习提醒；自带模型与插件；语音（本地优先）；可选账号与云同步；Windows + Android；以及三条边界说明（本地优先 ≠ 离线、数据与 Key、开源可审查） |
-| 界面预览 | 桌面 6 张 + Android 12 张（含复习中心、自评、通知等本次新增实拍），Tab 分组、懒加载、点击打开原生 `<dialog>` Lightbox（键盘 ← → / Home / End / Esc、焦点回收、打开原图） |
+| 功能一览 | 8 张功能卡：默认免费体验（智谱 GLM-4.5-Flash，经发布者代理、每日限额）；自适应教学；题卡/要点/知识图谱；自带模型与插件；语音（本地优先）；可选账号与云同步；Windows + Android；出题设置与 FSRS-6 复习提醒；以及三条边界说明（本地优先 ≠ 离线、数据与 Key、开源可审查） |
+| 界面预览 | 桌面 6 张 + Android 12 张（含复习中心、自评、通知等实拍；Android 首页为 1.3.0 全新安装并显示免费体验提示），Tab 分组、懒加载、点击打开原生 `<dialog>` Lightbox（键盘 ← → / Home / End / Esc、焦点回收、打开原图） |
 | 下载 | 三个下载卡（Windows 安装包 / Windows 便携版 / Android APK），版本、大小、系统要求、GitHub Release 资产直链、「查看 Release」、可折叠完整 SHA-256 + 复制按钮、安装/校验说明 |
 | 账号 | 真实可用的注册 / 登录 / 退出；已登录卡片显示头像首字母、昵称、邮箱、状态与 App 互通声明；所有安全边界与隐私说明 |
 | 开源仓库 | 桌面端 / Android / 上游仓库、README、docs、Releases、许可链接、AGPL-3.0 说明 |
-| FAQ | 10 个中英双语问答：官方身份、Qingxue 技术标识、账号 vs 同步口令、平台与数据、免费/开源、已知限制、截图与测试数据、网站数据与账号删除、下载校验、网页账号与 App 的关系 |
-| 隐私与条款 | 隐私与数据说明、使用条款、演示/测试数据说明、最后更新日期 |
+| FAQ | 11 个中英双语问答：官方身份、Qingxue 技术标识、账号 vs 同步口令、平台与数据、免费/开源、已知限制、截图与测试数据、网站数据与账号删除、下载校验、网页账号与 App 的关系、默认免费体验（代理/限额/隐私/无需登录或 Key） |
+| 隐私与条款 | 隐私与数据说明（新增 App 默认免费体验的数据边界）、使用条款（新增免费体验条款）、演示/测试数据说明、最后更新日期（2026-12-29） |
 | 页脚 | 非官方声明、上游署名、版权、GitHub/Releases/docs/许可/反馈、语言切换、回到顶部 |
 | 404 | GitHub Pages 404 页，中英双语 + 返回首页 / GitHub；使用根绝对路径引用资源 |
 | 其他 | `robots.txt`、`sitemap.xml`、`favicon.ico`、`site.webmanifest`、`.nojekyll`、OG 社交分享封面图 |
 
-下载内容与当前 Release 严格对应（2026-12-29 核对）：
+下载内容与当前 Release 严格对应（v0.11.0-unofficial.1 / v1.3.0，2026-12-29 核对）：
 
 | 平台 | 文件 | 版本 | 大小 | SHA-256 |
 | --- | --- | --- | --- | --- |
-| Windows 安装包 | `LearnHarness-unofficial-0.10.0-x64-setup.exe` | 0.10.0-unofficial.1 | 183,128,836 字节（约 174.65 MB） | `765B13486A19C233CBAF79B1E55EF3074EFB619838616AE603288306832091B2` |
-| Windows 便携版 | `LearnHarness-unofficial-0.10.0-win-x64-portable.zip` | 0.10.0-unofficial.1 | 239,631,429 字节（约 228.53 MB） | `88EC31AA2A14EB56F35CA23C69907BBEA80F9957D1EFD7DDEFA36F372CFD22C0` |
-| Android APK | `LearnHarness-unofficial-1.2.0-release.apk` | 1.2.0 | 9,604,191 字节（约 9.16 MB） | `509AD7CB0B44A15172088340C88AA91E3888992AFF3190F5C88EC0C72489F79F` |
+| Windows 安装包 | `LearnHarness-unofficial-0.11.0-x64-setup.exe` | 0.11.0-unofficial.1 | 183,424,712 字节（约 174.93 MB） | `582C4DD1E40FAE35738AB438AB2D0E5BFDCC7B93354B71576211450399518950` |
+| Windows 便携版 | `LearnHarness-unofficial-0.11.0-win-x64-portable.zip` | 0.11.0-unofficial.1 | 239,968,606 字节（约 228.85 MB） | `14D27A49B05FA85B95BD9B46398CA76F8CE23F2601F3B37D9D1059D0E07FE472` |
+| Android APK | `LearnHarness-unofficial-1.3.0-release.apk` | 1.3.0 | 9,583,512 字节（约 9.14 MB） | `460C1B6E6EBE324C23CD52F046CBB4D4E1B0D8C2A6F79743B2C9F32886AC3F99` |
 
-系统要求：Windows 10 / 11 x64；Android 8.0+（minSdk 26）。Windows 未签名，Android 需允许安装未知来源；旧版（Android v1.0.0、更早的桌面中文版 v0.9.3-zh.1）数据不会自动迁移。
+系统要求：Windows 10 / 11 x64；Android 8.0+（minSdk 26）。Windows 未签名，Android 需允许安装未知来源；旧版（Android v1.0.0、更早的桌面中文版 v0.9.3-zh.1）数据不会自动迁移。v1.3.0 可覆盖安装 v1.2.0 并保留已有服务商/Key；只有新安装或从未保存过模型设置才默认启用免费体验。
 
 ---
 
@@ -254,7 +254,16 @@ window.LH_SITE_CONFIG = Object.freeze({
 7. **404**：访问不存在的路径（GitHub Pages 上）或直接打开 `/404.html`，确认样式/图标加载、中英双语、返回首页与 GitHub 按钮可用；本地 Python `http.server` 不会自动使用 `404.html`，这是服务器行为差异。
 8. **链接巡检**：用脚本提取所有 `http(s)` 外链并 HEAD/GET 验证；GitHub 资产 URL 用 GET + Range 或 HEAD 跟随重定向验证最终 200（避免只看首个 302）。
 
-### 本次验收记录（2026-12-29，v0.10.0-unofficial.1 / v1.2.0）
+### 本次验收记录（2026-12-29，v0.11.0-unofficial.1 / v1.3.0）
+
+- **本次变更**：默认免费体验上线——功能一览新增「默认免费体验，无需 Key」卡片，功能卡由 7 张增至 **8 张**；Android 首页截图换为 1.3.0 全新安装实拍（顶部免费体验提示）；下载区更新为 Windows v0.11.0-unofficial.1 与 Android v1.3.0（新大小/SHA-256/直链）；新增安装说明「免费体验（默认，发布者代理）」；FAQ 新增第 11 问（免费体验是什么、限额、隐私与无需登录/Key）；Hero、meta、特性、FAQ q4/q5/q6、隐私说明（p6 免费体验数据边界）、使用条款（t6）、页脚/OSS Release 链接同步；保留「已有自己的 Key/订阅/自定义端点不会被切换」与「云端会话只读」等既有口径。
+- **本地自动化**（`site-review/accept-ui-v011.mjs`，静态服务 `127.0.0.1:4173`，Chrome 无头，真实浏览器）：**277 项检查全部通过（0 fail）**。覆盖中英双语 i18n、8 张功能卡、18 张截图与懒加载、Tab 计数（Desktop 6 / Android 12）、5 条安装说明、11 条 FAQ、下载文件名/字节数/SHA-256/复制按钮、三个 Release 直链与发布链接、Lightbox（当前组 1/12、1/6，键盘 ← → / Home / End / Esc、焦点回收、原图链接）、CSP、无横向溢出、移动端 390×844、隐私/条款、404、减少动画等；新增免费体验专项检查（中英 feature/hero/meta/FAQ/隐私/安装说明/截图标题/Android 首页加载）。证据：`site-review-v011/ui-acceptance.json` 与截图。
+- **Release 资产核对**：待发布后核对（Windows setup/zip 与 Android APK 的 GitHub Release API 字节数、SHA-256、下载直链 HTTP 状态）。
+- **外链巡检**：待发布后运行 `site-review/_check-links.mjs` 并记录（需三个 Release 资产已上传）。
+- **线上复验**：待发布后运行 `live-verify` 并记录。
+- **未在本次浏览器验收中覆盖**：登录/注册真实账号流程（未改账号脚本/表单）、第三方字体/外部 CDN（站点无）、真实邮件与删除账号接口（站点无）。
+
+### 历史验收记录（2026-12-29，v0.10.0-unofficial.1 / v1.2.0）
 
 - **本次变更**：功能一览新增「出题设置与 FSRS-6 复习提醒」卡片；界面预览增加桌面复习中心 1 张与 Android 复习中心/复习会话/自评/通知 4 张，共 **18 张实拍（桌面 6 + Android 12）**；下载区更新为 Windows v0.10.0-unofficial.1 与 Android v1.2.0；功能/FAQ 文案补充复习计划、自评记录与设置跨端同步，并保留“云端会话只读”的准确表述。
 - **本地自动化**（`site-review/accept-ui-v010.mjs`，静态服务 `127.0.0.1:4173`，Chrome 无头，真实浏览器）：**253 项检查全部通过（0 fail）**。覆盖中英双语 i18n、7 张功能卡、18 张截图与懒加载、Tab 计数（Desktop 6 / Android 12）、下载文件名/字节数/SHA-256/复制按钮、三个 Release 直链与发布链接、Lightbox（当前组 1/12、1/6，键盘 ← → / Home / End / Esc、焦点回收、原图链接）、CSP、无横向溢出、移动端 390×844、FAQ、隐私、无未翻译中文与 console error 等；证据与截图在仓库外 `site-review-v010/`（`ui-acceptance.json` 等）。
@@ -289,12 +298,13 @@ window.LH_SITE_CONFIG = Object.freeze({
 - 账号：无邮箱验证、无自助找回密码、无修改密码、无注销/删除；跨端云端会话只读，复习计划/自评记录/复习设置可在 Windows 与 Android 间同步；无多标签页会话同步；`profiles` 读取失败时回退显示缓存昵称。
 - 后端面向发布者自己与少数朋友：不承诺 SLA、容量、长期保留；请勿存放敏感或必须长期保存的资料。页面已明确告知。
 - 旧版 Android v1.0.0 / 更早桌面中文版数据不自动迁移；Windows 安装包与便携版功能相同但路径不同。
+- 默认免费体验由发布者自费提供（非上游官方服务、不承诺 SLA）；当前经发布者 Supabase 代理转发给智谱 GLM-4.5-Flash，按设备/IP/全局每日限额（50/150/1000 次模型请求，北京时间）；代理不保存对话正文，但上游会收到完整上下文。额度用尽可等次日或改用自带 Key；已有自己 Key/订阅/自定义端点不会被切换；同账号设备同步可能共享同一安装 ID 的设备限额。
 - 截图来自测试构建的一次性测试账号与演示数据（保险库为假 Key），真实邮箱已在 Android 截图中裁切；不代表生产用户数据。
 - 站点是纯静态双语页，SEO 只有单一 URL；英文通过 `?lang=en` 参数 + JS 切换提供，`hreflang` 已声明，但部分搜索引擎可能只索引默认中文内容。需要严格双语独立 URL 时应拆分为 `/en/` 页面（本次未做）。
 - 未设置自定义 HTTP 安全响应头（GitHub Pages 不支持为静态站点自定义响应头）；已通过 `<meta>` 设置 CSP 与 referrer policy；如未来托管到可配置 header 的平台，建议补充 `X-Content-Type-Options: nosniff`、`Referrer-Policy`、`Permissions-Policy`、HSTS 等。
 - 无 Service Worker / 离线缓存；无 PWA 安装提示（仅 webmanifest）。
 - 语言切换依赖 JS；禁用 JS 时页面显示默认中文静态内容（账号功能不可用并由 `<noscript>` 提示）。
-- 站点不收集 API Key、同步口令、手机号或学习数据；若未来产品需求引入这些，需重新做隐私评估与页面更新，不可直接复用当前文案。
+- 站点不收集 API Key、同步口令、手机号或学习数据；App 默认免费体验的代理/上游处理发生在 App 与发布者 Supabase 项目之间，页面 FAQ 第 11 问与隐私说明已披露；若未来产品需求引入新的数据收集，需重新做隐私评估与页面更新，不可直接复用当前文案。
 
 ---
 
