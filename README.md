@@ -261,6 +261,7 @@ window.LH_SITE_CONFIG = Object.freeze({
 - **Release 资产核对**：GitHub Release API 与页面一致——Windows `v0.10.0-unofficial.1`：`LearnHarness-unofficial-0.10.0-x64-setup.exe`（183,128,836 字节；SHA-256 `765B13486A19C233CBAF79B1E55EF3074EFB619838616AE603288306832091B2`）、`LearnHarness-unofficial-0.10.0-win-x64-portable.zip`（239,631,429 字节；`88EC31AA2A14EB56F35CA23C69907BBEA80F9957D1EFD7DDEFA36F372CFD22C0`）；Android `v1.2.0`：`LearnHarness-unofficial-1.2.0-release.apk`（9,604,191 字节；`509AD7CB0B44A15172088340C88AA91E3888992AFF3190F5C88EC0C72489F79F`）。三个资产直链 Range 探测均为 HTTP 206，`Content-Range` 字节总数与上述一致，SHA256SUMS.txt 已随 Release 上传。
 - **外链巡检**：页面全部 15 个外链（仓库、README、docs、Releases、三个资产直链、上游仓库、Issue）HTTP 200/206，**15/15 通过**；证据 `site-review-v010/link-check.json`。
 - **截图数据说明**：桌面复习中心与 Android 复习/自评/通知截图使用测试账号 D（`Qx Review D`）与本地 mock 模型（非真实模型）的一次性测试数据；Android 通知截图为系统通知栏实拍并裁切为应用通知卡片；真实邮箱在 Android 截图中已裁切/未显示。
+- **线上复验（2026-12-29，发布后）**：`https://m-y-chen.github.io/` 实测显示当前版本 `Windows 0.10.0-unofficial.1 · Android 1.2.0`、7 张功能卡、18 张截图标题、下载区 3 组文件名/大小/SHA-256 与 `tab-count` 6/12 正确；中文/English 切换后 feature7 文案正常；桌面截图加载正常、Android 标签可切换且复习/自评/通知新截图渲染正常；页面无横向溢出，控制台 0 error、无 4xx/5xx 资源、无外部请求。截图与 JSON 证据在 `site-review-v010/live/`。
 - **未在本次浏览器验收中覆盖**：登录/注册真实账号流程（沿用 2026-12-28 验收与现有 Supabase 配置，本次未改账号脚本/表单）、第三方字体/外部 CDN（站点无）、真实邮件与删除账号接口（站点无）。
 
 ### 上次验收记录（2026-12-28，v0.9.3-unofficial.1 / v1.1.0）
