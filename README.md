@@ -4,8 +4,8 @@
 
 > **非官方声明**：**LearnHarness 非官方二创版** 是基于 [Amos Blomqvist 的 LearnHarness](https://github.com/amosblomqvist/learnharness)（AGPL-3.0）的独立衍生作品：**非官方**，与上游项目没有隶属关系，也未获得其背书。上游的 LearnHarness 名称、螺旋图标与官方发布归其作者所有；本作不是官方版，官方发布请以上游仓库为准。此前以「轻学 / Qingxue」命名的测试发布已撤下，本二创版不以它作为产品名；页面与 FAQ 仅解释为兼容而保留的技术标识。
 
-- 桌面端仓库：<https://github.com/M-Y-chen/learnharness>（Windows v0.9.3-unofficial.1）
-- Android 仓库：<https://github.com/M-Y-chen/learnharness-android>（Android v1.1.0）
+- 桌面端仓库：<https://github.com/M-Y-chen/learnharness>（Windows v0.10.0-unofficial.1）
+- Android 仓库：<https://github.com/M-Y-chen/learnharness-android>（Android v1.2.0）
 - 上游仓库：<https://github.com/amosblomqvist/learnharness>
 - 许可：GNU AGPL-3.0（见 [LICENSE](LICENSE)）
 
@@ -17,9 +17,9 @@
 | --- | --- |
 | 首屏 Hero | 品牌「LearnHarness + 非官方二创版」、双语 tagline/简介、Windows/Android/GitHub CTA、桌面 + Android 实拍主图 |
 | 非官方声明 | 上游署名、AGPL-3.0、无隶属关系/未获背书；显眼但友好 |
-| 项目事实条 | 13 张界面实拍、2 个平台、0 个追踪/分析脚本、AGPL-3.0 |
-| 功能一览 | 自适应教学；题卡/要点/知识图谱；自带模型与插件；语音（本地优先）；可选账号与云同步；Windows + Android；以及三条边界说明（本地优先 ≠ 离线、数据与 Key、开源可审查） |
-| 界面预览 | 桌面 5 张 + Android 8 张，Tab 分组、懒加载、点击打开原生 `<dialog>` Lightbox（键盘 ← → / Home / End / Esc、焦点回收、打开原图） |
+| 项目事实条 | 18 张界面实拍、2 个平台、0 个追踪/分析脚本、AGPL-3.0 |
+| 功能一览 | 自适应教学；题卡/要点/知识图谱；出题设置与 FSRS-6 复习提醒；自带模型与插件；语音（本地优先）；可选账号与云同步；Windows + Android；以及三条边界说明（本地优先 ≠ 离线、数据与 Key、开源可审查） |
+| 界面预览 | 桌面 6 张 + Android 12 张（含复习中心、自评、通知等本次新增实拍），Tab 分组、懒加载、点击打开原生 `<dialog>` Lightbox（键盘 ← → / Home / End / Esc、焦点回收、打开原图） |
 | 下载 | 三个下载卡（Windows 安装包 / Windows 便携版 / Android APK），版本、大小、系统要求、GitHub Release 资产直链、「查看 Release」、可折叠完整 SHA-256 + 复制按钮、安装/校验说明 |
 | 账号 | 真实可用的注册 / 登录 / 退出；已登录卡片显示头像首字母、昵称、邮箱、状态与 App 互通声明；所有安全边界与隐私说明 |
 | 开源仓库 | 桌面端 / Android / 上游仓库、README、docs、Releases、许可链接、AGPL-3.0 说明 |
@@ -29,13 +29,13 @@
 | 404 | GitHub Pages 404 页，中英双语 + 返回首页 / GitHub；使用根绝对路径引用资源 |
 | 其他 | `robots.txt`、`sitemap.xml`、`favicon.ico`、`site.webmanifest`、`.nojekyll`、OG 社交分享封面图 |
 
-下载内容与当前 Release 严格对应（2026-12-28 核对）：
+下载内容与当前 Release 严格对应（2026-12-29 核对）：
 
 | 平台 | 文件 | 版本 | 大小 | SHA-256 |
 | --- | --- | --- | --- | --- |
-| Windows 安装包 | `LearnHarness-unofficial-0.9.3-x64-setup.exe` | 0.9.3-unofficial.1 | 182,372,158 字节（约 173.92 MB） | `8F47DE3DBB8124DDB94519208012789FEF8B9E1C1F5ADF4FEB26DB47EC171A33` |
-| Windows 便携版 | `LearnHarness-unofficial-0.9.3-win-x64-portable.zip` | 0.9.3-unofficial.1 | 239,499,556 字节（约 228.40 MB） | `B3E0CF5CC2948330CE6B68938DFE36270FFA696F40785505FB75095B81AFAC81` |
-| Android APK | `LearnHarness-unofficial-1.1.0-release.apk` | 1.1.0 | 9,337,761 字节（约 8.90 MB） | `9CA0D6B5953FE0374A79C877634DA1285719B3E3149B9DCCFE877704B1254369` |
+| Windows 安装包 | `LearnHarness-unofficial-0.10.0-x64-setup.exe` | 0.10.0-unofficial.1 | 183,128,836 字节（约 174.65 MB） | `765B13486A19C233CBAF79B1E55EF3074EFB619838616AE603288306832091B2` |
+| Windows 便携版 | `LearnHarness-unofficial-0.10.0-win-x64-portable.zip` | 0.10.0-unofficial.1 | 239,631,429 字节（约 228.53 MB） | `88EC31AA2A14EB56F35CA23C69907BBEA80F9957D1EFD7DDEFA36F372CFD22C0` |
+| Android APK | `LearnHarness-unofficial-1.2.0-release.apk` | 1.2.0 | 9,604,191 字节（约 9.16 MB） | `509AD7CB0B44A15172088340C88AA91E3888992AFF3190F5C88EC0C72489F79F` |
 
 系统要求：Windows 10 / 11 x64；Android 8.0+（minSdk 26）。Windows 未签名，Android 需允许安装未知来源；旧版（Android v1.0.0、更早的桌面中文版 v0.9.3-zh.1）数据不会自动迁移。
 
@@ -254,7 +254,16 @@ window.LH_SITE_CONFIG = Object.freeze({
 7. **404**：访问不存在的路径（GitHub Pages 上）或直接打开 `/404.html`，确认样式/图标加载、中英双语、返回首页与 GitHub 按钮可用；本地 Python `http.server` 不会自动使用 `404.html`，这是服务器行为差异。
 8. **链接巡检**：用脚本提取所有 `http(s)` 外链并 HEAD/GET 验证；GitHub 资产 URL 用 GET + Range 或 HEAD 跟随重定向验证最终 200（避免只看首个 302）。
 
-### 本次验收记录（2026-12-28）
+### 本次验收记录（2026-12-29，v0.10.0-unofficial.1 / v1.2.0）
+
+- **本次变更**：功能一览新增「出题设置与 FSRS-6 复习提醒」卡片；界面预览增加桌面复习中心 1 张与 Android 复习中心/复习会话/自评/通知 4 张，共 **18 张实拍（桌面 6 + Android 12）**；下载区更新为 Windows v0.10.0-unofficial.1 与 Android v1.2.0；功能/FAQ 文案补充复习计划、自评记录与设置跨端同步，并保留“云端会话只读”的准确表述。
+- **本地自动化**（`site-review/accept-ui-v010.mjs`，静态服务 `127.0.0.1:4173`，Chrome 无头，真实浏览器）：**253 项检查全部通过（0 fail）**。覆盖中英双语 i18n、7 张功能卡、18 张截图与懒加载、Tab 计数（Desktop 6 / Android 12）、下载文件名/字节数/SHA-256/复制按钮、三个 Release 直链与发布链接、Lightbox（当前组 1/12、1/6，键盘 ← → / Home / End / Esc、焦点回收、原图链接）、CSP、无横向溢出、移动端 390×844、FAQ、隐私、无未翻译中文与 console error 等；证据与截图在仓库外 `site-review-v010/`（`ui-acceptance.json` 等）。
+- **Release 资产核对**：GitHub Release API 与页面一致——Windows `v0.10.0-unofficial.1`：`LearnHarness-unofficial-0.10.0-x64-setup.exe`（183,128,836 字节；SHA-256 `765B13486A19C233CBAF79B1E55EF3074EFB619838616AE603288306832091B2`）、`LearnHarness-unofficial-0.10.0-win-x64-portable.zip`（239,631,429 字节；`88EC31AA2A14EB56F35CA23C69907BBEA80F9957D1EFD7DDEFA36F372CFD22C0`）；Android `v1.2.0`：`LearnHarness-unofficial-1.2.0-release.apk`（9,604,191 字节；`509AD7CB0B44A15172088340C88AA91E3888992AFF3190F5C88EC0C72489F79F`）。三个资产直链 Range 探测均为 HTTP 206，`Content-Range` 字节总数与上述一致，SHA256SUMS.txt 已随 Release 上传。
+- **外链巡检**：页面全部 15 个外链（仓库、README、docs、Releases、三个资产直链、上游仓库、Issue）HTTP 200/206，**15/15 通过**；证据 `site-review-v010/link-check.json`。
+- **截图数据说明**：桌面复习中心与 Android 复习/自评/通知截图使用测试账号 D（`Qx Review D`）与本地 mock 模型（非真实模型）的一次性测试数据；Android 通知截图为系统通知栏实拍并裁切为应用通知卡片；真实邮箱在 Android 截图中已裁切/未显示。
+- **未在本次浏览器验收中覆盖**：登录/注册真实账号流程（沿用 2026-12-28 验收与现有 Supabase 配置，本次未改账号脚本/表单）、第三方字体/外部 CDN（站点无）、真实邮件与删除账号接口（站点无）。
+
+### 上次验收记录（2026-12-28，v0.9.3-unofficial.1 / v1.1.0）
 
 - 环境：本地 `python -m http.server 4173 --bind 127.0.0.1`；Windows Chrome（Puppeteer `puppeteer-core` 无头）；真实 Supabase 项目。
 - **自动化检查：UI / 双语 / 可访问性 / 交互 / 响应式 / 404 共 253 项，全部通过；账号与错误分支共 70 项，全部通过。**
@@ -276,7 +285,7 @@ window.LH_SITE_CONFIG = Object.freeze({
 ## 已知限制
 
 - Windows 构建未签名，可能触发 SmartScreen；macOS / Linux 未提供构建。Android APK 需允许未知来源；Android 不内置本地语音模型，真实 DeepSeek 云端 ASR 与真机录音尚未在真实环境验证（见应用 README 与页面 FAQ）。
-- 账号：无邮箱验证、无自助找回密码、无修改密码、无注销/删除；跨端云同步仅只读会话；无多标签页会话同步；`profiles` 读取失败时回退显示缓存昵称。
+- 账号：无邮箱验证、无自助找回密码、无修改密码、无注销/删除；跨端云端会话只读，复习计划/自评记录/复习设置可在 Windows 与 Android 间同步；无多标签页会话同步；`profiles` 读取失败时回退显示缓存昵称。
 - 后端面向发布者自己与少数朋友：不承诺 SLA、容量、长期保留；请勿存放敏感或必须长期保存的资料。页面已明确告知。
 - 旧版 Android v1.0.0 / 更早桌面中文版数据不自动迁移；Windows 安装包与便携版功能相同但路径不同。
 - 截图来自测试构建的一次性测试账号与演示数据（保险库为假 Key），真实邮箱已在 Android 截图中裁切；不代表生产用户数据。

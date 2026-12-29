@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
   <meta charset="utf-8">
@@ -198,13 +198,13 @@
           <p class="hero-lede" data-i18n="hero.lede">一个本地优先的 AI 学习工具。先摸底、再规划，分步讲解、题卡检验，把学过的知识连成图谱。自带模型 API Key，学习记录留在本机。</p>
 
           <div class="hero-ctas">
-            <a class="btn btn-primary btn-lg" href="https://github.com/M-Y-chen/learnharness/releases/download/v0.9.3-unofficial.1/LearnHarness-unofficial-0.9.3-x64-setup.exe" target="_blank" rel="noopener noreferrer">
+            <a class="btn btn-primary btn-lg" href="https://github.com/M-Y-chen/learnharness/releases/download/v0.10.0-unofficial.1/LearnHarness-unofficial-0.10.0-x64-setup.exe" target="_blank" rel="noopener noreferrer">
               <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-windows"/></svg>
               <span data-i18n="hero.ctaWin">下载 Windows</span>
               <svg class="icon icon-end" aria-hidden="true" focusable="false"><use href="#i-arrow-down"/></svg>
               <span class="sr-only" data-i18n="a11y.newTab">（在新标签页打开）</span>
             </a>
-            <a class="btn btn-secondary btn-lg" href="https://github.com/M-Y-chen/learnharness-android/releases/download/v1.1.0/LearnHarness-unofficial-1.1.0-release.apk" target="_blank" rel="noopener noreferrer">
+            <a class="btn btn-secondary btn-lg" href="https://github.com/M-Y-chen/learnharness-android/releases/download/v1.2.0/LearnHarness-unofficial-1.2.0-release.apk" target="_blank" rel="noopener noreferrer">
               <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-android"/></svg>
               <span data-i18n="hero.ctaAndroid">下载 Android</span>
               <span class="sr-only" data-i18n="a11y.newTab">（在新标签页打开）</span>
@@ -223,7 +223,7 @@
             <span class="hero-meta-item"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-code"/></svg>AGPL-3.0</span>
           </p>
           <p class="hero-versions">
-            <span data-i18n="hero.versions">当前版本：Windows 0.9.3-unofficial.1 · Android 1.1.0</span>
+            <span data-i18n="hero.versions">当前版本：Windows 0.10.0-unofficial.1 · Android 1.2.0</span>
             <span class="hero-versions-sep" aria-hidden="true">·</span>
             <a href="#download" data-i18n="hero.allDownloads">查看全部下载与校验值</a>
           </p>
@@ -274,7 +274,7 @@
       <div class="container">
         <div class="facts">
           <div class="fact">
-            <span class="fact-value">13</span>
+            <span class="fact-value">18</span>
             <span class="fact-label" data-i18n="facts.screens">张界面实拍</span>
           </div>
           <div class="fact">
@@ -331,13 +331,19 @@
             <span class="feature-num" aria-hidden="true">05</span>
             <span class="feature-icon" aria-hidden="true"><svg class="icon" focusable="false"><use href="#i-cloud"/></svg></span>
             <h3 data-i18n="feature5.title">可选账号与云同步</h3>
-            <p data-i18n="feature5.desc">用一个账号连接网页与 App。登录后可在同平台换机恢复学习记录、跨端只读查看云端会话；API Key 用独立同步口令做端到端加密后上传，云端只留密文。学习数据默认留在本机。</p>
+            <p data-i18n="feature5.desc">用一个账号连接网页与 App。登录后可在同平台换机恢复学习记录、跨端查看云端会话（只读），并在 Windows 与 Android 之间同步复习计划、自评记录和出题/提醒设置；API Key 用独立同步口令做端到端加密后上传，云端只留密文。学习数据默认留在本机。</p>
           </article>
           <article class="feature-card">
             <span class="feature-num" aria-hidden="true">06</span>
             <span class="feature-icon" aria-hidden="true"><svg class="icon" focusable="false"><use href="#i-devices"/></svg></span>
             <h3 data-i18n="feature6.title">Windows + Android</h3>
             <p data-i18n="feature6.desc">Windows 10/11 x64 安装包与便携版，Android 8.0+ 独立 App。两端界面各自原生，同一账号可互通；macOS 与 Linux 目前需自行构建。</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-num" aria-hidden="true">07</span>
+            <span class="feature-icon" aria-hidden="true"><svg class="icon" focusable="false"><use href="#i-spark"/></svg></span>
+            <h3 data-i18n="feature7.title">出题设置与 FSRS-6 复习提醒</h3>
+            <p data-i18n="feature7.desc">按全局、单个知识点或本次会话设置摸底、检查与练习的题量和难度；学完的知识点自动进入复习队列，用 FSRS-6 安排下次复习。日历与时钟、每日到期摘要、稍后提醒与 .ics 导出都内置，Windows 与 Android 同步复习计划。</p>
           </article>
         </div>
 
@@ -381,12 +387,12 @@
             <button type="button" class="shot-tab" id="tab-desktop" role="tab" aria-selected="true" aria-controls="panel-desktop" tabindex="0">
               <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-windows"/></svg>
               <span data-i18n="screens.tabDesktop">Windows 桌面</span>
-              <span class="tab-count">5</span>
+              <span class="tab-count">6</span>
             </button>
             <button type="button" class="shot-tab" id="tab-android" role="tab" aria-selected="false" aria-controls="panel-android" tabindex="-1">
               <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-android"/></svg>
               <span data-i18n="screens.tabAndroid">Android</span>
-              <span class="tab-count">8</span>
+              <span class="tab-count">12</span>
             </button>
           </div>
           <p class="shot-note">
@@ -398,6 +404,17 @@
         <!-- Screenshots: swap files in assets/img/screenshots/ and update the alt/title/desc
              strings in assets/js/i18n.js (keys: shot.*) if the UI changes. -->
         <div class="shot-panel shot-panel--desktop" id="panel-desktop" role="tabpanel" aria-labelledby="tab-desktop" tabindex="0">
+          <button type="button" class="shot-card shot-card--desktop" data-shot="desktopReview" data-group="desktop">
+            <span class="shot-frame">
+              <img src="assets/img/screenshots/desktop-review.png" width="1802" height="1030" alt="桌面端复习中心：到期与逾期任务、月历、实时时钟和每日提醒设置" data-i18n-attr="alt:shot.desktopReview.alt" loading="lazy" decoding="async">
+              <span class="shot-zoom" aria-hidden="true"><svg class="icon" focusable="false"><use href="#i-external"/></svg></span>
+            </span>
+            <span class="shot-meta">
+              <span class="shot-title" data-i18n="shot.desktopReview.title">复习中心 · FSRS-6 日历与提醒</span>
+              <span class="shot-desc" data-i18n="shot.desktopReview.desc">到期与逾期任务、月历、实时时钟、四档自评与稍后/明天提醒；知识点和提醒设置随账号同步到 Android。</span>
+            </span>
+            <span class="sr-only" data-i18n="screens.zoom">放大查看截图</span>
+          </button>
           <button type="button" class="shot-card shot-card--desktop" data-shot="desktopHome" data-group="desktop">
             <span class="shot-frame">
               <img src="assets/img/screenshots/desktop-home.png" width="1802" height="1030" alt="桌面端首页：知识图谱" data-i18n-attr="alt:shot.desktopHome.alt" loading="lazy" decoding="async">
@@ -456,6 +473,50 @@
         </div>
 
         <div class="shot-panel shot-panel--android" id="panel-android" role="tabpanel" aria-labelledby="tab-android" tabindex="0" hidden>
+          <button type="button" class="shot-card shot-card--android" data-shot="androidReview" data-group="android">
+            <span class="shot-frame">
+              <img src="assets/img/screenshots/android-review.png" width="1080" height="2400" alt="Android 端复习中心：今日待复习、逾期数量、月历与今日任务" data-i18n-attr="alt:shot.androidReview.alt" loading="lazy" decoding="async">
+              <span class="shot-zoom" aria-hidden="true"><svg class="icon" focusable="false"><use href="#i-external"/></svg></span>
+            </span>
+            <span class="shot-meta">
+              <span class="shot-title" data-i18n="shot.androidReview.title">复习中心与月历</span>
+              <span class="shot-desc" data-i18n="shot.androidReview.desc">今日待复习、逾期与已完成一目了然；月历显示每天的计划到期数，任务可稍后提醒、明天再提醒、暂停或调整题量难度。</span>
+            </span>
+            <span class="sr-only" data-i18n="screens.zoom">放大查看截图</span>
+          </button>
+          <button type="button" class="shot-card shot-card--android" data-shot="androidReviewChat" data-group="android">
+            <span class="shot-frame">
+              <img src="assets/img/screenshots/android-review-chat.png" width="1080" height="2400" alt="Android 端复习会话：聊天页复习条已完成，显示下次复习日期" data-i18n-attr="alt:shot.androidReviewChat.alt" loading="lazy" decoding="async">
+              <span class="shot-zoom" aria-hidden="true"><svg class="icon" focusable="false"><use href="#i-external"/></svg></span>
+            </span>
+            <span class="shot-meta">
+              <span class="shot-title" data-i18n="shot.androidReviewChat.title">复习会话 · 完成并自评</span>
+              <span class="shot-desc" data-i18n="shot.androidReviewChat.desc">按知识点出题，作答进度实时计入复习条；完成自评后立刻显示下次复习日期，同一会话不会重复评分。</span>
+            </span>
+            <span class="sr-only" data-i18n="screens.zoom">放大查看截图</span>
+          </button>
+          <button type="button" class="shot-card shot-card--android" data-shot="androidReviewRating" data-group="android">
+            <span class="shot-frame">
+              <img src="assets/img/screenshots/android-review-rating.png" width="1080" height="2400" alt="Android 端复习自评对话框：忘记、模糊、记得、轻松四档与各档下次复习日期" data-i18n-attr="alt:shot.androidReviewRating.alt" loading="lazy" decoding="async">
+              <span class="shot-zoom" aria-hidden="true"><svg class="icon" focusable="false"><use href="#i-external"/></svg></span>
+            </span>
+            <span class="shot-meta">
+              <span class="shot-title" data-i18n="shot.androidReviewRating.title">四档自评与下次日期</span>
+              <span class="shot-desc" data-i18n="shot.androidReviewRating.desc">忘记 / 模糊 / 记得 / 轻松四档，按答题表现预选建议项，并预览每档对应的下次复习日期；可改选后确认。</span>
+            </span>
+            <span class="sr-only" data-i18n="screens.zoom">放大查看截图</span>
+          </button>
+          <button type="button" class="shot-card shot-card--android" data-shot="androidReminder" data-group="android">
+            <span class="shot-frame">
+              <img src="assets/img/screenshots/android-reminder.png" width="1080" height="2400" alt="Android 端每日复习通知：该复习了，列出到期知识点与逾期数量" data-i18n-attr="alt:shot.androidReminder.alt" loading="lazy" decoding="async">
+              <span class="shot-zoom" aria-hidden="true"><svg class="icon" focusable="false"><use href="#i-external"/></svg></span>
+            </span>
+            <span class="shot-meta">
+              <span class="shot-title" data-i18n="shot.androidReminder.title">每日复习通知</span>
+              <span class="shot-desc" data-i18n="shot.androidReminder.desc">到点汇总今日到期与逾期知识点；没有任务时不打扰。点击通知直接回到复习页，任务还可稍后提醒。</span>
+            </span>
+            <span class="sr-only" data-i18n="screens.zoom">放大查看截图</span>
+          </button>
           <button type="button" class="shot-card shot-card--android" data-shot="androidHome" data-group="android">
             <span class="shot-frame">
               <img src="assets/img/screenshots/android-home.png" width="1080" height="2400" alt="Android 端学习首页" data-i18n-attr="alt:shot.androidHome.alt" loading="lazy" decoding="async">
@@ -557,7 +618,7 @@
             <h2 id="download-title" data-i18n="download.title">选择你的平台，开始学习。</h2>
             <p class="lede" data-i18n="download.lede">直接从 GitHub Releases 下载。每个文件都附有大小与 SHA-256，安装前可自行校验。</p>
           </div>
-          <p class="version-chip"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-box"/></svg><span data-i18n="download.versionLine">Windows v0.9.3-unofficial.1 · Android v1.1.0</span></p>
+          <p class="version-chip"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-box"/></svg><span data-i18n="download.versionLine">Windows v0.10.0-unofficial.1 · Android v1.2.0</span></p>
         </header>
 
         <!-- Keep versions, sizes, SHA-256 values, copy-button data and GitHub links in sync
@@ -570,19 +631,19 @@
             </div>
             <h3 id="dl-installer-title" data-i18n="download.installer.title">Windows 安装包</h3>
             <p class="dl-desc" data-i18n="download.installer.desc">标准安装，创建开始菜单与桌面快捷方式，适合大多数用户。</p>
-            <code class="dl-file">LearnHarness-unofficial-0.9.3-x64-setup.exe</code>
+            <code class="dl-file">LearnHarness-unofficial-0.10.0-x64-setup.exe</code>
             <dl class="dl-meta">
-              <div><dt data-i18n="download.version">版本</dt><dd>0.9.3-unofficial.1</dd></div>
-              <div><dt data-i18n="download.size">大小</dt><dd data-i18n="download.installer.size">约 173.92 MB · 182,372,158 字节</dd></div>
+              <div><dt data-i18n="download.version">版本</dt><dd>0.10.0-unofficial.1</dd></div>
+              <div><dt data-i18n="download.size">大小</dt><dd data-i18n="download.installer.size">约 174.65 MB · 183,128,836 字节</dd></div>
               <div><dt data-i18n="download.req">系统要求</dt><dd data-i18n="download.installer.req">Windows 10 / 11 · x64</dd></div>
             </dl>
             <div class="dl-actions">
-              <a class="btn btn-download btn-block" href="https://github.com/M-Y-chen/learnharness/releases/download/v0.9.3-unofficial.1/LearnHarness-unofficial-0.9.3-x64-setup.exe" target="_blank" rel="noopener noreferrer">
+              <a class="btn btn-download btn-block" href="https://github.com/M-Y-chen/learnharness/releases/download/v0.10.0-unofficial.1/LearnHarness-unofficial-0.10.0-x64-setup.exe" target="_blank" rel="noopener noreferrer">
                 <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
                 <span data-i18n="download.installer.cta">下载 Windows 安装包</span>
                 <span class="sr-only" data-i18n="a11y.newTab">（在新标签页打开）</span>
               </a>
-              <a class="dl-release" href="https://github.com/M-Y-chen/learnharness/releases/tag/v0.9.3-unofficial.1" target="_blank" rel="noopener noreferrer">
+              <a class="dl-release" href="https://github.com/M-Y-chen/learnharness/releases/tag/v0.10.0-unofficial.1" target="_blank" rel="noopener noreferrer">
                 <span data-i18n="download.viewRelease">查看 Release</span>
                 <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-external"/></svg>
                 <span class="sr-only" data-i18n="a11y.newTab">（在新标签页打开）</span>
@@ -591,8 +652,8 @@
             <details class="checksum">
               <summary><span class="checksum-label" data-i18n="download.shaSummary">SHA-256 校验值</span></summary>
               <div class="checksum-body">
-                <code class="hash" id="sha-installer">8F47DE3DBB8124DDB94519208012789FEF8B9E1C1F5ADF4FEB26DB47EC171A33</code>
-                <button type="button" class="copy-btn" data-copy="8F47DE3DBB8124DDB94519208012789FEF8B9E1C1F5ADF4FEB26DB47EC171A33"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-copy"/></svg><span class="copy-label" data-i18n="download.copy">复制</span></button>
+                <code class="hash" id="sha-installer">765B13486A19C233CBAF79B1E55EF3074EFB619838616AE603288306832091B2</code>
+                <button type="button" class="copy-btn" data-copy="765B13486A19C233CBAF79B1E55EF3074EFB619838616AE603288306832091B2"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-copy"/></svg><span class="copy-label" data-i18n="download.copy">复制</span></button>
                 <p class="hash-hint" data-i18n="download.shaHint">下载后请核对；Windows 可在终端运行 certutil -hashfile 文件名 SHA256。</p>
               </div>
             </details>
@@ -605,19 +666,19 @@
             </div>
             <h3 id="dl-portable-title" data-i18n="download.portable.title">Windows 便携版</h3>
             <p class="dl-desc" data-i18n="download.portable.desc">解压即用，无需安装；适合放在 U 盘或随身携带，功能与安装包相同。</p>
-            <code class="dl-file">LearnHarness-unofficial-0.9.3-win-x64-portable.zip</code>
+            <code class="dl-file">LearnHarness-unofficial-0.10.0-win-x64-portable.zip</code>
             <dl class="dl-meta">
-              <div><dt data-i18n="download.version">版本</dt><dd>0.9.3-unofficial.1</dd></div>
-              <div><dt data-i18n="download.size">大小</dt><dd data-i18n="download.portable.size">约 228.40 MB · 239,499,556 字节</dd></div>
+              <div><dt data-i18n="download.version">版本</dt><dd>0.10.0-unofficial.1</dd></div>
+              <div><dt data-i18n="download.size">大小</dt><dd data-i18n="download.portable.size">约 228.53 MB · 239,631,429 字节</dd></div>
               <div><dt data-i18n="download.req">系统要求</dt><dd data-i18n="download.portable.req">Windows 10 / 11 · x64</dd></div>
             </dl>
             <div class="dl-actions">
-              <a class="btn btn-download btn-block" href="https://github.com/M-Y-chen/learnharness/releases/download/v0.9.3-unofficial.1/LearnHarness-unofficial-0.9.3-win-x64-portable.zip" target="_blank" rel="noopener noreferrer">
+              <a class="btn btn-download btn-block" href="https://github.com/M-Y-chen/learnharness/releases/download/v0.10.0-unofficial.1/LearnHarness-unofficial-0.10.0-win-x64-portable.zip" target="_blank" rel="noopener noreferrer">
                 <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
                 <span data-i18n="download.portable.cta">下载 Windows 便携版</span>
                 <span class="sr-only" data-i18n="a11y.newTab">（在新标签页打开）</span>
               </a>
-              <a class="dl-release" href="https://github.com/M-Y-chen/learnharness/releases/tag/v0.9.3-unofficial.1" target="_blank" rel="noopener noreferrer">
+              <a class="dl-release" href="https://github.com/M-Y-chen/learnharness/releases/tag/v0.10.0-unofficial.1" target="_blank" rel="noopener noreferrer">
                 <span data-i18n="download.viewRelease">查看 Release</span>
                 <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-external"/></svg>
                 <span class="sr-only" data-i18n="a11y.newTab">（在新标签页打开）</span>
@@ -626,8 +687,8 @@
             <details class="checksum">
               <summary><span class="checksum-label" data-i18n="download.shaSummary">SHA-256 校验值</span></summary>
               <div class="checksum-body">
-                <code class="hash" id="sha-portable">B3E0CF5CC2948330CE6B68938DFE36270FFA696F40785505FB75095B81AFAC81</code>
-                <button type="button" class="copy-btn" data-copy="B3E0CF5CC2948330CE6B68938DFE36270FFA696F40785505FB75095B81AFAC81"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-copy"/></svg><span class="copy-label" data-i18n="download.copy">复制</span></button>
+                <code class="hash" id="sha-portable">88EC31AA2A14EB56F35CA23C69907BBEA80F9957D1EFD7DDEFA36F372CFD22C0</code>
+                <button type="button" class="copy-btn" data-copy="88EC31AA2A14EB56F35CA23C69907BBEA80F9957D1EFD7DDEFA36F372CFD22C0"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-copy"/></svg><span class="copy-label" data-i18n="download.copy">复制</span></button>
                 <p class="hash-hint" data-i18n="download.shaHint">下载后请核对；Windows 可在终端运行 certutil -hashfile 文件名 SHA256。</p>
               </div>
             </details>
@@ -640,19 +701,19 @@
             </div>
             <h3 id="dl-android-title" data-i18n="download.android.title">Android APK</h3>
             <p class="dl-desc" data-i18n="download.android.desc">Android 8.0+ 独立 App，原生题卡、知识要点库与可选的云端语音输入。</p>
-            <code class="dl-file">LearnHarness-unofficial-1.1.0-release.apk</code>
+            <code class="dl-file">LearnHarness-unofficial-1.2.0-release.apk</code>
             <dl class="dl-meta">
-              <div><dt data-i18n="download.version">版本</dt><dd>1.1.0</dd></div>
-              <div><dt data-i18n="download.size">大小</dt><dd data-i18n="download.android.size">约 8.90 MB · 9,337,761 字节</dd></div>
+              <div><dt data-i18n="download.version">版本</dt><dd>1.2.0</dd></div>
+              <div><dt data-i18n="download.size">大小</dt><dd data-i18n="download.android.size">约 9.16 MB · 9,604,191 字节</dd></div>
               <div><dt data-i18n="download.req">系统要求</dt><dd data-i18n="download.android.req">Android 8.0+（minSdk 26）</dd></div>
             </dl>
             <div class="dl-actions">
-              <a class="btn btn-download btn-block" href="https://github.com/M-Y-chen/learnharness-android/releases/download/v1.1.0/LearnHarness-unofficial-1.1.0-release.apk" target="_blank" rel="noopener noreferrer">
+              <a class="btn btn-download btn-block" href="https://github.com/M-Y-chen/learnharness-android/releases/download/v1.2.0/LearnHarness-unofficial-1.2.0-release.apk" target="_blank" rel="noopener noreferrer">
                 <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
                 <span data-i18n="download.android.cta">下载 Android APK</span>
                 <span class="sr-only" data-i18n="a11y.newTab">（在新标签页打开）</span>
               </a>
-              <a class="dl-release" href="https://github.com/M-Y-chen/learnharness-android/releases/tag/v1.1.0" target="_blank" rel="noopener noreferrer">
+              <a class="dl-release" href="https://github.com/M-Y-chen/learnharness-android/releases/tag/v1.2.0" target="_blank" rel="noopener noreferrer">
                 <span data-i18n="download.viewRelease">查看 Release</span>
                 <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-external"/></svg>
                 <span class="sr-only" data-i18n="a11y.newTab">（在新标签页打开）</span>
@@ -661,8 +722,8 @@
             <details class="checksum">
               <summary><span class="checksum-label" data-i18n="download.shaSummary">SHA-256 校验值</span></summary>
               <div class="checksum-body">
-                <code class="hash" id="sha-android">9CA0D6B5953FE0374A79C877634DA1285719B3E3149B9DCCFE877704B1254369</code>
-                <button type="button" class="copy-btn" data-copy="9CA0D6B5953FE0374A79C877634DA1285719B3E3149B9DCCFE877704B1254369"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-copy"/></svg><span class="copy-label" data-i18n="download.copy">复制</span></button>
+                <code class="hash" id="sha-android">509AD7CB0B44A15172088340C88AA91E3888992AFF3190F5C88EC0C72489F79F</code>
+                <button type="button" class="copy-btn" data-copy="509AD7CB0B44A15172088340C88AA91E3888992AFF3190F5C88EC0C72489F79F"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-copy"/></svg><span class="copy-label" data-i18n="download.copy">复制</span></button>
                 <p class="hash-hint" data-i18n="download.shaHint">下载后请核对；Windows 可在终端运行 certutil -hashfile 文件名 SHA256。</p>
               </div>
             </details>
@@ -982,8 +1043,8 @@
               <li><a href="https://github.com/M-Y-chen/learnharness-android#readme" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-file"/></svg><span data-i18n="oss.docAndroidReadme">Android README</span><svg class="icon icon-end" aria-hidden="true" focusable="false"><use href="#i-external"/></svg><span class="sr-only" data-i18n="a11y.newTab">（在新标签页打开）</span></a></li>
               <li><a href="https://github.com/M-Y-chen/learnharness/tree/main/docs" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-file"/></svg><span data-i18n="oss.docDesktopDocs">桌面端文档目录</span><svg class="icon icon-end" aria-hidden="true" focusable="false"><use href="#i-external"/></svg><span class="sr-only" data-i18n="a11y.newTab">（在新标签页打开）</span></a></li>
               <li><a href="https://github.com/M-Y-chen/learnharness-android/tree/main/docs" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-file"/></svg><span data-i18n="oss.docAndroidDocs">Android 文档目录</span><svg class="icon icon-end" aria-hidden="true" focusable="false"><use href="#i-external"/></svg><span class="sr-only" data-i18n="a11y.newTab">（在新标签页打开）</span></a></li>
-              <li><a href="https://github.com/M-Y-chen/learnharness/releases/tag/v0.9.3-unofficial.1" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-box"/></svg><span data-i18n="oss.docDesktopRelease">桌面端 v0.9.3-unofficial.1 Release</span><svg class="icon icon-end" aria-hidden="true" focusable="false"><use href="#i-external"/></svg><span class="sr-only" data-i18n="a11y.newTab">（在新标签页打开）</span></a></li>
-              <li><a href="https://github.com/M-Y-chen/learnharness-android/releases/tag/v1.1.0" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-box"/></svg><span data-i18n="oss.docAndroidRelease">Android v1.1.0 Release</span><svg class="icon icon-end" aria-hidden="true" focusable="false"><use href="#i-external"/></svg><span class="sr-only" data-i18n="a11y.newTab">（在新标签页打开）</span></a></li>
+              <li><a href="https://github.com/M-Y-chen/learnharness/releases/tag/v0.10.0-unofficial.1" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-box"/></svg><span data-i18n="oss.docDesktopRelease">桌面端 v0.10.0-unofficial.1 Release</span><svg class="icon icon-end" aria-hidden="true" focusable="false"><use href="#i-external"/></svg><span class="sr-only" data-i18n="a11y.newTab">（在新标签页打开）</span></a></li>
+              <li><a href="https://github.com/M-Y-chen/learnharness-android/releases/tag/v1.2.0" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-box"/></svg><span data-i18n="oss.docAndroidRelease">Android v1.2.0 Release</span><svg class="icon icon-end" aria-hidden="true" focusable="false"><use href="#i-external"/></svg><span class="sr-only" data-i18n="a11y.newTab">（在新标签页打开）</span></a></li>
               <li><a href="https://github.com/M-Y-chen/learnharness/issues" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-issue"/></svg><span data-i18n="oss.issues">问题反馈（Issues）</span><svg class="icon icon-end" aria-hidden="true" focusable="false"><use href="#i-external"/></svg><span class="sr-only" data-i18n="a11y.newTab">（在新标签页打开）</span></a></li>
             </ul>
           </article>
@@ -1024,7 +1085,7 @@
             </details>
             <details class="faq-item">
               <summary><span class="faq-q" data-i18n="faq.q6.q">有哪些已知限制？</span><span class="faq-icon" aria-hidden="true"></span></summary>
-              <div class="faq-a" data-i18n-html="faq.q6.a"><p>Windows 构建未签名，可能出现 SmartScreen 提示；macOS / Linux 未提供构建。Android 版当前不内置本地语音模型；真实 DeepSeek 云端 ASR 与真机录音尚未在真实环境验证（有模拟器与自动化测试覆盖）。账号目前没有邮箱验证、自助找回密码、修改密码或注销/删除；跨端云同步只提供只读会话。旧版 Android v1.0.0 与更早的桌面中文版数据不会自动迁移。发布者的 Supabase 后端面向自己与少数朋友，不承诺 SLA、容量或长期保留，请勿存放敏感或必须长期保存的资料。社区插件内容归各自作者，使用前请自行判断。</p></div>
+              <div class="faq-a" data-i18n-html="faq.q6.a"><p>Windows 构建未签名，可能出现 SmartScreen 提示；macOS / Linux 未提供构建。Android 版当前不内置本地语音模型；真实 DeepSeek 云端 ASR 与真机录音尚未在真实环境验证（有模拟器与自动化测试覆盖）。账号目前没有邮箱验证、自助找回密码、修改密码或注销/删除；跨端云端会话只读，复习计划、自评记录、复习设置与知识要点可在 App 端登录后同步。旧版 Android v1.0.0 与更早的桌面中文版数据不会自动迁移。发布者的 Supabase 后端面向自己与少数朋友，不承诺 SLA、容量或长期保留，请勿存放敏感或必须长期保存的资料。社区插件内容归各自作者，使用前请自行判断。</p></div>
             </details>
             <details class="faq-item">
               <summary><span class="faq-q" data-i18n="faq.q7.q">截图里的账号和数据是真的吗？</span><span class="faq-icon" aria-hidden="true"></span></summary>
@@ -1040,7 +1101,7 @@
             </details>
             <details class="faq-item">
               <summary><span class="faq-q" data-i18n="faq.q10.q">网页账号能在 App 里直接用吗？会同步学习数据吗？</span><span class="faq-icon" aria-hidden="true"></span></summary>
-              <div class="faq-a" data-i18n-html="faq.q10.a"><p>可以。网页与 App 使用同一个 Supabase 项目，用同一邮箱和密码即可登录。但网页注册/登录不会自动同步或上传本机学习数据：云同步需要在 App 内登录后开启；跨端会话只读；同步口令与 API Key 保险库也需要在 App 内单独设置。</p></div>
+              <div class="faq-a" data-i18n-html="faq.q10.a"><p>可以。网页与 App 使用同一个 Supabase 项目，用同一邮箱和密码即可登录。但网页注册/登录不会自动同步或上传本机学习数据：云同步需要在 App 内登录后开启；跨端云端会话只读，复习计划/记录/设置可在 Windows 与 Android 间同步；同步口令与 API Key 保险库也需要在 App 内单独设置。</p></div>
             </details>
           </div>
         </div>
@@ -1121,8 +1182,8 @@
             <li><a href="https://github.com/M-Y-chen/learnharness" target="_blank" rel="noopener noreferrer"><span data-i18n="footer.repoDesktop">桌面端 GitHub</span><svg class="icon icon-end" aria-hidden="true" focusable="false"><use href="#i-external"/></svg><span class="sr-only" data-i18n="a11y.newTab">（在新标签页打开）</span></a></li>
             <li><a href="https://github.com/M-Y-chen/learnharness-android" target="_blank" rel="noopener noreferrer"><span data-i18n="footer.repoAndroid">Android GitHub</span><svg class="icon icon-end" aria-hidden="true" focusable="false"><use href="#i-external"/></svg><span class="sr-only" data-i18n="a11y.newTab">（在新标签页打开）</span></a></li>
             <li><a href="https://github.com/amosblomqvist/learnharness" target="_blank" rel="noopener noreferrer"><span data-i18n="footer.repoUpstream">上游 LearnHarness</span><svg class="icon icon-end" aria-hidden="true" focusable="false"><use href="#i-external"/></svg><span class="sr-only" data-i18n="a11y.newTab">（在新标签页打开）</span></a></li>
-            <li><a href="https://github.com/M-Y-chen/learnharness/releases/tag/v0.9.3-unofficial.1" target="_blank" rel="noopener noreferrer"><span data-i18n="footer.releaseDesktop">桌面端 Release</span><svg class="icon icon-end" aria-hidden="true" focusable="false"><use href="#i-external"/></svg><span class="sr-only" data-i18n="a11y.newTab">（在新标签页打开）</span></a></li>
-            <li><a href="https://github.com/M-Y-chen/learnharness-android/releases/tag/v1.1.0" target="_blank" rel="noopener noreferrer"><span data-i18n="footer.releaseAndroid">Android Release</span><svg class="icon icon-end" aria-hidden="true" focusable="false"><use href="#i-external"/></svg><span class="sr-only" data-i18n="a11y.newTab">（在新标签页打开）</span></a></li>
+            <li><a href="https://github.com/M-Y-chen/learnharness/releases/tag/v0.10.0-unofficial.1" target="_blank" rel="noopener noreferrer"><span data-i18n="footer.releaseDesktop">桌面端 Release</span><svg class="icon icon-end" aria-hidden="true" focusable="false"><use href="#i-external"/></svg><span class="sr-only" data-i18n="a11y.newTab">（在新标签页打开）</span></a></li>
+            <li><a href="https://github.com/M-Y-chen/learnharness-android/releases/tag/v1.2.0" target="_blank" rel="noopener noreferrer"><span data-i18n="footer.releaseAndroid">Android Release</span><svg class="icon icon-end" aria-hidden="true" focusable="false"><use href="#i-external"/></svg><span class="sr-only" data-i18n="a11y.newTab">（在新标签页打开）</span></a></li>
           </ul>
         </nav>
 
