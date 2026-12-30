@@ -5,7 +5,7 @@
 > **非官方声明**：**LearnHarness 非官方二创版** 是基于 [Amos Blomqvist 的 LearnHarness](https://github.com/amosblomqvist/learnharness)（AGPL-3.0）的独立衍生作品：**非官方**，与上游项目没有隶属关系，也未获得其背书。上游的 LearnHarness 名称、螺旋图标与官方发布归其作者所有；本作不是官方版，官方发布请以上游仓库为准。此前以「轻学 / Qingxue」命名的测试发布已撤下，本二创版不以它作为产品名；页面与 FAQ 仅解释为兼容而保留的技术标识。
 
 - 桌面端仓库：<https://github.com/M-Y-chen/learnharness>（Windows v0.11.0-unofficial.1）
-- Android 仓库：<https://github.com/M-Y-chen/learnharness-android>（Android v1.3.0）
+- Android 仓库：<https://github.com/M-Y-chen/learnharness-android>（Android v1.9.0-preview 预览版；稳定版 1.3.0 仍在 Releases）
 - 上游仓库：<https://github.com/amosblomqvist/learnharness>
 - 许可：GNU AGPL-3.0（见 [LICENSE](LICENSE)）
 
@@ -29,15 +29,17 @@
 | 404 | GitHub Pages 404 页，中英双语 + 返回首页 / GitHub；使用根绝对路径引用资源 |
 | 其他 | `robots.txt`、`sitemap.xml`、`favicon.ico`、`site.webmanifest`、`.nojekyll`、OG 社交分享封面图 |
 
-下载内容与当前 Release 严格对应（v0.11.0-unofficial.1 / v1.3.0，2026-12-29 核对）：
+下载内容与当前 Release 严格对应（Windows v0.11.0-unofficial.1 / Android v1.9.0-preview 预览版，2026-12-30 核对）：
 
 | 平台 | 文件 | 版本 | 大小 | SHA-256 |
 | --- | --- | --- | --- | --- |
 | Windows 安装包 | `LearnHarness-unofficial-0.11.0-x64-setup.exe` | 0.11.0-unofficial.1 | 183,424,712 字节（约 174.93 MB） | `582C4DD1E40FAE35738AB438AB2D0E5BFDCC7B93354B71576211450399518950` |
 | Windows 便携版 | `LearnHarness-unofficial-0.11.0-win-x64-portable.zip` | 0.11.0-unofficial.1 | 239,968,606 字节（约 228.85 MB） | `14D27A49B05FA85B95BD9B46398CA76F8CE23F2601F3B37D9D1059D0E07FE472` |
-| Android APK | `LearnHarness-unofficial-1.3.0-release.apk` | 1.3.0 | 9,583,512 字节（约 9.14 MB） | `460C1B6E6EBE324C23CD52F046CBB4D4E1B0D8C2A6F79743B2C9F32886AC3F99` |
+| Android APK（预览版） | `Lijie-1.9.0-preview.apk` | 1.9.0-preview | 10,232,075 字节（约 9.76 MB） | `6FC5BC693B38D7764E6CD91439CD2CA23B1CD10DB8E8049451EC248D3FE1FB35` |
 
-系统要求：Windows 10 / 11 x64；Android 8.0+（minSdk 26）。Windows 未签名，Android 需允许安装未知来源；旧版（Android v1.0.0、更早的桌面中文版 v0.9.3-zh.1）数据不会自动迁移。v1.3.0 可覆盖安装 v1.2.0 并保留已有服务商/Key；只有新安装或从未保存过模型设置才默认启用免费体验。
+系统要求：Windows 10 / 11 x64；Android 8.0+（minSdk 26）。Windows 未签名，Android 需允许安装未知来源；旧版（Android v1.0.0、更早的桌面中文版 v0.9.3-zh.1）数据不会自动迁移。Android 1.9.0-preview 与 1.3.0 及 1.4–1.8 预览版使用同一 applicationId 与发布签名，可覆盖安装；升级前请核对 SHA-256 并备份。稳定版 1.3.0 仍在 Releases 中。只有新安装或从未保存过模型设置才默认启用免费体验。
+
+> **Android 1.9.0-preview 预览版说明**：官网 Android 下载卡现已指向 GitHub 预发布 `v1.9.0-preview`（APK `Lijie-1.9.0-preview.apk`，10,232,075 字节；预发布 Release 页面 <https://github.com/M-Y-chen/learnharness-android/releases/tag/v1.9.0-preview>）。该版本新增「AI 根据知识云图生成发现卡」、知识云图/框图与三主入口；AI 发现每批使用当前老师 1 次请求，Pro 一批约 45–60 秒需保持前台，AI 内容仅供参考；稳定版仍为 Android 1.3.0（Releases 中保留）。页面新增「预览版」徽标与「1.9.0-preview 是预览版」安装说明（共 6 条安装说明）；截图与功能卡仍为 1.3.0 时期的内容，本次未重拍/重写。详见仓库 `docs/PREVIEW_1.9.0.md` 与 GitHub Release 说明。
 
 ---
 

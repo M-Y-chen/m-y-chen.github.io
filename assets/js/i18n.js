@@ -1,4 +1,4 @@
-﻿/* LearnHarness Unofficial Fan Edition — website translations.
+/* LearnHarness Unofficial Fan Edition — website translations.
  *
  * Chinese is the source language and lives in index.html (captured at startup as
  * the default copy). This file contains the complete English rendering of every
@@ -44,8 +44,8 @@
     "hero.title": "Learn step by step,<br>until it truly sticks.",
     "hero.lede": "A local-first AI learning app. It maps what you already know, builds a plan, explains step by step, checks understanding with question cards, and connects what you learn into a graph. A fresh install gets a free trial — Zhipu GLM-4.5-Flash via the publisher's proxy, with daily limits and no key or sign-in needed — and you can bring your own model API key. Your learning data stays on your device.",
     "hero.ctaWin": "Download for Windows",
-    "hero.ctaAndroid": "Download for Android",
-    "hero.versions": "Current versions: Windows 0.11.0-unofficial.1 · Android 1.3.0",
+    "hero.ctaAndroid": "Download Android preview",
+    "hero.versions": "Current versions: Windows 0.11.0-unofficial.1 · Android 1.9.0-preview (preview)",
     "hero.allDownloads": "See all downloads & checksums",
     "hero.visualAlt": "LearnHarness Unofficial Fan Edition desktop home, showing the knowledge graph",
     "hero.visualCaption": "Desktop home · knowledge graph (demo data)",
@@ -161,10 +161,11 @@
     "download.eyebrow": "Downloads",
     "download.title": "Pick your platform and start learning.",
     "download.lede": "Downloads come straight from GitHub Releases. Every file lists its size and SHA-256 so you can verify it before installing.",
-    "download.versionLine": "Windows v0.11.0-unofficial.1 · Android v1.3.0",
+    "download.versionLine": "Windows v0.11.0-unofficial.1 · Android v1.9.0-preview (preview)",
     "download.winPlatform": "Windows",
     "download.androidPlatform": "Android",
     "download.recommended": "Recommended",
+    "download.preview": "Preview",
     "download.version": "Version",
     "download.size": "Size",
     "download.req": "Requirements",
@@ -183,17 +184,19 @@
     "download.portable.req": "Windows 10 / 11 · x64",
     "download.portable.cta": "Download portable ZIP",
     "download.android.title": "Android APK",
-    "download.android.desc": "A standalone app for Android 8.0+ with native question cards, a notes library and optional cloud voice input. A fresh install defaults to the free trial (Zhipu GLM-4.5-Flash via the publisher's proxy).",
-    "download.android.size": "~9.14 MB · 9,583,512 bytes",
+    "download.android.desc": "A standalone app for Android 8.0+: AI-generated Discover cards based on your knowledge cloud, a knowledge cloud and block diagram, and three main tabs — alongside native question cards, a notes library and optional cloud voice input. A fresh install defaults to the free trial (Zhipu GLM-4.5-Flash via the publisher's proxy). This page offers a preview build.",
+    "download.android.size": "~9.76 MB · 10,232,075 bytes",
     "download.android.req": "Android 8.0+ (minSdk 26)",
-    "download.android.cta": "Download Android APK",
+    "download.android.cta": "Download Android preview APK",
     "download.notesTitle": "Before you install",
     "download.noteWin.title": "Windows builds are unsigned",
     "download.noteWin.body": "You may see an “Unknown publisher” or SmartScreen prompt on first launch. Verify the SHA-256 first, then choose “More info → Run anyway”.",
     "download.noteAndroid.title": "Allow unknown sources on Android",
     "download.noteAndroid.body": "To install the APK from a browser, allow “Install unknown apps” for the browser or file manager. Only install files from the links on this page.",
     "download.noteOld.title": "Old data does not migrate automatically",
-    "download.noteOld.body": "Android v1.0.0 and the earlier Chinese desktop build use different app IDs or data directories; back up and keep the old version before switching. v1.3.0 installs over v1.2.0 and keeps your existing provider/key (only a fresh install or one that never saved settings defaults to the free trial). The Windows installer and portable build are equivalent — pick one.",
+    "download.noteOld.body": "Android v1.0.0 and the earlier Chinese desktop build use different app IDs or data directories; back up and keep the old version before switching. Android 1.9.0-preview uses the same applicationId and release key as 1.3.0 and the 1.4–1.8 previews, so it can install over them; verify the SHA-256 and back up first. The stable 1.3.0 build remains available in Releases. The Windows installer and portable build are equivalent — pick one.",
+    "download.notePreview.title": "1.9.0-preview is a preview build",
+    "download.notePreview.body": "Adds AI-generated Discover cards based on your knowledge cloud: opening Discover auto-generates a batch when needed, or you can refresh manually; each batch has 4 cards and costs one request on the current teacher (Pro quota or free-trial quota). A Pro batch takes about 45–60 seconds — keep the app in the foreground. AI content may be inaccurate and is for reference only; old AI cards and built-in cards are kept on failure. The stable 1.3.0 build is still available in Releases.",
     "download.noteFree.title": "Free trial (default, publisher proxy)",
     "download.noteFree.body": "A fresh install defaults to the free trial: no key and no sign-in, proxied by the publisher's Supabase function to Zhipu GLM-4.5-Flash; default limits are 50 requests per device, 150 per IP and 1,000 globally per day (Beijing time). The proxy does not store message bodies, but the upstream provider receives the full context — don't send anything sensitive. Existing keys, subscriptions and custom endpoints are left untouched; switch in Settings at any time.",
     "download.noteVerify.title": "Verify the file",
@@ -309,7 +312,7 @@
     "oss.docDesktopDocs": "Desktop docs folder",
     "oss.docAndroidDocs": "Android docs folder",
     "oss.docDesktopRelease": "Desktop v0.11.0-unofficial.1 release",
-    "oss.docAndroidRelease": "Android v1.3.0 release",
+    "oss.docAndroidRelease": "Android v1.9.0-preview (preview) release",
 
     /* ---------- FAQ ---------- */
     "faq.eyebrow": "FAQ",
