@@ -20,7 +20,7 @@
 | 项目事实条 | 18 张界面实拍、2 个平台、0 个追踪/分析脚本、AGPL-3.0 |
 | 功能一览 | 8 张功能卡：默认免费体验（智谱 GLM-4.5-Flash，经发布者代理、每日限额）；自适应教学；题卡/要点/知识图谱；自带模型与插件；语音（本地优先）；可选账号与云同步；Windows + Android；出题设置与 FSRS-6 复习提醒；以及三条边界说明（本地优先 ≠ 离线、数据与 Key、开源可审查） |
 | 界面预览 | 桌面 6 张 + Android 12 张（含复习中心、自评、通知等实拍；Android 首页为 1.3.0 全新安装并显示免费体验提示），Tab 分组、懒加载、点击打开原生 `<dialog>` Lightbox（键盘 ← → / Home / End / Esc、焦点回收、打开原图） |
-| 下载 | 三个下载卡（Windows 安装包 / Windows 便携版 / Android APK），版本、大小、系统要求、GitHub Release 资产直链、「查看 Release」、可折叠完整 SHA-256 + 复制按钮、安装/校验说明 |
+| 下载 | 三个下载卡（Windows 安装包 / Windows 便携版 / Android APK 预览版），版本、大小、系统要求、GitHub Release 资产直链、「查看 Release」、可折叠完整 SHA-256 + 复制按钮、6 条安装/校验说明；Android 卡带「预览版」徽标 |
 | 账号 | 真实可用的注册 / 登录 / 退出；已登录卡片显示头像首字母、昵称、邮箱、状态与 App 互通声明；所有安全边界与隐私说明 |
 | 开源仓库 | 桌面端 / Android / 上游仓库、README、docs、Releases、许可链接、AGPL-3.0 说明 |
 | FAQ | 11 个中英双语问答：官方身份、Qingxue 技术标识、账号 vs 同步口令、平台与数据、免费/开源、已知限制、截图与测试数据、网站数据与账号删除、下载校验、网页账号与 App 的关系、默认免费体验（代理/限额/隐私/无需登录或 Key） |
@@ -256,7 +256,26 @@ window.LH_SITE_CONFIG = Object.freeze({
 7. **404**：访问不存在的路径（GitHub Pages 上）或直接打开 `/404.html`，确认样式/图标加载、中英双语、返回首页与 GitHub 按钮可用；本地 Python `http.server` 不会自动使用 `404.html`，这是服务器行为差异。
 8. **链接巡检**：用脚本提取所有 `http(s)` 外链并 HEAD/GET 验证；GitHub 资产 URL 用 GET + Range 或 HEAD 跟随重定向验证最终 200（避免只看首个 302）。
 
-### 本次验收记录（2026-12-29，v0.11.0-unofficial.1 / v1.3.0）
+### 本次验收记录（2026-12-30，Android v1.9.0-preview 预览版上架）
+
+- **本次变更**：官网 Android 下载从稳定版 1.3.0 切换为 **1.9.0-preview 预览版**，并新增「预览版」徽标与安装说明：
+  - 首屏 Android CTA、下载区版本行、Android 下载卡（文件名/版本/大小/系统要求/资产直链/Release 链接/SHA-256 与复制按钮）全部指向 `v1.9.0-preview` 的 `Lijie-1.9.0-preview.apk`（10,232,075 字节，约 9.76 MB；SHA-256 `6FC5BC693B38D7764E6CD91439CD2CA23B1CD10DB8E8049451EC248D3FE1FB35`）；
+  - 中英双语更新：`hero.ctaAndroid`、`hero.versions`、`download.versionLine`、`download.android.desc`、`download.android.size`、`download.android.cta`、`download.noteOld.body`、`oss.docAndroidRelease`，新增 `download.preview`、`download.notePreview.title/body`；
+  - Android 卡简介更新为 1.9 功能（AI 根据知识云图生成发现卡、知识云图/框图、三主入口，保留题卡/要点/语音/免费体验）；安装说明由 5 条增至 **6 条**（新增「1.9.0-preview 是预览版」：说明 AI 自动生成/换一批会消耗当前老师 1 次请求、Pro 一批约 45–60 秒需保持前台、AI 内容仅供参考、失败保留旧卡/基础卡、稳定版 1.3.0 仍在 Releases）；
+  - `oss` 与页脚 Android Release 链接更新为 `v1.9.0-preview`；旧版数据说明更新为「1.9.0-preview 与 1.3.0 及 1.4–1.8 预览版同一 applicationId/签名可覆盖安装，升级前核对 SHA 并备份；稳定版 1.3.0 仍在 Releases」；
+  - Windows 下载卡与版本（v0.11.0-unofficial.1）不变；功能卡（8 张）、截图（桌面 6 + Android 12，仍为 1.3.0 时期画面）、FAQ（11 条）本次未改；`sitemap.xml` lastmod → 2026-12-30；下载改为 GitHub **预发布**（prerelease；GitHub 的 latest 仍指向稳定版 v1.3.0）。
+- **GitHub 预发布**：`v1.9.0-preview`（release id `503498139`，`draft=false`、`prerelease=true`、`make_latest=false`，target `072c4a1e70cbbf139f7abe660d9d9a97903c5320`）；资产 `Lijie-1.9.0-preview.apk`（10,232,075 字节；GitHub digest `sha256:6fc5bc693b38d7764e6cd91439cd2ca23b1cd10db8e8049451ec248d3fe1fb35`）与 `SHA256SUMS.txt`（91 字节，内容 `6FC5BC…FB35 *Lijie-1.9.0-preview.apk`）；Release 说明见仓库外 `RELEASE_NOTES-android-1.9.0-preview.md`。公开直链下载实测：HTTP 200、10,232,075 字节、SHA-256 与页面/资产摘要逐字一致；`releases/latest` 仍为 v1.3.0。
+- **线上浏览器复验（2026-12-30，发布后）**：`https://m-y-chen.github.io/` 实测 **29/29 检查通过**（`site-review/verify-v019.mjs`；Chrome 无头，桌面 1440×900 + 移动 390×844，中英双语）：
+  - 中文/English 首屏版本均显示 Android `1.9.0-preview`（预览版）；Android CTA 与下载按钮 href 均指向 `v1.9.0-preview/Lijie-1.9.0-preview.apk`；
+  - Android 卡徽标（预览版/Preview）、文件名、版本、大小（约 9.76 MB / 10,232,075）、系统要求、SHA-256 与复制按钮 `data-copy` 一致；三张下载卡与 Windows 文件名/大小不变；
+  - 安装说明 6 条（含 1.9.0-preview 预览版说明、免费体验默认、旧版数据提示）；功能卡 8 张、FAQ 11 条未回退；
+  - 1440 桌面与 390 移动端无横向溢出；无 page/console error、无失败请求、无意外 4xx/5xx；线上自定义 404 正常；
+  - 资产直链 Range 请求：APK `206`、`Content-Range: bytes 0-0/10232075`；`SHA256SUMS.txt` `206`、`bytes 0-0/91`；
+  - 证据与截图：`site-review-v019/live/verify.json`、`desktop-zh-hero.png`、`desktop-zh-download.png`、`desktop-en-hero.png`、`desktop-en-download.png`、`mobile-zh-hero.png`、`mobile-zh-download.png`；本地检查截图/证据在 `site-review-v019/local/`（本地页面检查通过；Node 对 GitHub APK 的 Range 探测在本地运行时偶发 fetch 失败，部署后线上复验通过，另以 PowerShell 完整下载校验 SHA-256 通过）。
+- **发布提交**：站点页面提交 `fb681246d0c30af03b0adcebd8c83818ed6fc591` → 远程 `146d90e723780364cb9e8b3dbf687478803e7f9c`（树 `c487d2e5fdf29c7004bfee63a1caa3518bdef66c`，与本地一致；API 推送，共 4 个文件变更）；本 README 验收记录的后续提交不改变页面内容。
+- **未在本次验收中覆盖 / 注意**：站点功能卡、截图与大部分功能/FAQ 文案仍是 1.3.0 时期的内容（本次只上架 APK/下载/预览说明与版本信息）；未重拍 1.9 AI 发现/云图截图；未做登录/注册真实账号流程（未改账号脚本/表单）；APK 仍托管在 GitHub Releases（预发布），未把 10MB APK 直接提交到 Pages 仓库；`SHA256SUMS.txt` 是 GitHub 资产，不是页面直链。
+
+### 历史验收记录（2026-12-29，v0.11.0-unofficial.1 / v1.3.0）
 
 - **本次变更**：默认免费体验上线——功能一览新增「默认免费体验，无需 Key」卡片，功能卡由 7 张增至 **8 张**；Android 首页截图换为 1.3.0 全新安装实拍（顶部免费体验提示）；下载区更新为 Windows v0.11.0-unofficial.1 与 Android v1.3.0（新大小/SHA-256/直链）；新增安装说明「免费体验（默认，发布者代理）」；FAQ 新增第 11 问（免费体验是什么、限额、隐私与无需登录/Key）；Hero、meta、特性、FAQ q4/q5/q6、隐私说明（p6 免费体验数据边界）、使用条款（t6）、页脚/OSS Release 链接同步；保留「已有自己的 Key/订阅/自定义端点不会被切换」与「云端会话只读」等既有口径。
 - **本地自动化**（`site-review/accept-ui-v011.mjs`，静态服务 `127.0.0.1:4173`，Chrome 无头，真实浏览器）：**277 项检查全部通过（0 fail）**。覆盖中英双语 i18n、8 张功能卡、18 张截图与懒加载、Tab 计数（Desktop 6 / Android 12）、5 条安装说明、11 条 FAQ、下载文件名/字节数/SHA-256/复制按钮、三个 Release 直链与发布链接、Lightbox（当前组 1/12、1/6，键盘 ← → / Home / End / Esc、焦点回收、原图链接）、CSP、无横向溢出、移动端 390×844、隐私/条款、404、减少动画等；新增免费体验专项检查（中英 feature/hero/meta/FAQ/隐私/安装说明/截图标题/Android 首页加载）。证据：`site-review-v011/ui-acceptance.json` 与截图。
