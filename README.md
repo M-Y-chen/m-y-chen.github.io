@@ -5,7 +5,7 @@
 > **非官方声明**：**LearnHarness 非官方二创版** 是基于 [Amos Blomqvist 的 LearnHarness](https://github.com/amosblomqvist/learnharness)（AGPL-3.0）的独立衍生作品：**非官方**，与上游项目没有隶属关系，也未获得其背书。上游的 LearnHarness 名称、螺旋图标与官方发布归其作者所有；本作不是官方版，官方发布请以上游仓库为准。此前以「轻学 / Qingxue」命名的测试发布已撤下，本二创版不以它作为产品名；页面与 FAQ 仅解释为兼容而保留的技术标识。
 
 - 桌面端仓库：<https://github.com/M-Y-chen/learnharness>（Windows v0.11.0-unofficial.1）
-- Android 仓库：<https://github.com/M-Y-chen/learnharness-android>（Android v1.9.5-preview 预览版；稳定版 1.3.0 仍在 Releases）
+- Android 仓库：<https://github.com/M-Y-chen/learnharness-android>（Android v1.9.6-preview 预览版；稳定版 1.3.0 仍在 Releases）
 - 上游仓库：<https://github.com/amosblomqvist/learnharness>
 - 许可：GNU AGPL-3.0（见 [LICENSE](LICENSE)）
 
@@ -29,18 +29,18 @@
 | 404 | GitHub Pages 404 页，中英双语 + 返回首页 / GitHub；使用根绝对路径引用资源 |
 | 其他 | `robots.txt`、`sitemap.xml`、`favicon.ico`、`site.webmanifest`、`.nojekyll`、OG 社交分享封面图 |
 
-下载内容与当前 Release 严格对应（Windows v0.11.0-unofficial.1 / Android v1.9.5-preview 预览版，2027-01-01 核对）：
+下载内容与当前 Release 严格对应（Windows v0.11.0-unofficial.1 / Android v1.9.6-preview 预览版，2027-01-01 核对）：
 
 | 平台 | 文件 | 版本 | 大小 | SHA-256 |
 | --- | --- | --- | --- | --- |
 | Windows 安装包 | `LearnHarness-unofficial-0.11.0-x64-setup.exe` | 0.11.0-unofficial.1 | 183,424,712 字节（约 174.93 MB） | `582C4DD1E40FAE35738AB438AB2D0E5BFDCC7B93354B71576211450399518950` |
 | Windows 便携版 | `LearnHarness-unofficial-0.11.0-win-x64-portable.zip` | 0.11.0-unofficial.1 | 239,968,606 字节（约 228.85 MB） | `14D27A49B05FA85B95BD9B46398CA76F8CE23F2601F3B37D9D1059D0E07FE472` |
-| Android APK（预览版） | `Lijie-1.9.5-preview.apk` | 1.9.5-preview | 89,707,221 字节（约 85.55 MB） | `B3DB629DD28B05A84435A358DEF640122ACD8A639AB5799964A229DB922B12B8` |
-| 题库工作区（独立资产，App 不读取） | `Lijie-question-bank-v1-2027-01-01.zip` | —（独立内容归档） | 56,114,279 字节（约 53.51 MB） | `484181BA81DE9C368E5DA5EE485742F212BB0439B159C05F1991152B04B3A14C` |
+| Android APK（预览版） | `Lijie-1.9.6-preview.apk` | 1.9.6-preview | 89,707,221 字节（约 85.55 MB） | `0545598C7B9B95E1CADB6AF370613E54A88B309E018A1268D18123DBD507958C` |
+| 题库工作区（独立资产，App 不读取） | `Lijie-question-bank-v1-2027-01-01.zip` | —（独立内容归档，1.9.6 刷新） | 56,134,294 字节（约 53.53 MB） | `9BB61E5C1AEDA0C1BB18292FF9C1BEC16EED5FDD1EE4DE88FF7E2FF7D61B4A59` |
 
-系统要求：Windows 10 / 11 x64；Android 8.0+（minSdk 26）。Windows 未签名，Android 需允许安装未知来源；旧版（Android v1.0.0、更早的桌面中文版 v0.9.3-zh.1）数据不会自动迁移。Android 1.9.5-preview 与 1.3.0 及 1.4–1.9.4 预览版使用同一 applicationId 与发布签名，可覆盖安装；已有笔记、收藏与设置保留。1.9.5 会在云图中把原有自学记录按内容归入相近学科，不删除任何笔记或复习记录；本地 SenseVoice 模型为可选下载（约 229 MB）；升级前请核对 SHA-256 并备份；旧版的本机发布标记会自动清理。稳定版 1.3.0 仍在 Releases 中。只有新安装或从未保存过模型设置才默认启用免费体验。
+系统要求：Windows 10 / 11 x64；Android 8.0+（minSdk 26）。Windows 未签名，Android 需允许安装未知来源；旧版（Android v1.0.0、更早的桌面中文版 v0.9.3-zh.1）数据不会自动迁移。Android 1.9.6-preview 与 1.3.0 及 1.4–1.9.5 预览版使用同一 applicationId 与发布签名，可覆盖安装；已有笔记、收藏、设置与 1.9.5 的云图自学记录保留。1.9.6 会把纯通用栏目标题（如「常见易错点」）从云图星点中隐去，但记录仍完整保留在知识要点库与复习中；本地 SenseVoice 模型为可选下载（约 229 MB）；升级前请核对 SHA-256 并备份；旧版的本机发布标记会自动清理。稳定版 1.3.0 仍在 Releases 中。只有新安装或从未保存过模型设置才默认启用免费体验。
 
-> **Android 1.9.5-preview 预览版说明**：官网 Android 下载卡现已指向 GitHub 预发布 `v1.9.5-preview`（APK `Lijie-1.9.5-preview.apk`，89,707,221 字节，约 85.55 MB；预发布 Release 页面 <https://github.com/M-Y-chen/learnharness-android/releases/tag/v1.9.5-preview>）。1.9.5 将云图改为一张统一 3D 星座星图（仅星图画布带浅/深星云肌理；默认无文字，随缩放显示学科名→星座主题名→知识点标题；顶部仅已掌握/学习中计数），自学记录不再另设独立分区，按本地文本相似度归入最相近学科并与相近种子知识点连线；新增语音输入总开关与三种来源（自备 DeepSeek Key / 理阶 Pro 语音 / 可选本地离线 SenseVoiceSmall 约 229 MB）、修复聊天 LaTeX 公式显示、对话流式淡入与思考默认折叠、出题自检、练习页公式、复习测试加速模式；内容仍为 v3（39 星座 / 96 带名 / 32 孤立 / 62 条边，4 学段 / 28 星系 / 128 点卡）；框图已移除。题库存档另以 `Lijie-question-bank-v1-2027-01-01.zip` 随 Release 附上（App 不读取）。免费模型可能 30–60 秒或偶发 429，请保持前台；AI 内容仅供参考。稳定版仍为 Android 1.3.0（Releases 中保留）；**只有 1.9.5-preview 及以后包含本版改动**。页面保留「预览版」徽标与「1.9.5-preview 是预览版」安装说明（共 6 条安装说明）；截图与功能卡仍为 1.3.0 时期的内容，本次未重拍/重写。详见仓库 `docs/PREVIEW_1.9.5.md` 与 GitHub Release 说明。
+> **Android 1.9.6-preview 预览版说明**：官网 Android 下载卡现已指向 GitHub 预发布 `v1.9.6-preview`（APK `Lijie-1.9.6-preview.apk`，89,707,221 字节，约 85.55 MB；预发布 Release 页面 <https://github.com/M-Y-chen/learnharness-android/releases/tag/v1.9.6-preview>）。1.9.6 将云图改为固定视角 2.5D、取消单指拖动旋转：双指捏合缩放（朝捏合中心，0.70×–6.0×）、双指拖动平移、单指点按，右上角重置只恢复默认缩放与位置；默认视角与 1.9.5 相同，星云画布、三层缩放标签（学科名 → 星座主题名 → 知识点标题）、自学记录归入学科、仅已掌握/学习中计数不变。纯通用栏目标题（「常见易错点」「易错点」「常见错误」「错题整理」等）不再生成云图星点，只保留在知识要点库；具体记录（如「错题整理的三步法」「我的自学方法总结」）继续保留在云图。其余沿用 1.9.5：语音三来源与本地离线 SenseVoiceSmall（约 229 MB 可选下载）、聊天公式修复、流式淡入/思考折叠、复习测试模式、内容 v3（39 星座 / 96 带名 / 32 孤立 / 62 条边，4 学段 / 28 星系 / 128 点卡）；框图已移除。题库存档另以 `Lijie-question-bank-v1-2027-01-01.zip` 随 Release 附上（1.9.6 刷新；App 不读取）。免费模型可能 30–60 秒或偶发 429，请保持前台；AI 内容仅供参考。稳定版仍为 Android 1.3.0（Releases 中保留）；**只有 1.9.6-preview 及以后包含本版改动**。页面保留「预览版」徽标与「1.9.6-preview 是预览版」安装说明（共 6 条安装说明）；截图与功能卡仍为 1.3.0 时期的内容，本次未重拍/重写。详见仓库 `docs/PREVIEW_1.9.6.md` 与 GitHub Release 说明。
 
 ---
 
@@ -257,6 +257,27 @@ window.LH_SITE_CONFIG = Object.freeze({
 7. **404**：访问不存在的路径（GitHub Pages 上）或直接打开 `/404.html`，确认样式/图标加载、中英双语、返回首页与 GitHub 按钮可用；本地 Python `http.server` 不会自动使用 `404.html`，这是服务器行为差异。
 8. **链接巡检**：用脚本提取所有 `http(s)` 外链并 HEAD/GET 验证；GitHub 资产 URL 用 GET + Range 或 HEAD 跟随重定向验证最终 200（避免只看首个 302）。
 
+### 本次验收记录（2027-01-01，Android v1.9.6-preview 上架：云图固定 2.5D（取消旋转）、通用易错点标题只留知识要点库）
+
+- **本次变更**：官网 Android 下载从 1.9.5-preview 切换为 **1.9.6-preview**：
+  - 首屏 Android CTA、下载区版本行、Android 下载卡（文件名/版本/大小/系统要求/资产直链/Release 链接/SHA-256 与复制按钮）全部指向 `v1.9.6-preview` 的 `Lijie-1.9.6-preview.apk`（**89,707,221 字节，约 85.55 MB**；SHA-256 `0545598C7B9B95E1CADB6AF370613E54A88B309E018A1268D18123DBD507958C`）；APK 字节数与 1.9.5 相同但哈希不同，网站与说明均以 SHA-256 为准；
+  - 中英双语更新：Android 简介（1.9.6 固定 2.5D、取消旋转、双指缩放/平移、单指点按、重置缩放与位置；通用栏目标题只留知识要点库；保留 1.9.5 语音三来源、公式、内容 v3；题库存档 ZIP 1.9.6 刷新）、版本行/首屏版本、预览版安装说明（1.9.6 改动 + 免费模型 429 提示）、旧数据说明（1.9.6 与 1.3.0 及 1.4–1.9.5 同签名；通用标题从云图隐去但保留记录；本地 SenseVoice 约 229 MB 可选）、OSS 与页脚 Android Release 链接；
+  - Windows 下载卡与版本（v0.11.0-unofficial.1）、功能卡（8）、截图（桌面 6 + Android 12，仍为 1.3.0 时期）、FAQ（11）、`sitemap.xml` 本次未改；下载仍为 GitHub 预发布，GitHub latest 仍为稳定版 v1.3.0。
+- **GitHub 预发布**：`v1.9.6-preview`（release id `506413698`，`draft=false`、`prerelease=true`、`make_latest=false`，target `9fc8eec4702028e1ef2efd62b1b17b01e8546ee6`）；资产：
+  - `Lijie-1.9.6-preview.apk`（89,707,221 字节；GitHub digest `sha256:0545598c7b9b95e1cadb6af370613e54a88b309e018a1268d18123dbd507958c`）
+  - `Lijie-question-bank-v1-2027-01-01.zip`（56,134,294 字节，约 53.53 MB；GitHub digest `sha256:9bb61e5c1aeda0c1bb18292ff9c1bec16eed5fdd1ee4de88ff7e2ff7d61b4a59`；题库存档 1.9.6 刷新，App 不读取）
+  - `SHA256SUMS.txt`（194 字节；APK + 题库 ZIP 两行；sha256 `560d714174dbc2c9a1a6733a334af356608787a132fcea6595dac87623799ba5`）
+- **线上浏览器复验（2027-01-01，发布后）**：`https://m-y-chen.github.io/` 实测 **31/31 检查通过**（`site-review-v0196/live/verify.json`；Chrome 无头，桌面 1440×900 + 移动 390×844，中英双语）：
+  - 中文/English 首屏版本均显示 Android `1.9.6-preview`（预览版）；Android CTA 与下载按钮 href 均指向 `v1.9.6-preview/Lijie-1.9.6-preview.apk`；
+  - Android 卡徽标（预览版/Preview）、文件名、版本、大小（约 85.55 MB / 89,707,221 字节）、系统要求、SHA-256 与复制按钮 `data-copy` 一致；三张下载卡与 Windows 文件名/大小不变；
+  - 安装说明 6 条（含 1.9.6-preview 预览版说明、免费体验默认、旧数据提示）；功能卡 8 张、FAQ 11 条未回退；页面无旧 1.9.5 APK/Release 链接；
+  - 1440 桌面与 390 移动端无横向溢出；无 page/console error、无失败请求、无意外 4xx/5xx；线上自定义 404 正常；
+  - 资产直链 Range 请求：APK `206`、`Content-Range: bytes 0-0/89707221`；题库 ZIP `206`、`bytes 0-0/56134294`；`SHA256SUMS.txt` `206`、`bytes 0-0/194`；
+  - 证据：`site-review-v0196/live/verify.json`、6 张截图（desktop-zh/en-download/hero、mobile-zh-hero/download）；运行日志 `site-review-v0196-live.log`。
+- **发布提交**：页面提交本地 `4db802acd31aeff65f68e773cc532a1c37372d9c` → 远端 `23ffebd6caa4a40415ecedb3cfdb248cbb62494c`（树 `a89e609d5f62de7456d80f993f522e1303ee6acc`，与本地一致；API 推送，2 个文件变更：`index.html`、`assets/js/i18n.js`；Pages 构建成功）；本 README 验收记录的后续提交不改变页面内容。
+- **题库归档与盘点**：Android 仓库 `tools/question-bank-v1/` **4,119 个文件** / 原始 **137,430,971 字节（131.06 MiB）**；Release ZIP **56,134,294 字节**；归档与源一致；App/APK 不读取。大学重构关系图 949 点 / 1,530 边；初/高/职教只有方案与 `relation-types.json`，关系边由其它对话按 `RELATION-GRAPH-HANDOFF.md` 分工补全（本版只盘点与交付规范）。
+- **未在本次验收中覆盖 / 注意**：1.9.6 实现、测试、模拟器与最终 APK 见 Android 仓库 `README.md`、`docs/PREVIEW_1.9.6.md`；官网功能卡、截图与品牌仍为 1.3.0 / LearnHarness 旧品牌时期内容，本次未重拍 Android 12 张截图；本次未改账号代码/config，未重新执行真实注册/登录流程；Windows 下载未变。
+
 ### 本次验收记录（2027-01-01，Android v1.9.5-preview 上架：统一 3D 星座星图、自学记录归入分野、语音三来源与本地离线识别）
 
 - **本次变更**：官网 Android 下载从 1.9.4-preview 切换为 **1.9.5-preview**：
@@ -427,4 +448,4 @@ window.LH_SITE_CONFIG = Object.freeze({
 - [x] 当前 Supabase 配置仅含 Project URL + publishable key（`config.js` 两项公开值）；CORS/Confirm email（关闭）/profiles RLS/触发器已由真实注册与线上登录验证；未写入任何 privilege key。
 - [ ] 清理验收测试账号：`qx-web-e62c5d55@example.com`（昵称 `Qx Web e62c`，见仓库外 `web-test-account.json`，未入库），以及既有 `qx-e2e-*` / `qx-ui-*` / `qx-cross-*` 测试账号；需项目管理员在 Supabase Dashboard → Authentication → Users 手动删除（无 service_role），完成后可勾选。
 
-最后更新：2027-01-01（Android 1.9.5-preview 发布并完成生产验证；此前 2026-12-28 记录保留）
+最后更新：2027-01-01（Android 1.9.6-preview 发布并完成生产验证；此前 1.9.5 与 2026-12-28 记录保留）
