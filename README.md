@@ -5,7 +5,7 @@
 > **非官方声明**：**LearnHarness 非官方二创版** 是基于 [Amos Blomqvist 的 LearnHarness](https://github.com/amosblomqvist/learnharness)（AGPL-3.0）的独立衍生作品：**非官方**，与上游项目没有隶属关系，也未获得其背书。上游的 LearnHarness 名称、螺旋图标与官方发布归其作者所有；本作不是官方版，官方发布请以上游仓库为准。此前以「轻学 / Qingxue」命名的测试发布已撤下，本二创版不以它作为产品名；页面与 FAQ 仅解释为兼容而保留的技术标识。
 
 - 桌面端仓库：<https://github.com/M-Y-chen/learnharness>（Windows v0.11.0-unofficial.1）
-- Android 仓库：<https://github.com/M-Y-chen/learnharness-android>（Android v1.9.3-preview 预览版；稳定版 1.3.0 仍在 Releases）
+- Android 仓库：<https://github.com/M-Y-chen/learnharness-android>（Android v1.9.4-preview 预览版；稳定版 1.3.0 仍在 Releases）
 - 上游仓库：<https://github.com/amosblomqvist/learnharness>
 - 许可：GNU AGPL-3.0（见 [LICENSE](LICENSE)）
 
@@ -29,17 +29,17 @@
 | 404 | GitHub Pages 404 页，中英双语 + 返回首页 / GitHub；使用根绝对路径引用资源 |
 | 其他 | `robots.txt`、`sitemap.xml`、`favicon.ico`、`site.webmanifest`、`.nojekyll`、OG 社交分享封面图 |
 
-下载内容与当前 Release 严格对应（Windows v0.11.0-unofficial.1 / Android v1.9.3-preview 预览版，2026-12-30 核对）：
+下载内容与当前 Release 严格对应（Windows v0.11.0-unofficial.1 / Android v1.9.4-preview 预览版，2027-01-01 核对）：
 
 | 平台 | 文件 | 版本 | 大小 | SHA-256 |
 | --- | --- | --- | --- | --- |
 | Windows 安装包 | `LearnHarness-unofficial-0.11.0-x64-setup.exe` | 0.11.0-unofficial.1 | 183,424,712 字节（约 174.93 MB） | `582C4DD1E40FAE35738AB438AB2D0E5BFDCC7B93354B71576211450399518950` |
 | Windows 便携版 | `LearnHarness-unofficial-0.11.0-win-x64-portable.zip` | 0.11.0-unofficial.1 | 239,968,606 字节（约 228.85 MB） | `14D27A49B05FA85B95BD9B46398CA76F8CE23F2601F3B37D9D1059D0E07FE472` |
-| Android APK（预览版） | `Lijie-1.9.3-preview.apk` | 1.9.3-preview | 10,297,611 字节（约 9.82 MB） | `0CB2ADE46EA55545A722AC076B6D6677F63166B8BFFED2EDA07CB232F70ECF90` |
+| Android APK（预览版） | `Lijie-1.9.4-preview.apk` | 1.9.4-preview | 10,449,039 字节（约 9.96 MB） | `019F23DDE16CEA94546D9E9DDC60BCC6A9EB6661B20237F83EDB14C432D95281` |
 
-系统要求：Windows 10 / 11 x64；Android 8.0+（minSdk 26）。Windows 未签名，Android 需允许安装未知来源；旧版（Android v1.0.0、更早的桌面中文版 v0.9.3-zh.1）数据不会自动迁移。Android 1.9.3-preview 与 1.3.0 及 1.4–1.9.2 预览版使用同一 applicationId 与发布签名，可覆盖安装；升级前请核对 SHA-256 并备份；旧版的本机发布标记会自动清理。稳定版 1.3.0 仍在 Releases 中。只有新安装或从未保存过模型设置才默认启用免费体验。
+系统要求：Windows 10 / 11 x64；Android 8.0+（minSdk 26）。Windows 未签名，Android 需允许安装未知来源；旧版（Android v1.0.0、更早的桌面中文版 v0.9.3-zh.1）数据不会自动迁移。Android 1.9.4-preview 与 1.3.0 及 1.4–1.9.3 预览版使用同一 applicationId 与发布签名，可覆盖安装；已有笔记、收藏与设置保留。1.9.4 新增学习阶段与方向：本机尚无学习档案的设备首次启动会先进入引导页（不删除已有数据）；升级前请核对 SHA-256 并备份；旧版的本机发布标记会自动清理。稳定版 1.3.0 仍在 Releases 中。只有新安装或从未保存过模型设置才默认启用免费体验。
 
-> **Android 1.9.3-preview 预览版说明**：官网 Android 下载卡现已指向 GitHub 预发布 `v1.9.3-preview`（APK `Lijie-1.9.3-preview.apk`，10,297,611 字节；预发布 Release 页面 <https://github.com/M-Y-chen/learnharness-android/releases/tag/v1.9.3-preview>）。1.9.3 为对齐 Windows 桌面版的视觉改版：深色 Default / 浅色 Ivory、跟随系统；40 枚自绘图标替换 Material 图标，自绘底栏/按钮/勾选/开关/弹窗；发现改单列列表，筛选为「推荐 / 基础卡 / 收藏」+ 分类弹层；说明/规则/免责/限额收进顶栏「⋯」/「ⓘ」；界面不强调 AI（「推荐」「生成说明」「移除这张卡」，免责保留在隐藏说明与分享图文末）；每个云图聚类可双指缩放/拖动与重置、点按节点看知识点；分享图改为 Ivory 暖白卡片；保留 1.9.2 的「学习这张卡」「你的基础」、免费默认基础卡/按需生成、移除发布等。1.9.1 起免费 GLM 发现请求关闭思考并加固 JSON：约 30–60 秒、可能排队/偶发 429，失败保留旧卡/基础卡可重试；Pro 一批约 45–60 秒需保持前台。稳定版仍为 Android 1.3.0（Releases 中保留）；**只有 1.9.3-preview 及以后包含本版改动**。页面保留「预览版」徽标与「1.9.3-preview 是预览版」安装说明（共 6 条安装说明）；截图与功能卡仍为 1.3.0 时期的内容，本次未重拍/重写。详见仓库 `docs/PREVIEW_1.9.3.md` 与 GitHub Release 说明。
+> **Android 1.9.4-preview 预览版说明**：官网 Android 下载卡现已指向 GitHub 预发布 `v1.9.4-preview`（APK `Lijie-1.9.4-preview.apk`，10,449,039 字节；预发布 Release 页面 <https://github.com/M-Y-chen/learnharness-android/releases/tag/v1.9.4-preview>）。1.9.4 新增预置种子内容库（4 学段 / 28 星系 / 128 个知识点与 128 张卡：96 张新增 + 32 张经典；推荐 56 / 基础 72）；首次启动先选学段（必选）与学习方向（默认全选），设置可改；推荐/基础卡/分类/云图/框图按学段+方向显示，收藏显示全部；无学习记录时所有人默认推荐种子卡、零 AI 调用，产生记录后恢复 Pro/自定义自动与免费按需；知识星系按真实关联（主题/先修 + 同一学习会话）聚成 2–3 点小簇、只连相关点、固定随机布局，星图不显示知识点标题（点按看详情），框图保留标题；保留每聚类双指缩放/拖动/重置与灰点/星点详情；Pro/自定义自动生成或「换一批」完成后新 AI 卡即时置顶。免费体验默认基础卡、主动切推荐或刷新才生成；免费模型可能 30–60 秒或偶发 429，请保持前台；AI 内容仅供参考。稳定版仍为 Android 1.3.0（Releases 中保留）；**只有 1.9.4-preview 及以后包含本版改动**。页面保留「预览版」徽标与「1.9.4-preview 是预览版」安装说明（共 6 条安装说明）；截图与功能卡仍为 1.3.0 时期的内容，本次未重拍/重写。详见仓库 `docs/PREVIEW_1.9.4.md` 与 GitHub Release 说明。
 
 ---
 
@@ -255,6 +255,23 @@ window.LH_SITE_CONFIG = Object.freeze({
    - 注册测试账号用完后由维护者在 Supabase 后台清理（站点没有删除接口）。
 7. **404**：访问不存在的路径（GitHub Pages 上）或直接打开 `/404.html`，确认样式/图标加载、中英双语、返回首页与 GitHub 按钮可用；本地 Python `http.server` 不会自动使用 `404.html`，这是服务器行为差异。
 8. **链接巡检**：用脚本提取所有 `http(s)` 外链并 HEAD/GET 验证；GitHub 资产 URL 用 GET + Range 或 HEAD 跟随重定向验证最终 200（避免只看首个 302）。
+
+### 本次验收记录（2027-01-01，Android v1.9.4-preview 上架：预置种子内容库、首次选择、知识星系 v2）
+
+- **本次变更**：官网 Android 下载从 1.9.3-preview 切换为 **1.9.4-preview**：
+  - 首屏 Android CTA、下载区版本行、Android 下载卡（文件名/版本/大小/系统要求/资产直链/Release 链接/SHA-256 与复制按钮）全部指向 `v1.9.4-preview` 的 `Lijie-1.9.4-preview.apk`（10,449,039 字节，约 9.96 MB；SHA-256 `019F23DDE16CEA94546D9E9DDC60BCC6A9EB6661B20237F83EDB14C432D95281`）；
+  - 中英双语更新：Android 简介（内置种子内容库、首次选择、无记录零 AI、有记录恢复 Pro/免费按需、星图 v2 关联小簇/固定随机/无标题、框图保留标题、每聚类缩放）、版本行/首屏版本、预览版安装说明（1.9.4 改动、免费模型 429 提示）、旧数据说明（1.9.4 与 1.3.0 及 1.4–1.9.3 同签名；无学习档案设备首次启动进入引导页且不删数据）、OSS 与页脚 Android Release 链接；
+  - Windows 下载卡与版本（v0.11.0-unofficial.1）、功能卡（8）、截图（桌面 6 + Android 12，仍为 1.3.0 时期）、FAQ（11）、`sitemap.xml` 本次未改；下载仍为 GitHub 预发布，GitHub latest 仍为稳定版 v1.3.0。
+- **GitHub 预发布**：`v1.9.4-preview`（release id `506012044`，`draft=false`、`prerelease=true`、`make_latest=false`，target `3c6c6d324028679e42879750c628b5c368c958df`）；资产 `Lijie-1.9.4-preview.apk`（10,449,039 字节；GitHub digest `sha256:019f23dde16cea94546d9e9ddc60bcc6a9eb6661b20237f83edb14c432d95281`）与 `SHA256SUMS.txt`（91 字节；digest `sha256:8a188ade12c90d1c7ee2b639c567d2fc2144a96681e042c977ce7113c22aa712`）；公网完整下载核对 APK 字节/哈希一致、Range `206`（`bytes 0-0/10449039`）、`SHA256SUMS.txt` 内容一致；`releases/latest` 仍为 `v1.3.0`。
+- **线上浏览器复验（2027-01-01，发布后）**：`https://m-y-chen.github.io/` 实测 **29/29 检查通过**（`site-review-v0194/live/verify.json`；Chrome 无头，桌面 1440×900 + 移动 390×844，中英双语）：
+  - 中文/English 首屏版本均显示 Android `1.9.4-preview`（预览版）；Android CTA 与下载按钮 href 均指向 `v1.9.4-preview/Lijie-1.9.4-preview.apk`；
+  - Android 卡徽标（预览版/Preview）、文件名、版本、大小（约 9.96 MB / 10,449,039 字节）、系统要求、SHA-256 与复制按钮 `data-copy` 一致；三张下载卡与 Windows 文件名/大小不变；
+  - 安装说明 6 条（含 1.9.4-preview 预览版说明、免费体验默认、旧数据与首次引导提示）；功能卡 8 张、FAQ 11 条未回退；
+  - 1440 桌面与 390 移动端无横向溢出；无 page/console error、无失败请求、无意外 4xx/5xx；线上自定义 404 正常；
+  - 资产直链 Range 请求：APK `206`、`Content-Range: bytes 0-0/10449039`；`SHA256SUMS.txt` `206`、`bytes 0-0/91`；
+  - 证据：`site-review-v0194/live/verify.json`、`verify.log` 与 6 张截图（desktop-zh/en-download/hero、mobile-zh-hero/download）；本地预检 **28/28** 在 `site-review-v0194/local/`（本地不含 404 检查）；首次 live 运行 `SHA256SUMS.txt` 一次 Node fetch 失败，重跑 `attempt=2` 通过、29/29。
+- **发布提交**：页面提交本地 `6279fb22c64e51708459cb1e818faaa36bb5e689` → 远端 `807e2774502a58ce7b4debc2a1fe1a4ac35a2045`（树 `f80ae2550e01edfd4c912a1b3b4a26a544312b12`，与本地一致；API 推送，2 个文件变更）；本 README 验收记录的后续提交不改变页面内容。
+- **未在本次验收中覆盖 / 注意**：1.9.4 实现、内容 v2 与真机浅/深验收见 Android 仓库 `docs/PREVIEW_1.9.4.md` 与 `F:\Study\qingxue-work\seed-1.9.4\PREVIEW-1.9.4-NOTES.md`；官网功能卡、截图与品牌仍为 1.3.0 / LearnHarness 旧品牌时期内容，本次未重拍 1.9 截图；Android 1.9.4 的星图真实触摸、Pro 浅/深真机流程、内容 v2 真实拉取见 Android 说明；APK 仍托管在 GitHub Releases（预发布），公网完整下载与 SHA-256 已核对。
 
 ### 本次验收记录（2026-12-30，Android v1.9.3-preview 上架：桌面版风格视觉改版、去 AI 强调、云图缩放）
 
