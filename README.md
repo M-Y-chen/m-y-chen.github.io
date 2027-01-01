@@ -5,7 +5,7 @@
 > **非官方声明**：**LearnHarness 非官方二创版** 是基于 [Amos Blomqvist 的 LearnHarness](https://github.com/amosblomqvist/learnharness)（AGPL-3.0）的独立衍生作品：**非官方**，与上游项目没有隶属关系，也未获得其背书。上游的 LearnHarness 名称、螺旋图标与官方发布归其作者所有；本作不是官方版，官方发布请以上游仓库为准。此前以「轻学 / Qingxue」命名的测试发布已撤下，本二创版不以它作为产品名；页面与 FAQ 仅解释为兼容而保留的技术标识。
 
 - 桌面端仓库：<https://github.com/M-Y-chen/learnharness>（Windows v0.11.0-unofficial.1）
-- Android 仓库：<https://github.com/M-Y-chen/learnharness-android>（Android v1.9.4-preview 预览版；稳定版 1.3.0 仍在 Releases）
+- Android 仓库：<https://github.com/M-Y-chen/learnharness-android>（Android v1.9.5-preview 预览版；稳定版 1.3.0 仍在 Releases）
 - 上游仓库：<https://github.com/amosblomqvist/learnharness>
 - 许可：GNU AGPL-3.0（见 [LICENSE](LICENSE)）
 
@@ -29,17 +29,18 @@
 | 404 | GitHub Pages 404 页，中英双语 + 返回首页 / GitHub；使用根绝对路径引用资源 |
 | 其他 | `robots.txt`、`sitemap.xml`、`favicon.ico`、`site.webmanifest`、`.nojekyll`、OG 社交分享封面图 |
 
-下载内容与当前 Release 严格对应（Windows v0.11.0-unofficial.1 / Android v1.9.4-preview 预览版，2027-01-01 核对）：
+下载内容与当前 Release 严格对应（Windows v0.11.0-unofficial.1 / Android v1.9.5-preview 预览版，2027-01-01 核对）：
 
 | 平台 | 文件 | 版本 | 大小 | SHA-256 |
 | --- | --- | --- | --- | --- |
 | Windows 安装包 | `LearnHarness-unofficial-0.11.0-x64-setup.exe` | 0.11.0-unofficial.1 | 183,424,712 字节（约 174.93 MB） | `582C4DD1E40FAE35738AB438AB2D0E5BFDCC7B93354B71576211450399518950` |
 | Windows 便携版 | `LearnHarness-unofficial-0.11.0-win-x64-portable.zip` | 0.11.0-unofficial.1 | 239,968,606 字节（约 228.85 MB） | `14D27A49B05FA85B95BD9B46398CA76F8CE23F2601F3B37D9D1059D0E07FE472` |
-| Android APK（预览版） | `Lijie-1.9.4-preview.apk` | 1.9.4-preview | 10,449,039 字节（约 9.96 MB） | `019F23DDE16CEA94546D9E9DDC60BCC6A9EB6661B20237F83EDB14C432D95281` |
+| Android APK（预览版） | `Lijie-1.9.5-preview.apk` | 1.9.5-preview | 89,707,221 字节（约 85.55 MB） | `B3DB629DD28B05A84435A358DEF640122ACD8A639AB5799964A229DB922B12B8` |
+| 题库工作区（独立资产，App 不读取） | `Lijie-question-bank-v1-2027-01-01.zip` | —（独立内容归档） | 56,114,279 字节（约 53.51 MB） | `484181BA81DE9C368E5DA5EE485742F212BB0439B159C05F1991152B04B3A14C` |
 
-系统要求：Windows 10 / 11 x64；Android 8.0+（minSdk 26）。Windows 未签名，Android 需允许安装未知来源；旧版（Android v1.0.0、更早的桌面中文版 v0.9.3-zh.1）数据不会自动迁移。Android 1.9.4-preview 与 1.3.0 及 1.4–1.9.3 预览版使用同一 applicationId 与发布签名，可覆盖安装；已有笔记、收藏与设置保留。1.9.4 新增学习阶段与方向：本机尚无学习档案的设备首次启动会先进入引导页（不删除已有数据）；升级前请核对 SHA-256 并备份；旧版的本机发布标记会自动清理。稳定版 1.3.0 仍在 Releases 中。只有新安装或从未保存过模型设置才默认启用免费体验。
+系统要求：Windows 10 / 11 x64；Android 8.0+（minSdk 26）。Windows 未签名，Android 需允许安装未知来源；旧版（Android v1.0.0、更早的桌面中文版 v0.9.3-zh.1）数据不会自动迁移。Android 1.9.5-preview 与 1.3.0 及 1.4–1.9.4 预览版使用同一 applicationId 与发布签名，可覆盖安装；已有笔记、收藏与设置保留。1.9.5 会在云图中把原有自学记录按内容归入相近学科，不删除任何笔记或复习记录；本地 SenseVoice 模型为可选下载（约 229 MB）；升级前请核对 SHA-256 并备份；旧版的本机发布标记会自动清理。稳定版 1.3.0 仍在 Releases 中。只有新安装或从未保存过模型设置才默认启用免费体验。
 
-> **Android 1.9.4-preview 预览版说明**：官网 Android 下载卡现已指向 GitHub 预发布 `v1.9.4-preview`（APK `Lijie-1.9.4-preview.apk`，10,449,039 字节；预发布 Release 页面 <https://github.com/M-Y-chen/learnharness-android/releases/tag/v1.9.4-preview>）。1.9.4 新增预置种子内容库（4 学段 / 28 星系 / 128 个知识点与 128 张卡：96 张新增 + 32 张经典；推荐 56 / 基础 72）；首次启动先选学段（必选）与学习方向（默认全选），设置可改；推荐/基础卡/分类/云图/框图按学段+方向显示，收藏显示全部；无学习记录时所有人默认推荐种子卡、零 AI 调用，产生记录后恢复 Pro/自定义自动与免费按需；知识星系按真实关联（主题/先修 + 同一学习会话）聚成 2–3 点小簇、只连相关点、固定随机布局，星图不显示知识点标题（点按看详情），框图保留标题；保留每聚类双指缩放/拖动/重置与灰点/星点详情；Pro/自定义自动生成或「换一批」完成后新 AI 卡即时置顶。免费体验默认基础卡、主动切推荐或刷新才生成；免费模型可能 30–60 秒或偶发 429，请保持前台；AI 内容仅供参考。稳定版仍为 Android 1.3.0（Releases 中保留）；**只有 1.9.4-preview 及以后包含本版改动**。页面保留「预览版」徽标与「1.9.4-preview 是预览版」安装说明（共 6 条安装说明）；截图与功能卡仍为 1.3.0 时期的内容，本次未重拍/重写。详见仓库 `docs/PREVIEW_1.9.4.md` 与 GitHub Release 说明。
+> **Android 1.9.5-preview 预览版说明**：官网 Android 下载卡现已指向 GitHub 预发布 `v1.9.5-preview`（APK `Lijie-1.9.5-preview.apk`，89,707,221 字节，约 85.55 MB；预发布 Release 页面 <https://github.com/M-Y-chen/learnharness-android/releases/tag/v1.9.5-preview>）。1.9.5 将云图改为一张统一 3D 星座星图（仅星图画布带浅/深星云肌理；默认无文字，随缩放显示学科名→星座主题名→知识点标题；顶部仅已掌握/学习中计数），自学记录不再另设独立分区，按本地文本相似度归入最相近学科并与相近种子知识点连线；新增语音输入总开关与三种来源（自备 DeepSeek Key / 理阶 Pro 语音 / 可选本地离线 SenseVoiceSmall 约 229 MB）、修复聊天 LaTeX 公式显示、对话流式淡入与思考默认折叠、出题自检、练习页公式、复习测试加速模式；内容仍为 v3（39 星座 / 96 带名 / 32 孤立 / 62 条边，4 学段 / 28 星系 / 128 点卡）；框图已移除。题库存档另以 `Lijie-question-bank-v1-2027-01-01.zip` 随 Release 附上（App 不读取）。免费模型可能 30–60 秒或偶发 429，请保持前台；AI 内容仅供参考。稳定版仍为 Android 1.3.0（Releases 中保留）；**只有 1.9.5-preview 及以后包含本版改动**。页面保留「预览版」徽标与「1.9.5-preview 是预览版」安装说明（共 6 条安装说明）；截图与功能卡仍为 1.3.0 时期的内容，本次未重拍/重写。详见仓库 `docs/PREVIEW_1.9.5.md` 与 GitHub Release 说明。
 
 ---
 
@@ -256,6 +257,27 @@ window.LH_SITE_CONFIG = Object.freeze({
 7. **404**：访问不存在的路径（GitHub Pages 上）或直接打开 `/404.html`，确认样式/图标加载、中英双语、返回首页与 GitHub 按钮可用；本地 Python `http.server` 不会自动使用 `404.html`，这是服务器行为差异。
 8. **链接巡检**：用脚本提取所有 `http(s)` 外链并 HEAD/GET 验证；GitHub 资产 URL 用 GET + Range 或 HEAD 跟随重定向验证最终 200（避免只看首个 302）。
 
+### 本次验收记录（2027-01-01，Android v1.9.5-preview 上架：统一 3D 星座星图、自学记录归入分野、语音三来源与本地离线识别）
+
+- **本次变更**：官网 Android 下载从 1.9.4-preview 切换为 **1.9.5-preview**：
+  - 首屏 Android CTA、下载区版本行、Android 下载卡（文件名/版本/大小/系统要求/资产直链/Release 链接/SHA-256 与复制按钮）全部指向 `v1.9.5-preview` 的 `Lijie-1.9.5-preview.apk`（**89,707,221 字节，约 85.55 MB**；SHA-256 `B3DB629DD28B05A84435A358DEF640122ACD8A639AB5799964A229DB922B12B8`）；
+  - 中英双语更新：Android 简介（1.9.5 统一 3D 星座星图、仅画布浅/深星云、自学记录按内容归入相近学科、语音三来源/本地离线 SenseVoice、公式修复、删除框图、题库存档另附 ZIP）、版本行/首屏版本、预览版安装说明（1.9.5 改动、免费模型 429 提示）、旧数据说明（1.9.5 与 1.3.0 及 1.4–1.9.4 同签名；自学记录归入不删除数据；本地 SenseVoice 约 229 MB 可选）、OSS 与页脚 Android Release 链接；
+  - Windows 下载卡与版本（v0.11.0-unofficial.1）、功能卡（8）、截图（桌面 6 + Android 12，仍为 1.3.0 时期）、FAQ（11）、`sitemap.xml` 本次未改；下载仍为 GitHub 预发布，GitHub latest 仍为稳定版 v1.3.0。
+- **GitHub 预发布**：`v1.9.5-preview`（release id `506277166`，`draft=false`、`prerelease=true`、`make_latest=false`，target `f223beb64509a5430512b2f8a5439680e8087611`）；资产：
+  - `Lijie-1.9.5-preview.apk`（89,707,221 字节；GitHub digest `sha256:b3db629dd28b05a84435a358def640122acd8a639ab5799964a229db922b12b8`）
+  - `Lijie-question-bank-v1-2027-01-01.zip`（56,114,279 字节，约 53.51 MB；GitHub digest `sha256:484181ba81de9c368e5da5ee485742f212bb0439b159c05f1991152b04b3a14c`；题库存档，App 不读取）
+  - `SHA256SUMS.txt`（194 字节；含 APK + 题库 ZIP 两行）
+- **线上浏览器复验（2027-01-01，发布后）**：`https://m-y-chen.github.io/` 实测 **31/31 检查通过**（`site-review-v0195/live/verify.json`；Chrome 无头，桌面 1440×900 + 移动 390×844，中英双语）：
+  - 中文/English 首屏版本均显示 Android `1.9.5-preview`（预览版）；Android CTA 与下载按钮 href 均指向 `v1.9.5-preview/Lijie-1.9.5-preview.apk`；
+  - Android 卡徽标（预览版/Preview）、文件名、版本、大小（约 85.55 MB / 89,707,221 字节）、系统要求、SHA-256 与复制按钮 `data-copy` 一致；三张下载卡与 Windows 文件名/大小不变；
+  - 安装说明 6 条（含 1.9.5-preview 预览版说明、免费体验默认、旧数据提示）；功能卡 8 张、FAQ 11 条未回退；页面无旧 1.9.4 APK/Release 链接；
+  - 1440 桌面与 390 移动端无横向溢出；无 page/console error、无失败请求、无意外 4xx/5xx；线上自定义 404 正常；
+  - 资产直链 Range 请求：APK `206`、`Content-Range: bytes 0-0/89707221`；题库 ZIP `206`、`bytes 0-0/56114279`；`SHA256SUMS.txt` `206`、`bytes 0-0/194`；
+  - 证据：`site-review-v0195/live/verify.json`、`live-verify.log` 与 6 张截图（desktop-zh/en-download/hero、mobile-zh-hero/download）；本地预检 **30/30** 在 `site-review-v0195/local/`（本地不含 404 检查）。
+- **发布提交**：页面提交本地 `585c78e4f449c5e306367db6112f861698b5a4ef` → 远端 `b0b1253adce4ea43c11f02e01016d72abb34e40e`（树 `73c1891375f6b72cd66d29bef4a436c1f81613a9`，与本地一致；API 推送，2 个文件变更）；本 README 验收记录的后续提交不改变页面内容。
+- **题库归档**：Android 仓库 `tools/question-bank-v1/` 4,118 个文件 / 原始约 131.0 MB；Release ZIP 56,114,279 字节；App/APK 不读取，数据库化与按需拉取安排到后续版本；归档说明见 `ARCHIVE-NOTE.md`。
+- **未在本次验收中覆盖 / 注意**：1.9.5 实现、测试、模拟器与最终 APK 见 Android 仓库 `README.md`、`docs/PREVIEW_1.9.5.md` 与 `F:\Study\qingxue-work\1.9.5\PREVIEW-1.9.5-NOTES.md`；官网功能卡、截图与品牌仍为 1.3.0 / LearnHarness 旧品牌时期内容，本次未重拍 1.9 截图；本次未改账号代码/config，未重新执行真实注册/登录流程；Windows 下载未变。
+
 ### 本次验收记录（2027-01-01，Android v1.9.4-preview 上架：预置种子内容库、首次选择、知识星系 v2）
 
 - **本次变更**：官网 Android 下载从 1.9.3-preview 切换为 **1.9.4-preview**：
@@ -405,4 +427,4 @@ window.LH_SITE_CONFIG = Object.freeze({
 - [x] 当前 Supabase 配置仅含 Project URL + publishable key（`config.js` 两项公开值）；CORS/Confirm email（关闭）/profiles RLS/触发器已由真实注册与线上登录验证；未写入任何 privilege key。
 - [ ] 清理验收测试账号：`qx-web-e62c5d55@example.com`（昵称 `Qx Web e62c`，见仓库外 `web-test-account.json`，未入库），以及既有 `qx-e2e-*` / `qx-ui-*` / `qx-cross-*` 测试账号；需项目管理员在 Supabase Dashboard → Authentication → Users 手动删除（无 service_role），完成后可勾选。
 
-最后更新：2026-12-28（已上线并完成生产验证）
+最后更新：2027-01-01（Android 1.9.5-preview 发布并完成生产验证；此前 2026-12-28 记录保留）
